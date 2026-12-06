@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-19",
+  "generated": "2026-12-06",
   "license": "CC BY 4.0",
-  "count": 678,
+  "count": 739,
   "items": [
     {
       "game": "dice",
@@ -488,6 +488,372 @@
       "q": "Is Andar Bahar provably fair?",
       "a": "Yes. Every Betkyo original commits to its randomness before you bet: a server seed fixed by its SHA-256 hash and mixed with your own client seed, or, for the shared-round games, a hash chain published in advance. The fairness page explains the exact scheme.",
       "source": "https://betkyo.com/en/guide/andar-bahar/"
+    },
+    {
+      "article": "richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change",
+      "q": "Who was Richard Lustig?",
+      "a": "An Orlando talent-agency owner who collected seven Florida Lottery prizes between 1993 and 2010 and sold a method for winning more, first as a $30–40 report and later as a short book. He died in July 2018, aged 67.",
+      "source": "https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/"
+    },
+    {
+      "article": "richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change",
+      "q": "What were Richard Lustig’s seven lottery wins?",
+      "a": "The seven he listed were a $10,000 scratch-off, three Fantasy 5 top prizes ($13,696.03, $73,658.06 and $98,992.92, the last one shared), a Mega Money jackpot of $842,152.91 in 2002, and two trips from second-chance drawings. Three of the prizes make up 97% of the money; the Philadelphia Inquirer found the two smallest cash prizes recorded under his wife’s name.",
+      "source": "https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/"
+    },
+    {
+      "article": "richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change",
+      "q": "How much did Richard Lustig spend on lottery tickets?",
+      "a": "He never gave a figure; asked by the Philadelphia Inquirer in 2012, he would not disclose the most he had spent on one lottery. Without it, his record cannot be judged; as a scenario, a player spending about $71 a day on Fantasy 5 for 17½ years would expect four jackpots and lose about $200,000 on average (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/"
+    },
+    {
+      "article": "richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change",
+      "q": "Are Quick Picks worse than choosing your own numbers?",
+      "a": "No. Every line has the same chance. Choosing your own numbers only matters if they are popular or patterned, because then more people share the prize: 98 people shared the Fantasy 5 top prize when 1-3-5-7-9 came up in 2012.",
+      "source": "https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/"
+    },
+    {
+      "article": "richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change",
+      "q": "Does playing the same numbers every time help?",
+      "a": "No. Lottery draws have no memory, so a fixed line and a changing line have the same chance in every draw. Skipping a draw changes nothing about the next one.",
+      "source": "https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/"
+    },
+    {
+      "article": "richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change",
+      "q": "Does buying more lottery tickets increase your chances?",
+      "a": "Yes, in proportion, and the expected loss rises in proportion too: in Florida’s Fantasy 5 about 43 to 50 cents of every dollar played. Recycling every win into more tickets loses the whole bankroll on average.",
+      "source": "https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/"
+    },
+    {
+      "article": "satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale",
+      "q": "What was SatoshiDice?",
+      "a": "A Bitcoin dice site announced on 24 April 2012. There were no accounts: you bet by sending bitcoin to one of its 1dice… addresses, each standing for a target out of 65,536, and the site answered every bet with a transaction, either a payout or a tiny loss notice.",
+      "source": "https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/"
+    },
+    {
+      "article": "satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale",
+      "q": "What was SatoshiDice’s house edge?",
+      "a": "The posted edge was 1.9% from August 2012 (it had been 0.818%, 1.5% and 3.0% before). But 0.0005 BTC came off every payout, so a 0.01 BTC bet on the 50% address returned 95.35%, and with the bettor’s own fee the total cost was 9.65% (calculations for this article).",
+      "source": "https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/"
+    },
+    {
+      "article": "satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale",
+      "q": "How much of Bitcoin’s traffic was SatoshiDice?",
+      "a": "Around half, and at times about 60%. The operator claimed over half in August 2012, the Fistful of Bitcoins study measured about 60%, and a Federal Reserve paper put it at more than 40% for most of its life. Every bet made two transactions.",
+      "source": "https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/"
+    },
+    {
+      "article": "satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale",
+      "q": "How much did SatoshiDice sell for?",
+      "a": "126,315 BTC, about $11.47 million at the time, to an undisclosed buyer, announced on 18 July 2013. Holders of its MPEx shares received 0.0035 BTC a share.",
+      "source": "https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/"
+    },
+    {
+      "article": "satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale",
+      "q": "Did the Bitcoin dust limit target SatoshiDice?",
+      "a": "The change (Bitcoin Core PR #2577, shipped in 0.8.2 in May 2013) did not name it; its stated aim was wallet and UTXO-set bloat. It hit SatoshiDice’s 1-satoshi loss notices hardest, and the site raised its minimum payment to 0.00005430 BTC, exactly the new 5,430-satoshi limit.",
+      "source": "https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/"
+    },
+    {
+      "article": "satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale",
+      "q": "Was SatoshiDice provably fair?",
+      "a": "It used an early form of the idea: hashes of each day’s secret were published in advance, the secret was released after the day, and each lucky number came from an HMAC of the secret and the bet’s transaction ID, so a result could be checked against the published hash once the secret was out.",
+      "source": "https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/"
+    },
+    {
+      "article": "fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way",
+      "q": "Who won FoMo3D?",
+      "a": "Round 1 was won by the Ethereum address 0xa169…bf85, playing as “oooo”, which was credited with 10,469.64 ETH (about $2.83 million at $270.37) when the round ended on 22 August 2018 at 06:51:16 UTC. No source has identified the person behind the address.",
+      "source": "https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/"
+    },
+    {
+      "article": "fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way",
+      "q": "How did the FoMo3D winner win?",
+      "a": "By buying 1.003 keys with 174 seconds left and then filling the next 11 blocks (6191898 to 6191908) with 32 transactions to a helper contract that failed on purpose and burned their gas, outbidding ordinary purchases at up to 501 gwei. Miners take the best-paying transactions first, so other players’ purchases could not get in before the clock ran out.",
+      "source": "https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/"
+    },
+    {
+      "article": "fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way",
+      "q": "What is block stuffing?",
+      "a": "Filling blocks with your own high-fee transactions so that other people’s transactions cannot be included for a while. It works because each block has limited room and miners order transactions by the price they pay. In FoMo3D the stuffing transactions were built to fail, since their only job was to take up space.",
+      "source": "https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/"
+    },
+    {
+      "article": "fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way",
+      "q": "How much did the FoMo3D attack cost?",
+      "a": "The 32 attack transactions cost 19.43 ETH. The helper contract’s whole history up to the end of the round, including three days of testing, cost 46.36 ETH, which matches the developers’ own estimate of 40 to 50 ETH. Against a 10,469.64 ETH prize that is a return of 539 times or 226 times (calculations for this article).",
+      "source": "https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/"
+    },
+    {
+      "article": "fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way",
+      "q": "Did the FoMo3D winner win by one second?",
+      "a": "The round-ending block was stamped one second after the deadline, but that was not the margin. The rival whose transaction ended the round had just failed a purchase with the same gas limit, so its retry would very likely have failed a second earlier as well. The win came from the stuffing and the rival’s mistake.",
+      "source": "https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/"
+    },
+    {
+      "article": "fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way",
+      "q": "Why do last-buyer-wins games end in attacks?",
+      "a": "Because the last key is cheap next to the prize: at the end of FoMo3D round 1 the prize was about 1.9 million times the key price, so buying one more key made sense even with a one-in-a-million chance of being last. Nobody rationally stops, so the round ends only when buying is blocked or buyers make mistakes. Economists call this a war of attrition, the same shape as Shubik’s dollar auction.",
+      "source": "https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/"
+    },
+    {
+      "article": "the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question",
+      "q": "Did the Bulgarian lottery really draw the same numbers twice in a row?",
+      "a": "Yes. The third drawing of the TOTO 2 “6 of 42” game produced 4, 15, 23, 24, 35, 42 in round 72 on 6 September 2009 and again in round 73 on 10 September, in a different order, live on television. Nobody matched all six the first time; 18 people did the second time, at 10,164.70 leva each.",
+      "source": "https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/"
+    },
+    {
+      "article": "the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question",
+      "q": "What were the odds of the Bulgarian lottery repeat?",
+      "a": "For one specific draw to repeat the draw before it in a 6-of-42 game, 1 in 5,245,786, about 1 in 5.2 million. Explainers that used 6/49 (1 in 14 million) had the wrong game. Over the game’s whole history from 1993, a back-to-back repeat in that drawing was about a 1-in-3,000 event, while some repeat of any earlier result was close to even odds (calculations for this article).",
+      "source": "https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/"
+    },
+    {
+      "article": "the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question",
+      "q": "Was the Bulgarian lottery rigged?",
+      "a": "No wrongdoing was found. A five-member commission chaired by Konstantin Simeonov found no violations in the drawing, the documentation or the prize calculation, and the winners came from all over the country. The math needs no explanation beyond chance: with many lotteries and many draws, rare repeats happen somewhere.",
+      "source": "https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/"
+    },
+    {
+      "article": "the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question",
+      "q": "Why did 18 people win the second draw?",
+      "a": "Because some players re-bet the previous winning numbers, and some always play them. If only one line in a few tens of thousands copies the last result, 18 winners follow, while random picks alone would almost never produce 18. The cost was a shared prize: 10,164.70 leva each instead of a six-figure jackpot.",
+      "source": "https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/"
+    },
+    {
+      "article": "the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question",
+      "q": "What is the difference between any repeat and a back-to-back repeat?",
+      "a": "Any two draws matching is a birthday-problem question: the number of pairs grows with the square of the number of draws, so a match becomes likely after about 2,697 draws in a 6-of-42 game. A draw matching the one right before it gets only one new chance per draw, so it stays rare: about 18% even across an assumed 200 games drawn twice a week for 50 years (calculations for this article).",
+      "source": "https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/"
+    },
+    {
+      "article": "the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question",
+      "q": "Does picking last week’s lottery numbers change the odds?",
+      "a": "No. A fair draw has no memory, so last week’s numbers are exactly as likely as any other line. What changes is how many people share the prize if they come up: in Bulgaria in 2009, 18 people did.",
+      "source": "https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/"
+    },
+    {
+      "article": "the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it",
+      "q": "What was the Ontario lottery retailer scandal?",
+      "a": "It was the discovery in 2006 that people who sold lottery tickets in Ontario had won far more big prizes than luck could explain: about 200 of the 5,713 prizes of $50,000 or more paid from 1999 to 2006, where about 57 were expected. It began with Bob Edmonds, a pensioner whose $250,000 ticket was claimed by his store clerk in 2001, and led to a CBC investigation, a 2007 Ombudsman report, the firing of the Ontario Lottery and Gaming Corporation’s CEO and new rules for checking tickets.",
+      "source": "https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/"
+    },
+    {
+      "article": "the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it",
+      "q": "How did Jeffrey Rosenthal calculate the expected number of retailer wins?",
+      "a": "He assumed that, without cheating, retailers would win the same share of major prizes as their share of lottery spending. With 60,000 sellers each spending about 1.5 times as much as the average of 8,900,000 adults, that share applied to 5,713 prizes gives 5,713 × 60,000 × 1.5 ÷ 8,900,000, about 57 (57.8 unrounded, calculation for this article).",
+      "source": "https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/"
+    },
+    {
+      "article": "the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it",
+      "q": "What were the odds of retailers winning 200 prizes by luck?",
+      "a": "With an expected 57 wins, the Poisson chance of 200 or more is below 1 in 10^48, Rosenthal’s “less than one chance in a trillion, trillion, trillion, trillion”. With the unrounded 57.8 it is about 1 in 3 × 10^47. With the OLG’s own largest figures, 101,000 sellers playing 1.9 times as much (123 expected), it is still about 1 in 7.6 billion (calculations for this article).",
+      "source": "https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/"
+    },
+    {
+      "article": "the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it",
+      "q": "Why use the Poisson distribution for lottery wins?",
+      "a": "A count of big wins comes from millions of tickets, each with a tiny and roughly independent chance of a major prize. Counts like that follow the Poisson distribution closely, and its standard deviation is the square root of its mean. With a mean of 57.8 that is about 7.6, so 200 sits about 18.7 standard deviations above what luck predicts (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/"
+    },
+    {
+      "article": "the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it",
+      "q": "Did the statistics prove which retailers cheated?",
+      "a": "No. Rosenthal’s analysis estimated how much fraud there had been but could not identify any single case, and the Ombudsman said many retailer wins were legitimate. Individual cases needed police work: store owner Hafiz Malik pleaded guilty in December 2009 to cashing a $5.7 million ticket that belonged to four Toronto friends, and in 2011 seven construction workers were paid $14.8 million for a $12.5 million ticket that had been cashed by a store owner’s daughter.",
+      "source": "https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/"
+    },
+    {
+      "article": "the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it",
+      "q": "What changed after the Ontario lottery scandal?",
+      "a": "The OLG’s CEO was fired. Store ticket checkers must face the customer and sound on a win, customers sign tickets before redeeming them, self-checking machines were installed, and sellers may not buy tickets at their own store. Bob Edmonds was paid the rest of his winnings and received a formal apology days before he died on 2 April 2007.",
+      "source": "https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/"
+    },
+    {
+      "article": "the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it",
+      "q": "What was the Fix Six?",
+      "a": "The Fix Six is the name given to the 2002 Breeders’ Cup Pick Six scandal. On 26 October 2002 a telephone account at Catskill Off-Track Betting held the only winning Ultra Pick Six ticket: six identical copies with one horse in each of the first four races and every horse in the last two, bought for $1,152 and worth about $3.07 million. Chris Harn, a programmer at Autotote, which processed the bets, had changed the first four picks after those races were run.",
+      "source": "https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/"
+    },
+    {
+      "article": "the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it",
+      "q": "How did the Breeders’ Cup Pick Six fix work?",
+      "a": "Off-track Pick Six bets did not have to be sent to the track until after the fourth of the six races. Until then the details of the ticket sat on the bet processor’s computers. According to prosecutors, Harn used his access to rewrite the ticket in that window so it showed the four horses that had already won, with every horse in the two races still to run. Harn told the court he had placed a bet and later modified it so it would win.",
+      "source": "https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/"
+    },
+    {
+      "article": "the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it",
+      "q": "How much did the Fix Six ticket win, and was it paid?",
+      "a": "The ticket held six perfect tickets at $428,392 each and 108 consolation tickets at $4,606.20 each, a total of $3,067,821.60 (calculation for this article), 89.5% of the net pool. It was never paid: the payout was held while the bet was investigated. The whole net pool of $3,427,136 went to the 78 honest tickets with five winners, $43,937 each according to Daily Racing Form.",
+      "source": "https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/"
+    },
+    {
+      "article": "the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it",
+      "q": "How was the Fix Six caught?",
+      "a": "By its own success. The last race was won by Volponi at 43-1, so nobody else in the pool had all six winners and one account held every perfect ticket. The ticket’s shape was also unusual: identical copies, a single horse in each of the first four races including a 26-1 and a 13-1 winner, and every horse in the last two. Officials questioned it the next day. Three weeks earlier a similar ticket at Belmont had held 8 of 68 winning tickets and was examined only afterwards.",
+      "source": "https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/"
+    },
+    {
+      "article": "the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it",
+      "q": "What sentences did the three men receive?",
+      "a": "In March 2003 Judge Charles L. Brieant sentenced Chris Harn, who had pleaded guilty and cooperated with prosecutors, to a year and a day. Derrick Davis received 37 months and Glen DaSilva 24 months, according to Daily Racing Form.",
+      "source": "https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/"
+    },
+    {
+      "article": "the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it",
+      "q": "Why not just bet every horse in a Pick Six?",
+      "a": "Because the cost multiplies with every race. Covering every horse in all six races that day meant 2,725,632 combinations, $5,451,264 at $2 each, more than the whole $4,569,515 pool before takeout (calculation for this article). Covering only the last two races cost $192 a copy. The fix was affordable only because the first four races were already known.",
+      "source": "https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/"
+    },
+    {
+      "article": "the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game",
+      "q": "What happened at the Golden Nugget in 2012?",
+      "a": "On 30 April 2012 a mini-baccarat table at the Golden Nugget Atlantic City was dealt from cards the casino had bought as pre-shuffled, but the maker, Gemaco, had not shuffled them. According to AP, the cards came out in a pattern that repeated every 16 hands. Fourteen players noticed, raised their bets from $10 to as much as $5,000, and won 41 straight hands, about $1.5 million.",
+      "source": "https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/"
+    },
+    {
+      "article": "the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game",
+      "q": "Did the Golden Nugget players cheat?",
+      "a": "No cheating was ever found. The casino said in its lawsuit that it could not identify any particular act of cheating, and New Jersey’s Division of Gaming Enforcement wrote that there was absolutely no evidence of collusion, cheating or manipulation by players or staff. The case was about whether a game dealt from unshuffled cards was a lawful game, not about anything the players did to the cards.",
+      "source": "https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/"
+    },
+    {
+      "article": "the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game",
+      "q": "Did the players have to give the money back?",
+      "a": "In February 2015 Judge Donna Taylor ruled that the game was not authorized because the cards were never shuffled, so the players had to return the cash and chips and the casino had to refund their original stakes. She rejected their request to reconsider, and AP reported they were weighing an appeal. No appellate decision was found, and the sources do not say how the money was finally settled.",
+      "source": "https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/"
+    },
+    {
+      "article": "the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game",
+      "q": "What are the odds of 41 baccarat wins in a row?",
+      "a": "In a fair eight-deck game, betting Banker every hand, 41 straight wins is about 1 in 7.6 × 10¹³ if ties count as misses, and about 1 in 1.26 × 10¹² if ties are skipped. At one hand a minute, 1.26 × 10¹² hands would take about 2.4 million years (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/"
+    },
+    {
+      "article": "the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game",
+      "q": "How does the Golden Nugget case relate to Phil Ivey?",
+      "a": "In December 2016 a federal judge in New Jersey quoted the Golden Nugget ruling in Borgata v. Ivey. He called the breach by Ivey and his partner “akin” to the unshuffled-card breach and applied the same remedy: put both sides back where they started, so they had to return their winnings. Gemaco, the card maker, was a defendant in both cases.",
+      "source": "https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/"
+    },
+    {
+      "article": "the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap",
+      "q": "Who was the man who broke the bank at Monte Carlo?",
+      "a": "The phrase is most often attached to Charles Deville Wells, an English engineer born in 1841, who won heavily at Monte Carlo roulette in the summer and autumn of 1891. Charles Coborn, who made Fred Gilbert’s song popular, named Wells as its inspiration in his 1928 memoir. Others, including Joseph Jagger, have also been proposed.",
+      "source": "https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/"
+    },
+    {
+      "article": "the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap",
+      "q": "How much did Charles Wells win at Monte Carlo?",
+      "a": "No one audited it. His biographer gives £40,000 in five days and a further £20,000 later in 1891, and The Times reported about 1.5 million francs. The £40,000 comes from Wells’s own letter of 12 October 1891 to an investor, read at his 1893 trial. His London bank traced £13,000 back from the Riviera in 1891, 21.7% of £60,000 (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/"
+    },
+    {
+      "article": "the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap",
+      "q": "What did “breaking the bank” mean?",
+      "a": "Each roulette table started the day with a fixed sum. When the table lost it and had to send for more, the bank was said to be broken, as the 1911 Encyclopaedia Britannica explains. A 1965 popular history puts the reserve at 100,000 francs, which at the 6,000-franc even-chance maximum is only 16.7 winning bets (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/"
+    },
+    {
+      "article": "the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap",
+      "q": "What was Charles Wells convicted of?",
+      "a": "In March 1893 the Old Bailey convicted him of obtaining money by false pretences from investors in his inventions and sentenced him to eight years’ penal servitude. In 1906 he was convicted again under the name William Davenport, the court hearing he was C. H. Wells, and in November 1912 he was sentenced to prison in Paris, by Wikipedia’s account over a private bank that promised 1% a day. He was never charged with cheating the casino.",
+      "source": "https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/"
+    },
+    {
+      "article": "the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap",
+      "q": "Why did the table maximum protect the casino?",
+      "a": "It kept every bet small against the casino’s reserves and forced timid play. Starting with 100,000 francs and betting the 6,000-franc maximum, the chance of netting a million francs before going broke is 1 in 301; with no maximum, bold play would reach it 8.61% of the time, about 26 times as often (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/"
+    },
+    {
+      "article": "terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000",
+      "q": "How much did Terrance Watanabe lose?",
+      "a": "The Wall Street Journal reported in December 2009 that he lost nearly $127 million during 2007 at Caesars Palace and the Rio in Las Vegas, both then owned by Harrah’s Entertainment. No court or regulator document reviewed states a total, and later reports gave larger, unconfirmed figures, so $127 million is best treated as a reported number.",
+      "source": "https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/"
+    },
+    {
+      "article": "terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000",
+      "q": "What discount did the casino give him?",
+      "a": "According to New Jersey’s gaming regulator, summarising Caesars’ own commissioned investigation, Caesars Palace raised his credit limit and his discount on losses through 2007, the limit reaching at least $13 million by September, and agreed to pay him $1 million and raise the discount to 30%. Emails cited in his court filings described 15% cash back on table losses over $500,000.",
+      "source": "https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/"
+    },
+    {
+      "article": "terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000",
+      "q": "Was Terrance Watanabe convicted?",
+      "a": "No. He was charged in 2009 with theft and passing bad checks over about $14.7 million in unpaid markers and pleaded not guilty. In July 2010, days before trial, he settled with Caesars: he dropped his civil suit, the indictment was dismissed, and the markers were later settled for $100,000.",
+      "source": "https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/"
+    },
+    {
+      "article": "terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000",
+      "q": "Why did a loss rebate help Don Johnson but not him?",
+      "a": "A loss rebate pays only on losses, so it is valuable to a player who quits at the threshold and plays on only when ahead. Without a stop it is a discount: a 30% rebate turns a 0.5% blackjack edge into 0.35%, and over a 24-hour session with no stop the break-even rebate is about 40–59% (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/"
+    },
+    {
+      "article": "terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000",
+      "q": "Why was Caesars fined in New Jersey?",
+      "a": "In March 2013 New Jersey’s Division of Gaming Enforcement accepted Caesars’ offer of a $225,000 civil penalty for senior management’s failure to exercise discretion and sound judgment in handling him. It was not a finding that he was allowed to gamble while intoxicated, and none of the conduct took place in New Jersey.",
+      "source": "https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/"
+    },
+    {
+      "article": "harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation",
+      "q": "What was Kakavas v Crown about?",
+      "a": "Harry Kakavas, a Gold Coast real estate agent diagnosed as a pathological gambler in 1996, turned over A$1.479 billion at baccarat at Crown’s Melbourne casino between June 2005 and August 2006 and lost a net A$20.5 million. He sued Crown and two of its executives for unconscionable conduct, claiming Crown had drawn a known problem gambler back with incentives such as loss rebates and its corporate jet.",
+      "source": "https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/"
+    },
+    {
+      "article": "harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation",
+      "q": "Why did the High Court rule for Crown?",
+      "a": "On 5 June 2013 all seven justices held that his condition was not a special disadvantage that Crown exploited: he chose when to gamble, stayed away for months and bargained hard over terms. Relief also needs actual knowledge or wilful ignorance, not constructive notice, and without a statute a casino has no general duty to protect gamblers from themselves.",
+      "source": "https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/"
+    },
+    {
+      "article": "harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation",
+      "q": "How much did Harry Kakavas lose?",
+      "a": "Crown’s figures, recorded by the trial judge, were a gross loss of A$30,216,720 less A$9,677,236 in rebates and commissions: a net loss of A$20,539,484 on A$1.479 billion of turnover over 419 days, 28 visits and 30 programs.",
+      "source": "https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/"
+    },
+    {
+      "article": "harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation",
+      "q": "Was the loss bad luck or the house edge?",
+      "a": "Both. At Crown’s stated edge of about 1.3% the expected loss on A$1.479 billion is about A$19.2 million; his gross loss was A$30.2 million, about A$11 million more. At flat bets of A$100,000 to A$200,000 that is roughly 0.7 to 1.0 standard deviations, a result at least that bad about 16–25% of the time (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/"
+    },
+    {
+      "article": "harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation",
+      "q": "Is a loss rebate better than a commission on turnover?",
+      "a": "It depends on trip length. On the record’s figures, a 20% rebate per trip is worth about 67% of the expected loss on a 100-hand trip but only 30% on a 1,000-hand trip; a 0.65% commission is half of a 1.3% edge on any length (calculation for this article). Either way the player still pays the edge on average.",
+      "source": "https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/"
+    },
+    {
+      "article": "ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often",
+      "q": "What did Ashley Revell bet?",
+      "a": "On Sunday 11 April 2004, Easter Sunday, he bet $135,300, everything he had after selling all his possessions, on red at the Plaza Hotel & Casino in Las Vegas. The ball landed on red 7 and he was paid $270,600. The bet had been planned for the Hard Rock, but talks there broke down the night before.",
+      "source": "https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/"
+    },
+    {
+      "article": "ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often",
+      "q": "What were Ashley Revell’s odds?",
+      "a": "The Plaza’s 2019 release implies a double-zero wheel, so red won on 18 of 38 pockets: 47.37%, 10 to 9 against. The expected cost of the bet was 2/38 of $135,300, about $7,121. On a single-zero wheel the same bet would have been 48.65% and cost about $3,657.",
+      "source": "https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/"
+    },
+    {
+      "article": "ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often",
+      "q": "Is it better to bet everything on one spin or split it up?",
+      "a": "If the goal is to double the money with even-money bets, one spin is better. Split into ten equal bets played to double or bust, the chance falls from 47.37% to 25.85%, because every extra bet pays the edge again. That does not make the bet a good idea: both lose money on average.",
+      "source": "https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/"
+    },
+    {
+      "article": "ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often",
+      "q": "Can any roulette strategy beat one spin on red?",
+      "a": "On one spin, no. Over several spins, long shots sized so that a win lands exactly on the goal do slightly better, because they stake less in total: twelve split bets double 47.73% of the time on a double-zero wheel, a single-number rule 48.05%. No plan at that table can reach 48.65%, and every plan still loses money on average.",
+      "source": "https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/"
+    },
+    {
+      "article": "ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often",
+      "q": "Did Ashley Revell bet again?",
+      "a": "He said no that night: “I don’t want to ride my luck.” In November 2019 the Plaza invited him back to place a ceremonial bet on its new single-zero table; the result of that bet was not reported in the sources used here.",
+      "source": "https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/"
     },
     {
       "article": "bill-benter-the-horse-racing-model-that-beat-the-hong-kong-tote-and-the-16-million-triple-trio-he-never-cashed",
@@ -3456,19 +3822,19 @@
     {
       "article": "ronald-harris-slot-machine-scandal",
       "q": "How did Ronald Harris cheat slot machines?",
-      "a": "He modified the software on certain machines so that inserting coins in a specific sequence and number would trigger a large payout. Between 1993 and 1995 he and an accomplice used it to take thousands of dollars from Las Vegas casinos.",
+      "a": "He altered the Control Board’s own slot-testing program, so that agents inspecting machines unknowingly installed a routine that paid a jackpot when coins were bet in a specific sequence. In 1993 and 1994 three associates collected those jackpots in Reno, Lake Tahoe and Las Vegas; prosecutors counted at least $42,000.",
       "source": "https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/"
     },
     {
       "article": "ronald-harris-slot-machine-scandal",
       "q": "How was he caught?",
-      "a": "Not by a technical control. His accomplice Reid McNeal tried to collect a $100,000 keno jackpot at Bally’s Park Place in Atlantic City; casino executives found his behaviour suspicious and alerted New Jersey gaming investigators. Both were charged on 15 January 1995.",
+      "a": "Not by a technical control. His accomplice Reid McNeal tried to collect a $100,000 keno jackpot at Bally’s Park Place in Atlantic City without showing identification and was arrested before any money was paid. Both were charged on 15 January 1995.",
       "source": "https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/"
     },
     {
       "article": "ronald-harris-slot-machine-scandal",
       "q": "What happened to him?",
-      "a": "He was sentenced to seven years in prison and released after serving two. He is listed in the Nevada Gaming Control Board’s black book, which bars him from entering licensed casinos in the state.",
+      "a": "In January 1998 a Reno judge sentenced him to seven years in prison for racketeering. Nevada added him to its list of excluded persons (the black book) in February 1997, which bars him from entering licensed casinos in the state.",
       "source": "https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/"
     },
     {

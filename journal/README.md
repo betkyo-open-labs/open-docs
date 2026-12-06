@@ -1,32 +1,32 @@
 # Betkyo Journal — index
 
-120 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
+131 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
 
-- [Stories & Incidents](journal/incidents.md) — 31 articles
-- [Math of Luck](journal/math.md) — 41 articles
+- [Math of Luck](journal/math.md) — 42 articles
+- [Crypto](journal/crypto.md) — 10 articles
+- [Stories & Incidents](journal/incidents.md) — 40 articles
 - [Game Notes](journal/notes.md) — 11 articles
 - [Japan & History](journal/history.md) — 10 articles
 - [Fairness Studies](journal/fairness.md) — 9 articles
-- [Crypto](journal/crypto.md) — 9 articles
 - [Mind & Responsibility](journal/mind.md) — 9 articles
 
 ## Latest
 
+- 2026-12-06 · [Richard Lustig: seven lottery prizes, a $40 method, and what his advice really changes in the odds](https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/)
+- 2026-12-05 · [SatoshiDice, 2012–2013: the dice game that was half of Bitcoin’s traffic, a 1.9% edge, and the 126,315 BTC sale](https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/)
+- 2026-12-04 · [FoMo3D’s first jackpot: one key, 11 stuffed blocks, 10,469 ETH, and why a last-buyer-wins game could only end this way](https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/)
+- 2026-12-03 · [The Bulgarian lottery repeat: the same six numbers four days apart, 18 winners, and why 1 in 5.2 million was the wrong question](https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/)
+- 2026-12-02 · [The Ontario lottery retailer scandal: 200 insider wins where 57 were expected, and the Poisson test that exposed it](https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/)
+- 2026-11-30 · [The Fix Six: a $1,152 Pick Six ticket rewritten after four races, a $3.1 million payout, and the 43-1 longshot that exposed it](https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/)
+- 2026-11-29 · [The Golden Nugget’s unshuffled deck: 41 straight baccarat wins, $1.5 million, and the judge who said the game never happened](https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/)
+- 2026-11-26 · [The man who broke the bank at Monte Carlo: Charles Wells, a 100,000-franc table, a 6,000-franc cap and the £40,000 he claimed](https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/)
+- 2026-11-25 · [Terrance Watanabe: a reported $127 million lost in a year, a 30% discount on losses, and $14.7 million in markers settled for $100,000](https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/)
+- 2026-11-24 · [Harry Kakavas v Crown: A$1.479 billion turned over, A$20.5 million lost, and why Australia’s High Court found no exploitation](https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/)
+- 2026-11-23 · [Ashley Revell’s $135,300 on red, priced: the 47% spin, why splitting it was worse, and the long-shot plan that doubles more often](https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/)
 - 2026-11-20 · [Bill Benter: the horse-racing model that beat the Hong Kong tote, the 19% take it had to clear, and the $16 million Triple Trio he never cashed](https://betkyo.com/en/blog/bill-benter-the-horse-racing-model-that-beat-the-hong-kong-tote-and-the-16-million-triple-trio-he-never-cashed/)
 - 2026-11-19 · [Stefan Mandel and the 1992 Virginia Lottery: 7,059,052 combinations, a $27 million jackpot, and why buying every ticket was still a gamble](https://betkyo.com/en/blog/stefan-mandel-and-the-1992-virginia-lottery-7059052-combinations-27-million-and-why-buying-every-ticket-was-a-gamble/)
 - 2026-11-18 · [The fortune cookie Powerball: 110 second prizes where three to five were expected, and the $19.4 million bill](https://betkyo.com/en/blog/the-fortune-cookie-powerball-2005-110-second-prizes-where-3-to-5-were-expected-and-the-19-4-million-bill/)
 - 2026-11-17 · [Brian Molony: C$10.2 million from the bank, $75,000 a hand, and the math of winning it back](https://betkyo.com/en/blog/brian-molony-10-2-million-from-the-bank-75000-a-hand-and-the-math-of-winning-it-back/)
-- 2026-11-14 · [How long $100 lasts, priced: the median number of $1 bets at dice ×2, dice ×10 and limbo ×100](https://betkyo.com/en/blog/how-long-100-dollars-lasts-priced-the-median-bet-count-at-x2-x10-and-x100/)
-- 2026-11-12 · [Crown Melbourne, 2013: a camera scam, a reported A$32 million in eight hands, and the edge one card flips](https://betkyo.com/en/blog/crown-melbourne-2013-the-camera-scam-32-million-in-eight-hands-and-the-edge-one-card-flips/)
-- 2026-11-11 · [Cantor Gaming: the line-setter, $34 million in runner bets, and the 1 in 22 a sportsbook keeps](https://betkyo.com/en/blog/cantor-gaming-the-line-setter-34-million-in-runner-bets-and-the-1-in-22-a-sportsbook-keeps/)
-- 2026-11-10 · [That number again, priced: 119 dice rolls, 8 roulette spins and the birthday problem](https://betkyo.com/en/blog/that-number-again-priced-119-dice-rolls-8-roulette-spins-and-the-birthday-problem/)
-- 2026-11-09 · [Joan Ginther: four Texas Lottery jackpots, and why ‘1 in 18 septillion’ answers the wrong question](https://betkyo.com/en/blog/joan-ginther-four-texas-lottery-jackpots-and-why-1-in-18-septillion-answers-the-wrong-question/)
-- 2026-11-08 · [The Eudaemons: a roulette computer in a shoe, a 20% edge, and Nevada’s 1985 device ban](https://betkyo.com/en/blog/the-eudaemons-a-roulette-computer-in-a-shoe-a-20-percent-edge-and-nevadas-1985-device-ban/)
-- 2026-11-07 · [An AI host that is not allowed to say a number: how Betkyo’s Telegram chat turns a sentence into a bet](https://betkyo.com/en/blog/an-ai-host-that-is-not-allowed-to-say-a-number-how-betkyos-telegram-chat-turns-a-sentence-into-a-bet/)
-- 2026-11-06 · [The Triple Six Fix: weighted balls, eight numbers, and the bets that gave it away](https://betkyo.com/en/blog/the-triple-six-fix-1980-pennsylvania-lottery-weighted-balls-eight-numbers-and-the-bets-that-gave-it-away/)
-- 2026-11-06 · [The longest losing streak, priced: what 100, 1,000 and 10,000 dice rolls will show you](https://betkyo.com/en/blog/the-longest-losing-streak-priced-what-100-1000-and-10000-dice-rolls-will-show-you/)
-- 2026-11-05 · [Jerry and Marge Selbee: $27 million in tickets, the $2 million roll-down, and the lottery ticket that was worth more than it cost](https://betkyo.com/en/blog/jerry-and-marge-selbee-27-million-in-tickets-the-2-million-roll-down-and-the-lottery-ticket-worth-more-than-it-cost/)
-- 2026-11-05 · [Your balance, your deposits, your wins — in the chat: Betkyo in Telegram](https://betkyo.com/en/blog/betkyo-in-telegram-your-balance-your-deposits-your-wins-in-the-chat/)
 
 ## Revised articles
 
@@ -89,7 +89,7 @@ Articles whose figures were corrected or refreshed after publication, with the r
 - 2026-08-31 → 2026-11-06 · [8/5 Jacks or Better: the one game here you can play wrong](https://betkyo.com/en/blog/nine-six-jacks-or-better/)
 - 2026-08-31 → 2026-11-06 · [Chō or han: the fairest game Japan ever ran](https://betkyo.com/en/blog/cho-han-the-edo-coin-flip/)
 - 2026-08-28 → 2026-11-06 · [What a keno risk level actually changes — and what it does not](https://betkyo.com/en/blog/what-a-keno-risk-level-changes/)
-- 2026-08-28 → 2026-11-06 · [The auditor was the attack: Ronald Harris and the slot machine he was paid to check](https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/)
+- 2026-08-28 → 2026-11-21 · [The auditor was the attack: Ronald Harris and the slot machine he was paid to check](https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/)
 - 2026-08-07 → 2026-11-06 · [Where the money sits: hot wallets, cold storage and what “proof of reserves” proves](https://betkyo.com/en/blog/where-the-money-sits/)
 - 2026-08-07 → 2026-11-06 · [The room is the game: how casino floors are built to keep you in them](https://betkyo.com/en/blog/the-room-is-the-game/)
 - 2026-08-07 → 2026-11-06 · [Pachinko: how Japan built a gambling industry in a country where gambling is illegal](https://betkyo.com/en/blog/pachinko-and-the-three-shop-system/)

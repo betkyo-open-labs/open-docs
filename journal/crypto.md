@@ -2,6 +2,12 @@
 
 Short answers from the Betkyo Journal's Crypto category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [SatoshiDice, 2012–2013: the dice game that was half of Bitcoin’s traffic, a 1.9% edge, and the 126,315 BTC sale](https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/)
+
+_2026-12-05 · 10 min_
+
+SatoshiDice was announced on **24 April 2012**. You bet by sending bitcoin to one of its `1dice…` addresses; each address stood for a target out of **65,536**, and the site answered every bet with a transaction, a payout or a tiny loss notice. Because every bet made two transactions, it was **around half of all Bitcoin transactions**, at times about **60%** (operator, Fistful of Bitcoins, Federal Reserve). From August 2012 the posted edge was **1.9%**, but a flat **0.0005 BTC** came off every payout, so a 0.01 BTC bet on the 50% address actually returned **95.35%**. On the operator’s own figures (5,246 BTC wagered a day) it made about 78 BTC a day, and in **July 2013** the business sold for **126,315 BTC**, about $11.5 million (calculations for this article).
+
 ## [What the withdraw window checks before it sends](https://betkyo.com/en/blog/what-the-withdraw-window-checks-before-it-sends/)
 
 _2026-09-11 · 7 min_

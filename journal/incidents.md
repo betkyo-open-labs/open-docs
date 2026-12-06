@@ -2,6 +2,60 @@
 
 Short answers from the Betkyo Journal's Stories & Incidents category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [FoMo3D’s first jackpot: one key, 11 stuffed blocks, 10,469 ETH, and why a last-buyer-wins game could only end this way](https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/)
+
+_2026-12-04 · 11 min_
+
+FoMo3D’s first round ended on **22 August 2018 at 06:51:16 UTC**. At 06:48:22 one address bought **1.003 keys for 0.0055 ETH**, which left **174 seconds** on the clock. Its helper contract then filled **11 blocks** (6191898 to 6191908) with transactions designed to fail and burn their gas, outbidding everyone at up to **501 gwei**, so no other purchase got in. One rival broke through but ran out of gas. The address was credited with **10,469.64 ETH**, about **$2.83 million**. The attack window cost **19.43 ETH** and the helper contract’s whole life **46.36 ETH**, a return of 226 to 539 times. The deeper reason it ended this way: in a last-buyer-wins game the last key costs almost nothing next to the prize, so nobody rationally stops buying, and the round can only end when buying is blocked (calculations for this article).
+
+## [The Bulgarian lottery repeat: the same six numbers four days apart, 18 winners, and why 1 in 5.2 million was the wrong question](https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/)
+
+_2026-12-03 · 10 min_
+
+On **6 September 2009** the third drawing of Bulgaria’s TOTO 2 **“6 of 42”** game produced **4, 15, 23, 24, 35, 42**, and on **10 September** the machine drew the same six again, live on television. The chance that one specific draw repeats the one before is **1 in 5,245,786** (most English explainers wrongly used 6/49 and 1 in 14 million). An inquiry found no wrongdoing. The useful distinction is between **any two draws ever matching**, which was close to even odds over the game’s history, and **a draw matching the one right before it**, which stays rare even across hundreds of lotteries. The **18 winners** were not luck at all: people who re-bet the last winning line (calculations for this article).
+
+## [The Ontario lottery retailer scandal: 200 insider wins where 57 were expected, and the Poisson test that exposed it](https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/)
+
+_2026-12-02 · 11 min_
+
+Between **1999 and 2006** Ontario paid **5,713** lottery prizes of $50,000 or more, and about **200** of them went to people who worked in stores that sold tickets. University of Toronto statistician **Jeffrey Rosenthal** estimated that, if retailers were only lucky, they should have won about **57**: major wins × (sellers × how much more they play) ÷ adults. A Poisson count with a mean of 57 reaches 200 with a probability below **1 in 10^48**; on the lottery corporation’s own most generous figures (123 expected) it was still about **1 in 7.6 billion** (calculation for this article). The CBC aired the numbers on **25 October 2006**; the Ombudsman found **millions of dollars** paid out on dishonest claims, the corporation’s CEO was fired, and store checking machines were turned to face the customer. The statistics proved a pattern, not who cheated.
+
+## [The Fix Six: a $1,152 Pick Six ticket rewritten after four races, a $3.1 million payout, and the 43-1 longshot that exposed it](https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/)
+
+_2026-11-30 · 12 min_
+
+On **26 October 2002** the Breeders’ Cup at Arlington Park ran its **Ultra Pick Six** over races 5 to 10. The only winning ticket belonged to a telephone account at Catskill Off-Track Betting: **six identical copies** with one horse in each of the first four legs and every horse in the last two, at a cost of **$1,152**. It held all **six** perfect tickets at **$428,392** each and **108** of the 186 five-of-six consolations, **$3,067,821.60** in all (calculation for this article). **Chris Harn**, a programmer at Autotote, the company that processed the bets, had changed the first four picks after those races were run: off-track Pick Six bets did not have to be sent to the track until after the fourth leg. The last leg went to **Volponi at 43-1**, nobody else had six, and the odd ticket stood alone. The payout was held, Harn pleaded guilty, and he and two former fraternity brothers were sentenced to prison terms of a year and a day to 37 months. The net pool of **$3,427,136** went to the **78** honest five-of-six tickets, **$43,937** each.
+
+## [The Golden Nugget’s unshuffled deck: 41 straight baccarat wins, $1.5 million, and the judge who said the game never happened](https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/)
+
+_2026-11-29 · 12 min_
+
+On **30 April 2012** players at mini-baccarat table **MB-802** at the **Golden Nugget Atlantic City** were dealt from cards the casino had bought as pre-shuffled. The maker, **Gemaco** of Kansas City, had not shuffled them. According to AP, the cards came out in a pre-set factory pattern that **repeated every 16 hands**, and **fourteen players** who noticed raised their bets from **$10** to as much as **$5,000** and won **41 straight hands**, about **$1.5 million**. The casino let nine of them cash out **$558,900** and refused to redeem **$977,800** in chips, then sued. New Jersey’s gaming regulator found no evidence of cheating by anyone and called the game legal. In **February 2015** Judge Donna Taylor ruled that a game dealt from unshuffled cards was **not an authorized game**, so the winnings contract was void and both sides had to go back to where they started. No appellate ruling was found. The arithmetic: in a fair eight-deck game, 41 Banker wins in a row is **1 in 1.26 × 10¹²** even with ties skipped, and a 16-hand run of results repeating exactly by chance is **1 in 1.13 million**, while a 5-hand repeat is 1 in 78 (calculation for this article).
+
+## [The man who broke the bank at Monte Carlo: Charles Wells, a 100,000-franc table, a 6,000-franc cap and the £40,000 he claimed](https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/)
+
+_2026-11-26 · 12 min_
+
+In late July 1891 **Charles Deville Wells**, a 50-year-old English engineer, played roulette at **Monte Carlo** for five days, by his biographer’s account from the noon opening to the 11 pm close, and became famous as the man who “broke the bank”: a table ran through the cash it started the day with, and play stopped while more was fetched. He won again that autumn, and the music-hall song made his name. No one ever audited his winnings. The **£40,000 in five days** comes from **his own letter** of 12 October 1891 to an investor, read out at the **Old Bailey** in March 1893, where he was convicted of obtaining money by false pretences and sentenced to **eight years’ penal servitude**; The Spectator said he won £40,000 “or, at all events, told the telegraphic agents that he did”. His London bank traced **£13,000** back from the Riviera in 1891. The arithmetic: with a **6,000-franc** maximum on even chances, a 100,000-franc table bank was only **16.7** maximum wins. Starting with one bank’s worth and betting the maximum, a player breaks one bank **37%** of the time and expects to lose about **22,400 francs** on the attempt; turning it into a million francs is **1 in 301**, against **8.61%** with no maximum (calculation for this article).
+
+## [Terrance Watanabe: a reported $127 million lost in a year, a 30% discount on losses, and $14.7 million in markers settled for $100,000](https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/)
+
+_2026-11-25 · 11 min_
+
+In **2007** **Terrance Watanabe**, who had run his family’s Omaha novelty firm, Oriental Trading Co., reportedly lost **nearly $127 million** at **Caesars Palace and the Rio** in Las Vegas, both then owned by Harrah’s Entertainment; the figure is the Wall Street Journal’s, not a court’s or a regulator’s. New Jersey’s gaming regulator, summarising Caesars’ own commissioned investigation, says the company raised his credit limit to **at least $13 million** by September 2007, and to placate him agreed to pay him **$1 million** and raised his discount on losses to **30%**. He stopped in December 2007 owing about **$14.7 million** in markers. He was charged with theft and passing bad checks and pleaded not guilty; his civil suit alleged he had been served alcohol while intoxicated, which Harrah’s denied. In July 2010 both cases ended in a settlement: the indictment was dismissed, and the markers were later settled for **$100,000**, about **0.68%** of their face value (calculation for this article). **He was never convicted.** The arithmetic: a loss rebate is an option for a player who quits at the threshold, as Don Johnson did, but for one who plays on it is a discount. A 30% rebate turns a 0.5% blackjack edge into **0.35%**, and over a 24-hour session with no stop a break-even rebate would have to be **40–59%** (calculation for this article).
+
+## [Harry Kakavas v Crown: A$1.479 billion turned over, A$20.5 million lost, and why Australia’s High Court found no exploitation](https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/)
+
+_2026-11-24 · 10 min_
+
+Between **24 June 2005** and **17 August 2006** **Harry Kakavas** made 28 gambling visits to **Crown’s Melbourne casino**, entered 30 premium-player programs, played baccarat at up to **A$300,000 a hand** and turned over **A$1.479 billion**. He lost a net **A$20,539,484**: A$30,216,720 gross, less A$9,677,236 in rebates and commissions. Diagnosed as a pathological gambler in 1996, he sued Crown and two of its executives for unconscionable conduct. The trial judge, a unanimous Court of Appeal and, on **5 June 2013**, a unanimous seven-judge **High Court** all ruled for Crown: his condition was not a special disadvantage that Crown exploited, relief needs actual knowledge or wilful blindness, and without a statute a casino has no general duty to protect gamblers from themselves. The arithmetic: his gross loss was **2.04%** of turnover against Crown’s stated edge of about **1.3%**, about **A$11 million** of bad luck, roughly **one standard deviation or less** (calculation for this article). Unlucky, not remarkable.
+
+## [Ashley Revell’s $135,300 on red, priced: the 47% spin, why splitting it was worse, and the long-shot plan that doubles more often](https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/)
+
+_2026-11-23 · 10 min_
+
+On **Sunday 11 April 2004**, **Ashley Revell**, a 32-year-old Londoner who had sold all his possessions, bet **$135,300 on red** at the **Plaza Hotel & Casino** in Las Vegas; the ball landed on **red 7** and he was paid **$270,600**. The Plaza’s own 2019 release implies a double-zero wheel, which makes the chance **18/38 = 47.37%** and the average cost **$7,121** (calculation for this article). Splitting the money is worse: as ten equal even-money bets played to double or bust, it doubles only **25.85%** of the time. No single spin can beat 47.37%, but over several spins small long shots sized to land exactly on $270,600 do slightly better: twelve split bets double **47.73%** of the time and a simple single-number rule **48.05%**. Because every dollar staked loses 2/38 on average, no plan at that table can reach **48.65%**, the chance one red spin has on a single-zero wheel. Out of 1,000 people making his bet, about 526 lose everything.
+
 ## [Bill Benter: the horse-racing model that beat the Hong Kong tote, the 19% take it had to clear, and the $16 million Triple Trio he never cashed](https://betkyo.com/en/blog/bill-benter-the-horse-racing-model-that-beat-the-hong-kong-tote-and-the-16-million-triple-trio-he-never-cashed/)
 
 _2026-11-20 · 11 min_
@@ -166,9 +220,9 @@ Between 2003 and 2008, insiders at **Absolute Poker** and **UltimateBet** used �
 
 ## [The auditor was the attack: Ronald Harris and the slot machine he was paid to check](https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/)
 
-_2026-08-28, revised 2026-11-06 · 9 min_
+_2026-08-28, revised 2026-11-21 · 9 min_
 
-**Ronald Dale Harris** was a computer engineer at the Nevada Gaming Control Board whose job was detecting software built to cheat at slot machines. Between 1993 and 1995 he used that access to modify machines so they would pay out on a **specific sequence of coins**, and later wrote a program that predicted which numbers a keno game’s pseudorandom generator would produce. He and **Reid E. McNeal** were charged on **15 January 1995** after attempting to collect a **$100,000** keno jackpot at Bally’s Park Place in Atlantic City. The case is the clearest demonstration of why “a trusted expert inspected it” is a weaker guarantee than a proof anyone can check.
+**Ronald Dale Harris** was a computer engineer at the Nevada Gaming Control Board whose job was detecting software built to cheat at slot machines. In 1993 and 1994 he used that access to plant a routine in slot machines that paid out on a **specific sequence of coins**, and by late 1994 he had a program that predicted the results of keno and video poker games without touching them. He and **Reid E. McNeal** were charged on **15 January 1995** after attempting to collect a **$100,000** keno jackpot at Bally’s Park Place in Atlantic City. The case is the clearest demonstration of why “a trusted expert inspected it” is a weaker guarantee than a proof anyone can check.
 
 ## [The night black came up twenty-six times: Monte Carlo, 1913](https://betkyo.com/en/blog/the-monte-carlo-black-streak/)
 

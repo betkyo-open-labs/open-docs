@@ -2,6 +2,12 @@
 
 Short answers from the Betkyo Journal's Math of Luck category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Richard Lustig: seven lottery prizes, a $40 method, and what his advice really changes in the odds](https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/)
+
+_2026-12-06 · 9 min_
+
+The seven Florida Lottery prizes Richard Lustig counted as grand prizes (1993–2010) were a $10,000 scratch-off, three **Fantasy 5** top prizes, one **Mega Money** jackpot of $842,152.91 and two trips from second-chance drawings; three of them make up **97%** of the money. He never said what he spent. His tips change the odds as follows: **Quick Pick or hand-picked**, the chance of winning is the same, and patterned picks only raise the chance of sharing; **same numbers every draw**, the chance is the same, because draws have no memory; **more tickets**, the chance rises and so does the expected loss, about **43–50 cents per dollar** in Fantasy 5; **reinvesting wins**, every recycled dollar carries the same expected loss, and recycling all of them loses the whole bankroll on average (calculations for this article).
+
 ## [How long $100 lasts, priced: the median number of $1 bets at dice ×2, dice ×10 and limbo ×100](https://betkyo.com/en/blog/how-long-100-dollars-lasts-priced-the-median-bet-count-at-x2-x10-and-x100/)
 
 _2026-11-14 · 9 min_

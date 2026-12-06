@@ -2,6 +2,42 @@
 
 Famous runs, heists, collapses and cons from the public record, each written up with the arithmetic that decided it. Summaries are the articles' own; sources are listed on each page.
 
+## [FoMo3D’s first jackpot: one key, 11 stuffed blocks, 10,469 ETH, and why a last-buyer-wins game could only end this way](https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/)
+
+In August 2018 the Ethereum game FoMo3D paid 10,469 ETH, about $2.83 million, to whoever bought the last key before a countdown hit zero. The winner bought one key and then filled 11 blocks with transactions built to fail, so nobody else could buy for 174 seconds. We read the chain block by block, price the attack, and show why a last-buyer-wins game had no other way to end.
+
+## [The Bulgarian lottery repeat: the same six numbers four days apart, 18 winners, and why 1 in 5.2 million was the wrong question](https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/)
+
+In September 2009 Bulgaria’s lottery drew 4, 15, 23, 24, 35, 42 on a Sunday and the same six numbers on the Thursday. Nobody won the first time; 18 people won the second. We work out which game it really was, why “any repeat” was close to certain while this repeat was not, and why the 18 winners had nothing to do with chance.
+
+## [The Ontario lottery retailer scandal: 200 insider wins where 57 were expected, and the Poisson test that exposed it](https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/)
+
+From 1999 to 2006 people who sold Ontario lottery tickets won about 200 of the province’s 5,713 prizes of $50,000 or more. A statistician worked out that luck should have given them about 57. We rerun his Poisson test line by line, find where the famous odds were rounded, and follow the scandal from one cheated pensioner to a fired CEO.
+
+## [The Fix Six: a $1,152 Pick Six ticket rewritten after four races, a $3.1 million payout, and the 43-1 longshot that exposed it](https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/)
+
+On Breeders’ Cup day 2002 one telephone account held every winning Pick Six ticket in the pool: six copies of one ticket with a single horse in each of the first four races and every horse in the last two. An insider at the bet-processing company had rewritten the first four picks after those races were run. The record of the bet, the pool arithmetic to the cent, and why the longshot that made the fix pay $3.1 million is also what exposed it.
+
+## [The Golden Nugget’s unshuffled deck: 41 straight baccarat wins, $1.5 million, and the judge who said the game never happened](https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/)
+
+On 30 April 2012 a mini-baccarat table at the Golden Nugget Atlantic City was dealt from cards the maker had never shuffled. The cards came out in a factory pattern, fourteen players noticed, and they won 41 straight hands and about $1.5 million. Nobody was found to have cheated. A regulator called the game legal, a judge called it unauthorized and voided it, and a federal court later used that ruling against Phil Ivey. The record, and the arithmetic of why sixteen repeating hands are proof while five are nothing.
+
+## [The man who broke the bank at Monte Carlo: Charles Wells, a 100,000-franc table, a 6,000-franc cap and the £40,000 he claimed](https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/)
+
+In the summer of 1891 an English engineer became famous as the man who broke the bank at Monte Carlo, and a music-hall song made his name. The £40,000 he is said to have won in five days comes from his own letter to an investor, read out at the Old Bailey in 1893, where he was convicted of obtaining money by false pretences. What the record shows, what “breaking the bank” meant, and why a 6,000-franc maximum made a table bank only 16.7 winning bets and a million francs a 1-in-301 shot.
+
+## [Terrance Watanabe: a reported $127 million lost in a year, a 30% discount on losses, and $14.7 million in markers settled for $100,000](https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/)
+
+In 2007 a former Omaha businessman reportedly lost nearly $127 million at two Harrah’s casinos in Las Vegas, while the company raised his credit, his perks and his discount on losses to 30%. He stopped owing about $14.7 million in markers, was charged, pleaded not guilty, and in July 2010 settled: the charges were dismissed and the markers were later settled for $100,000. He was never convicted. The record, and why the same kind of loss rebate that made Don Johnson money is only a discount for a player who does not stop.
+
+## [Harry Kakavas v Crown: A$1.479 billion turned over, A$20.5 million lost, and why Australia’s High Court found no exploitation](https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/)
+
+In about 14 months from June 2005 a Gold Coast real estate agent, diagnosed years earlier as a pathological gambler, bet A$1.479 billion at baccarat in Crown’s Melbourne casino and finished A$20.5 million down. He sued, and three courts, ending with a unanimous High Court of Australia, found for Crown. What the courts found, how much of the loss the edge explains, and why a 20% loss rebate on short trips was worth far more than it looked.
+
+## [Ashley Revell’s $135,300 on red, priced: the 47% spin, why splitting it was worse, and the long-shot plan that doubles more often](https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/)
+
+On Easter Sunday 2004 a 32-year-old Londoner who had sold everything he owned put $135,300 on red at the Plaza in downtown Las Vegas, and the ball landed on red 7. One spin was a 47.37% chance on a double-zero wheel and cost $7,121 on average. Splitting the money into smaller bets would have been far worse. A plan of small long shots, each sized to land exactly on $270,600, would have done slightly better, and nothing at that table could have reached 48.65%. The story, the price, and the arithmetic of trying to double your money.
+
 ## [Bill Benter: the horse-racing model that beat the Hong Kong tote, the 19% take it had to clear, and the $16 million Triple Trio he never cashed](https://betkyo.com/en/blog/bill-benter-the-horse-racing-model-that-beat-the-hong-kong-tote-and-the-16-million-triple-trio-he-never-cashed/)
 
 In September 1985 an American card counter flew to Hong Kong with three IBM computers and a statistical model of horse races. The first season lost most of the stake, and years later he found the change that made it work: start from the crowd’s own odds and correct them. In 1994 he published how the system worked, the take it had to clear and how much to bet. The paper, the arithmetic of a 19% take and fractional Kelly, the results he reported, and the Triple Trio of 6 November 2001 that he never cashed.
@@ -112,7 +148,7 @@ In 2007 an account on Absolute Poker won a tournament playing as if every rival�
 
 ## [The auditor was the attack: Ronald Harris and the slot machine he was paid to check](https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/)
 
-In the 1990s the honesty of a slot machine rested on one thing — a regulator’s technician reading its source code. One of those technicians was writing backdoors into the machines he cleared, and then did something worse: he predicted a keno draw without touching the machine at all.
+In the 1990s the honesty of a slot machine rested on one thing — a regulator’s technician reading its source code. One of those technicians rigged the regulator’s own testing software, so that the agents inspecting machines planted his backdoor for him, and then did something worse: he predicted a keno draw without touching the machine at all.
 
 ## [The night black came up twenty-six times: Monte Carlo, 1913](https://betkyo.com/en/blog/the-monte-carlo-black-streak/)
 

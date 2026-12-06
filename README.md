@@ -33,7 +33,7 @@ Betkyo is operated by Shirokane Interactive, holds no gambling licence at presen
 | [Fugu](games/fugu.md) | A minefield with a Tokyo menu: reveal tiles, dodge the fugu, and watch your multiplier climb with every safe pick.. | 1 |
 | [Limbo](games/limbo.md) | Name your own multiplier — anything up to ×10,000 — then see if the round’s result clears it. | 8 |
 | [Chinchiro](games/chinchiro.md) | The izakaya dice duel: three dice against the dealer, best combination wins, top hands pay up to ×6.. | 3 |
-| [Keno](games/keno.md) | Pick up to 10 numbers out of 40, then watch ten balls drop. | 3 |
+| [Keno](games/keno.md) | Pick up to 10 numbers out of 40, then watch ten balls drop. | 4 |
 | [Pagoda](games/pagoda.md) | Climb a nine-floor pagoda one safe panel at a time. | 4 |
 | [Wheel](games/wheel.md) | One wheel, one spin, everyone on it together — every player rides the same shared result. | 3 |
 | [Double](games/double.md) | Call the colour of the next roll. | 1 |

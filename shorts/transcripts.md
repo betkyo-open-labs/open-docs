@@ -20,6 +20,12 @@ Solo bingo. One card, a free centre, and thirty-eight balls out of seventy-five.
 
 Full article: https://betkyo.com/en/blog/bingo-odds-priced-exactly-every-line-count-from-zero-to-twelve-and-the-return-behind-38-balls/
 
+## Bulgarian lottery same numbers twice: 18 winners, 1 in 5.2 million
+
+Bulgaria, 2009. A Sunday lottery draw. Four days later, the machine drew the same six numbers. On Sunday, nobody matched all six. On Thursday, eighteen did, so each won just ten thousand leva. An inquiry found nothing wrong. The game was six of forty-two, not six of forty-nine as explainers say. So the chance that one draw repeats the draw before it: one in five point two million. But will any two draws ever match? Across the three drawings since 1993, about ninety-two percent. A draw matching the one right before it is different. Over sixteen years, about one in three thousand. And the eighteen winners? Not luck. Some people re-bet last week's numbers, and they split the prize. The balls have no memory. Last week's numbers are exactly as likely as any other line.
+
+Full article: https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/
+
 ## Cantor Gaming: the line-setter who let the runners bet
 
 Las Vegas, 2011 to 2012. Three runners bet about thirty-four million dollars at Cantor Gaming. A runner bets for someone else, often a gambler outside Nevada. Nevada law bars both. The company admitted its line-setter, Michael Colbert, knowingly let runners bet for a New Jersey ring. Why take that money? At minus one-ten, a book keeps one dollar in twenty-two, whatever the score. Only when both sides match. A retired detective said Cantor asked the ring to fill the other side. October 2012: twenty-five indicted in New York, Colbert among them. He later pleaded guilty. Nevada fined it a then-record five and a half million. The federal bill was twenty-two and a half million more. A book is only as clean as whoever balances it. Full story on the Betkyo Journal.
@@ -43,6 +49,12 @@ Full article: https://betkyo.com/en/blog/crash-odds-priced-the-chance-of-every-c
 Melbourne, 2013. A high roller wins a reported thirty-two million Australian dollars in eight hands. Surveillance noticed the size of the wins, and the bets. He bet against the odds, and won. The tape reportedly showed the VIP-room cameras were breached. Someone was signalling him at the table. At night, security knocked on his villa door. His family was turned out, and he was banned. Crown called it a sophisticated betting scam and sacked a VIP staffer. No charges were reported. The game was never named. At baccarat, one known card turns a one percent edge into plus six point eight percent. Eight straight Banker wins by chance: one in five hundred eleven. The streak wasn't the tell. The bets were. A house edge only lasts while nobody can see the cards. Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/crown-melbourne-2013-the-camera-scam-32-million-in-eight-hands-and-the-edge-one-card-flips/
+
+## CS:GO Lotto: why a winning gambling clip proves nothing
+
+2016. Two of YouTube's biggest gaming creators posted videos of themselves gambling on a skin gambling site. According to the FTC, they were its president and vice president, and never said so. The site kept up to eight percent of every pool. So every entry lost eight percent on average, whatever you bet. Film thirty one-in-thirty tries, and you have a sixty-four percent chance of a big win to post. Those same thirty tries are still expected to lose money. The FTC's order: disclose any connection, until 2037. They neither admitted nor denied it. A winning clip shows you the highlight. Only the rule shows you the odds.
+
+Full article: https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/
 
 ## Dice odds, priced exactly: why the screen's 99% is not what you get
 
@@ -79,6 +91,18 @@ Full article: https://betkyo.com/en/blog/how-many-bets-before-the-edge-shows-pri
 Las Vegas, 1981. A computer hidden in a shoe tells a player where to bet. The ball lands on thirteen. Physics students timed the ball with a toe switch, in the fifteen seconds before bets close. The shoe computer picked one of eight slices of the wheel, and buzzed it to the bettor through solenoids. The book said the system was worth up to forty-four percent. The man who built it says about twenty. In a simple model, that gap is about two pockets of blur in the prediction. Small errors cost a lot of edge. Then the solenoids started twitching at random. Casino electronics had swamped the radio link. They won about ten thousand dollars in all. In 1985 Nevada made such devices a felony. None of them was charged. On Betkyo's wheel there is no ball to time. Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/the-eudaemons-a-roulette-computer-in-a-shoe-a-20-percent-edge-and-nevadas-1985-device-ban/
+
+## A $1,152 Pick Six ticket edited after four races: the 2002 Breeders' Cup Fix Six
+
+Breeders' Cup, 2002. One ticket costing eleven hundred fifty-two dollars held every winning Pick Six bet. It named one horse in each of the first four races, and every horse in the last two. An insider at the bet processor had rewritten the first four picks after those races were run. Six copies meant six top prizes of four hundred twenty-eight thousand dollars each. Then a forty-three to one longshot won the last race. Nobody else had all six winners. One account, six identical tickets, almost ninety percent of the pool. The payout was held. The programmer got a year and a day. Seventy-eight honest tickets split the pool: about forty-four thousand each. A bet has to be fixed before the race. Full story on the Betkyo Journal.
+
+Full article: https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/
+
+## FoMo3D winner: 10,469 ETH won by block stuffing in 174 seconds
+
+Ethereum, 2018. A game called FoMo3D: when the countdown hits zero, the last buyer takes the pot. One address bought a single key with a hundred and seventy-four seconds left. Then it filled the next eleven blocks with its own transactions, built to fail. Miners take the highest fee first. It bid up to five hundred and one gwei, so nobody else got in. One rival paid eleven times more and reached the top of a block. It ran out of gas. The prize: ten thousand four hundred sixty-nine ETH, about two point eight million dollars. The attack cost about nineteen ETH. Five hundred and thirty-nine times back. Why? The last key cost almost nothing next to the prize. Nobody stops buying, until someone blocks the door.
+
+Full article: https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/
 
 ## The fortune cookie Powerball: 110 winners where 3 to 5 were expected
 
@@ -128,6 +152,18 @@ April 2011. A former jockey sits down at the Tropicana and bets one hundred thou
 
 Full article: https://betkyo.com/en/blog/don-johnson-15-million-from-atlantic-city-and-the-20-percent-rebate-that-flipped-the-edge/
 
+## A$1.479 billion bet, A$20.5M lost: Kakavas v Crown, priced
+
+Melbourne, 2005. A Gold Coast real estate agent began fourteen months of high-stakes baccarat at Crown. His bets added up to one point four eight billion dollars. He finished twenty point five million down. He sued. Three courts said no. In 2013, all seven High Court justices dismissed his appeal. Crown's baccarat edge was about one point three percent: an average price of nineteen million. He lost eleven million more than that. A result that bad happens about one time in five. A commission of point six five percent of turnover handed back half the edge. The tie paid eight to one, like a one-in-nine shot. It's one in ten and a half: the house keeps fourteen percent. Rebates lower the price. They never change its sign. Full story on the Betkyo Journal.
+
+Full article: https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/
+
+## Richard Lustig: 7 lottery wins and what his tips really change
+
+Florida, 1993 to 2010. One man collected seven lottery prizes and sold a method for winning more. Three of the seven made up ninety-seven percent of the money. He never said how much he spent on tickets. Tip one: never use quick picks. The odds are exactly the same either way. Picking patterns only means sharing. When one-three-five-seven-nine came up, ninety-eight people split the prize. Tip two: buy more tickets. Your chance rises, and so does your loss: about half of every dollar. Tip three: put winnings back in. On average, that loses the whole bankroll. Draws have no memory. Picking numbers changes who you share with, not whether you win.
+
+Full article: https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/
+
 ## Stefan Mandel tried to buy every Virginia Lotto ticket (1992)
 
 February 1992. Virginia's Lotto: just over seven million combinations, a twenty-seven-million-dollar jackpot. Stefan Mandel's Australian fund sets out to buy every one. The jackpot is 3.8 times the cost. By his account, printers run for over a month. Stores agree to take the slips ten thousand at a time. Then the clock runs out, at about five million tickets. Roughly a quarter go unbought. February fifteenth: the Fund holds the only jackpot ticket. Twenty-seven million dollars. Paid over twenty years with thirty-four percent withheld, 3.8 times the cost was about 1.3. One co-winner: a loss. The Fund fought the tax withholding in federal court. In 1994 the answer was: pay first, then seek a refund. Buying every ticket was still a gamble. Full story on the Betkyo Journal.
@@ -158,11 +194,23 @@ September 1996, Las Vegas. A retiree plays a few coins and wins two hundred thou
 
 Full article: https://betkyo.com/en/blog/dennis-nikrasch-the-locksmith-who-reprogrammed-the-slot-chip-ten-jackpots-6-million-and-a-swap-under-a-minute/
 
+## 41 straight baccarat wins from an unshuffled deck: the Golden Nugget case, priced
+
+Atlantic City, 2012. Fourteen players won forty-one baccarat hands in a row. Nobody had shuffled the cards. The maker shipped the deck unshuffled. The cards came out in a pattern that repeated every sixteen hands. The players saw it, raised bets from ten dollars to five thousand, and won about one and a half million. By luck, forty-one straight Banker wins is about one in one point two six trillion. Short repeats mean nothing: five matching results happen once in seventy-eight tries. Sixteen is past a million to one. The regulator found no cheating. In 2015 a judge voided the game and ordered the money back. At Banker's one percent edge, the house needs about a hundred and forty-five million in fair bets to earn that. No shuffle, no gamble. Full story on the Betkyo Journal.
+
+Full article: https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/
+
 ## Omikuji scratch card odds: the two-大吉 card that pays nothing
 
 Omikuji. Nine cells, three of a kind pays. But the whole card is decided by one number before you scratch. Dai-kichi, the big blessing, pays a hundred times. One card in a thousand. Some fortune hits on thirty point nine percent of cards. Return ninety-six point five five. Edge three point four five. The twist: the one-and-a-half-times fortune pays more of the return than the hundred-times jackpot. Twenty point five points against ten. The near miss is painted in. Nine cells, seven glyphs, at most two of each. So every losing card shows at least two pairs. Forty-six percent of losing cards show two dai-kichi. Thirty-two percent of all cards, against zero point one that actually pay. Three hundred and eighteen almosts for every win. The third glyph was never in play. Full table at betkyo dot com slash blog. Eighteen plus. Play responsibly.
 
 Full article: https://betkyo.com/en/blog/omikuji-priced-six-fortunes-a-30-9-percent-hit-rate-and-the-two-daikichi-card-that-pays-nothing/
+
+## Ontario lottery retailer scandal: 200 wins where luck gave 57
+
+Ontario, 1999 to 2006. Lottery store workers won about two hundred big prizes. Luck explains fifty-seven. It began with Bob Edmonds. His clerk said one ticket won a free ticket, and kept quiet about the other. That one had won two hundred fifty thousand dollars. She claimed it. He fought for three and a half years. The settlement was secret, so the CBC asked: how many big wins went to people who sell tickets? The math: sixty thousand sellers, playing one and a half times as much, among 8.9 million adults. The chance of two hundred or more by luck: below one in ten to the forty-eighth. Even on the lottery's own biggest figures, it was still about one in seven point six billion. The CEO was fired, and checkers now face the player. The math proved a pattern, not who cheated.
+
+Full article: https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/
 
 ## Jontay Porter: the under only the player can guarantee (13-to-1, frozen)
 
@@ -176,11 +224,23 @@ Thirty-seven numbers on the wheel. How many spins until one comes up twice? More
 
 Full article: https://betkyo.com/en/blog/that-number-again-priced-119-dice-rolls-8-roulette-spins-and-the-birthday-problem/
 
+## Ashley Revell's $135,300 on red, priced
+
+Las Vegas, Easter Sunday 2004. A man who sold everything put a hundred and thirty-five thousand dollars on red. The ball landed on red seven. He walked out with two hundred and seventy thousand, six hundred. On a double-zero wheel, red wins eighteen times in thirty-eight: a forty-seven percent shot. The bet cost him about seven thousand dollars on average. The swing was nineteen times bigger. Splitting it into ten smaller bets would have doubled him only one time in four. But twelve small bets on two numbers, each sized to land on the goal, double forty-seven point seven percent. Nothing at that table reaches forty-eight point six five: one red spin on a single-zero wheel. Of a thousand people making his bet, about five hundred and twenty-six lose it all. Full story on the Betkyo Journal.
+
+Full article: https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/
+
 ## Rock paper scissors odds: why ×1.97 is a 1.5% edge, not 1%
 
 Rock, paper, scissors against the dealer. A win pays one point nine seven times your stake. The dealer's hand is random. Whatever you throw wins, draws and loses one time in three. A draw just replays. So every run is really a coin flip: win or lose, fifty fifty. Half the time you get one point nine seven. That returns ninety-eight point five percent. Ride the streak and each win is the same bet again, on everything you have won so far. Cash out after five wins and the return is ninety-two point seven percent. After ten, eighty-six. The cheapest way to play is to bank the first win and start again. Full derivation at betkyo dot com slash blog. Eighteen plus. Play responsibly.
 
 Full article: https://betkyo.com/en/blog/rps-priced-the-1-97-win-a-1-5-percent-edge-per-win-and-how-it-compounds/
+
+## SatoshiDice: the dice game that was half of Bitcoin's transactions
+
+Bitcoin, 2012. A dice site with no accounts. You bet by sending bitcoin to an address. Every bet got an answer on the blockchain, win or lose. Two transactions per bet. So one dice game became about half of all Bitcoin transactions. The posted house edge was one point nine percent. But a flat fee came off every payout. On a small bet, the real cost was close to ten percent. Losers got one satoshi back, so Bitcoin changed its rules about tiny outputs. In 2013 the site sold for one hundred twenty-six thousand bitcoin. A posted edge is a floor. What you pay is the edge plus every fee around the bet.
+
+Full article: https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/
 
 ## Jerry & Marge Selbee: the $2M roll-down that made a $2 ticket worth $2.14
 
@@ -241,6 +301,18 @@ Full article: https://betkyo.com/en/blog/the-tran-organization-false-shuffles-42
 April 1980, live on Pennsylvania television. The Daily Number comes up six, six, six. The host had arranged it. Three machines, ten ping-pong balls each. Every ball except the fours and sixes was injected with white latex paint. That cut a thousand possible numbers down to eight. A one-dollar ticket paid five hundred. Honest, it was worth fifty cents. Rigged, about sixty-two dollars fifty. Two brothers bought about fourteen thousand tickets, roughly twenty-four hundred on six-six-six. On TV the balls looked normal. The money did not. Too many bets sat on eight numbers out of a thousand. The host, Nick Perry, was convicted in May 1981 and served two years. Most of the money was never paid. A draw is only as fair as whoever can touch the randomness. Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/the-triple-six-fix-1980-pennsylvania-lottery-weighted-balls-eight-numbers-and-the-bets-that-gave-it-away/
+
+## A reported $127M lost in a year, and a 30% discount: Watanabe, priced
+
+Las Vegas, 2007. A former Omaha businessman reportedly lost nearly a hundred and twenty-seven million dollars. To keep him, Caesars agreed to pay him a million dollars and raised his discount on losses to thirty percent. Thirty percent back turns a half-percent blackjack edge into point three five. Still the house's edge. Expecting to lose that much at that edge takes over half a million hands of fifty thousand dollars. That's almost eight hours a day, every day, for a whole year. Play that much, and the chance of ending the year ahead is about one percent or less. He left owing fourteen point seven million in markers. Never convicted, he settled them for a hundred thousand. A loss rebate pays a player who stops. For one who never stops, it's only a discount. Full story on the Betkyo Journal.
+
+Full article: https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/
+
+## Broke the bank at Monte Carlo in 1891, and a 6,000-franc cap: Charles Wells, priced
+
+Monte Carlo, 1891. An English engineer became the man who broke the bank. Breaking the bank meant one table ran through its day's cash, a hundred thousand francs, and play paused. But one bet could win at most six thousand francs. So a whole bank was only about seventeen maximum wins. Start with a hundred thousand, bet the maximum, and you break one bank thirty-seven percent of the time. Into a million francs? About one in three hundred. With no maximum, almost nine percent. He wrote to an investor that he'd won forty thousand pounds in five days. No one ever audited it. In 1893 that letter was read at the Old Bailey. Convicted of false pretences: eight years. The cap kept the bank safe. The song kept the legend. Full story on the Betkyo Journal.
+
+Full article: https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/
 
 
 

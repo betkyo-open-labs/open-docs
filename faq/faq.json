@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-11",
   "license": "CC BY 4.0",
-  "count": 739,
+  "count": 770,
   "items": [
     {
       "game": "dice",
@@ -488,6 +488,192 @@
       "q": "Is Andar Bahar provably fair?",
       "a": "Yes. Every Betkyo original commits to its randomness before you bet: a server seed fixed by its SHA-256 hash and mixed with your own client seed, or, for the shared-round games, a hash chain published in advance. The fairness page explains the exact scheme.",
       "source": "https://betkyo.com/en/guide/andar-bahar/"
+    },
+    {
+      "article": "smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty",
+      "q": "What was the SmartBillions hack?",
+      "a": "On 4–5 October 2017 two addresses each won 200 ETH from SmartBillions, an Ethereum lottery that had put 1,500 ETH into its contract as a public “hack us” prize. Tickets claimed after 256 blocks were settled against the lottery’s own cache of past block hashes, and 99.3% of that cache was empty; an empty entry decoded as 000000, so a bet on 000001 matched five of six digits and paid 20,000×.",
+      "source": "https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/"
+    },
+    {
+      "article": "smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty",
+      "q": "How much ETH was taken from SmartBillions?",
+      "a": "Players received 400.43 ETH in total, 400 of it in two payments of 200 ETH. That was about $117,000 at the 5 October 2017 price (the operator said $120,000). The owner withdrew the other 1,100 ETH of the 1,500 ETH prize.",
+      "source": "https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/"
+    },
+    {
+      "article": "smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty",
+      "q": "Did the attacker bet on zero because blockhash returns 0 after 256 blocks?",
+      "a": "Not quite. The contract checked the ticket’s age and never read an expired block hash. After 256 blocks it used its own cache instead, and the zero came from a cache slot that had never been filled. Both paid 200 ETH wins were bets on 000001, not 000000.",
+      "source": "https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/"
+    },
+    {
+      "article": "smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty",
+      "q": "Why did later winners get almost nothing?",
+      "a": "The contract paid at most half its balance per payment. After the owner withdrew 1,100 ETH it held 0.43 ETH, so six later claims with prizes of 1,400 ETH and 70,000 ETH on paper were paid 0.2127, 0.1064, 0.0532, 0.0266, 0.0133 and 0.0066 ETH. The rest is still recorded as owed and cannot be paid.",
+      "source": "https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/"
+    },
+    {
+      "article": "smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty",
+      "q": "Was the owner’s withdrawal a backdoor?",
+      "a": "Critics called it that. The function, coldStore, was in the published and verified source code with a comment describing it. The operator said there were no wins to pay at that moment; that was true of claimed wins, but five later jackpot tickets were already past 256 blocks and their results were fixed.",
+      "source": "https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/"
+    },
+    {
+      "article": "smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty",
+      "q": "Who won the SmartBillions prize?",
+      "a": "Only addresses are known (0x6245…DB69 and 0x7835…fDA6 for the two 200 ETH payments). No source names a person, and we do not guess.",
+      "source": "https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/"
+    },
+    {
+      "article": "powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow",
+      "q": "What was the PoWH hack?",
+      "a": "On 1 February 2018 the Ethereum token Proof of Weak Hands (POWH) paid 866.116049 ETH, its entire reserve, to one address. A bug in its transferFrom path checked the token owner’s balance but debited the caller, so an empty account wrapped to 2^256 − 1 tokens; selling 100 tokens against a supply of 9.496 then priced the sale at the whole reserve.",
+      "source": "https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/"
+    },
+    {
+      "article": "powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow",
+      "q": "How much ETH was taken from PoWH Coin?",
+      "a": "866.116049 ETH (866.116048810780129984 ETH to the wei), about $889,000 at Etherscan’s price of $1,026.19 on 1 February 2018. It was 90.1% of the ETH in the contract; the 94.88 ETH left were dividends already owed to holders.",
+      "source": "https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/"
+    },
+    {
+      "article": "powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow",
+      "q": "Was PoWH3D hacked?",
+      "a": "No drain of PoWH3D was found. The drained contract was PoWH Coin. PoWH3D was a rewrite created on 25 February 2018, 24 days later, without approve or transferFrom and with SafeMath; it still held about 1,989 ETH in December 2026.",
+      "source": "https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/"
+    },
+    {
+      "article": "powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow",
+      "q": "Why does 0 − 1 equal 2^256 − 1 in Solidity?",
+      "a": "Balances are 256-bit unsigned integers. Before Solidity 0.8.0 arithmetic was unchecked, so subtracting 1 from 0 wrapped around to the largest value, 2^256 − 1, a 78-digit number. Since 0.8.0 the same subtraction reverts by default.",
+      "source": "https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/"
+    },
+    {
+      "article": "powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow",
+      "q": "Why did the attacker sell only 100 tokens?",
+      "a": "Selling the whole wrapped balance made the price formula wrap the wrong way: the sale came to −192 wei and left the balance at zero. Selling 100 tokens when only 9.496 existed wrapped the remaining supply to a huge number whose exponential term came out as zero, so the price was the full reserve.",
+      "source": "https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/"
+    },
+    {
+      "article": "powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow",
+      "q": "Who did the PoWH hack?",
+      "a": "No source identifies who controlled the two addresses involved (0xB9cd…2774 and 0x945C…AB94), and we do not name or guess at anyone.",
+      "source": "https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/"
+    },
+    {
+      "article": "just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap",
+      "q": "What was Just-Dice?",
+      "a": "A Bitcoin dice site that went live on 20 June 2013 with a 1% house edge (a 50% roll paid 1.98×). Its “Be the Bank!” tab let any player put coins into the house bankroll and take a pro-rata share of every bet’s result, win or lose.",
+      "source": "https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/"
+    },
+    {
+      "article": "just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap",
+      "q": "How big was the Just-Dice bankroll?",
+      "a": "Over 9,000 BTC in the first week, 28,634.81 BTC on 7 July 2013 and a published peak of 63,000.11 BTC on 13 October 2013. The last bitcoin-era report, on 22 June 2014, was 53,279.65 BTC. These are the operator’s weekly published lists.",
+      "source": "https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/"
+    },
+    {
+      "article": "just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap",
+      "q": "What was the Just-Dice max profit rule?",
+      "a": "A player could win at most a fixed share of the bankroll on one bet, whatever chance they picked: 1% at launch and 0.5% by October 2013, cut to reduce volatility in the bankroll. The maximum bet adjusted after every bet.",
+      "source": "https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/"
+    },
+    {
+      "article": "just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap",
+      "q": "Was the Just-Dice cap related to the Kelly criterion?",
+      "a": "The site never said so, but the maths lines up exactly. With a 1% edge, the Kelly share of the bankroll for the house to risk is 1% at every win chance, so the launch cap was full Kelly and the 0.5% cap was half Kelly. Half Kelly cut the chance of the bankroll ever halving under max bets from about 50% to about 12.5% (calculations for this article).",
+      "source": "https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/"
+    },
+    {
+      "article": "just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap",
+      "q": "What happened with Nakowa on Just-Dice?",
+      "a": "In September 2013 the player known as Nakowa won close to 11,000 BTC, about $1.3 million, over one weekend. The site went from its highest-ever profit of about 7,000 BTC to about 2,000 BTC in the red (Daily Dot). In December 2013 he lost over 2,300 BTC in one session at max bets of 163 to 168 BTC. He was never identified.",
+      "source": "https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/"
+    },
+    {
+      "article": "just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap",
+      "q": "What was the 1,300 BTC Just-Dice incident?",
+      "a": "CoinDesk describes an operator bookkeeping error: a withdrawal was paid by hand without deducting it from the player’s balance, and the player gambled the leftover 1,300 BTC away. The operator later rolled back the bets made with the phantom balance.",
+      "source": "https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/"
+    },
+    {
+      "article": "just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap",
+      "q": "Why did Just-Dice stop taking bitcoin?",
+      "a": "On 23 June 2014 its operators disabled betting and deposits on Just-Dice and Doge-Dice, citing Canada’s new rules on “online currency”, days after Bill C-31 received royal assent on 19 June. They called the move temporary, and the site later reopened with a different coin, CLAM.",
+      "source": "https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/"
+    },
+    {
+      "article": "elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one",
+      "q": "Who was Elmer Sherwin?",
+      "a": "A man who won Nevada’s Megabucks progressive slot jackpot twice: $4.6 million at The Mirage on its opening night, 22 November 1989, aged 76, and $21.1 million at the Cannery in North Las Vegas on 15 September 2005, aged 92.",
+      "source": "https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/"
+    },
+    {
+      "article": "elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one",
+      "q": "What are the odds of winning Megabucks?",
+      "a": "The maker has never published them. The widely quoted figure, 1 in 49,836,032 per max-bet spin, comes from an outside reading of a late-1990s par sheet (368 stops on each of three reels). At $3 a spin that implies about $150 million of play per jackpot (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/"
+    },
+    {
+      "article": "elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one",
+      "q": "How much does Megabucks keep?",
+      "a": "More than an ordinary slot. Nevada’s Gaming Control Board figures show it kept 11.39% of what was played from 1994 to 2009 and 12.78% in 2019, when ordinary dollar slots paid back 93.6%.",
+      "source": "https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/"
+    },
+    {
+      "article": "elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one",
+      "q": "What are the odds of winning Megabucks twice?",
+      "a": "For two spins named in advance, 1 in 2.48 quadrillion, but that is not the relevant question. For a regular player who keeps playing after a first win, a second one in 16 years of steady play is roughly a 0.5% to 1.6% event at the quoted odds, and across all past winners a repeat somewhere is much more likely (illustrations; calculations for this article).",
+      "source": "https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/"
+    },
+    {
+      "article": "elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one",
+      "q": "Does a casino opening make a Megabucks jackpot more likely?",
+      "a": "No. The jackpot is linked across hundreds of machines and each spin is independent; the maker’s product manager told the Las Vegas Review-Journal in 2009 that openings have no effect on when it hits.",
+      "source": "https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/"
+    },
+    {
+      "article": "elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one",
+      "q": "When is Megabucks worth playing?",
+      "a": "In expected-value terms, almost never: even a $21.1 million meter left the game paying back about 92.6%, and the estimated break-even was around $28.5 to $32.2 million before annuity and tax effects (calculations for this article; Las Vegas Advisor; Wizard of Odds).",
+      "source": "https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/"
+    },
+    {
+      "article": "csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds",
+      "q": "What was CS:GO Lotto?",
+      "a": "A 2015–2016 website where players staked Counter-Strike: Global Offensive weapon skins in timed pools; one depositor, drawn at random with a chance equal to their share of the pool, won the pool minus a cut of up to 8%. It stopped operating in July 2016.",
+      "source": "https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/"
+    },
+    {
+      "article": "csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds",
+      "q": "Who owned CS:GO Lotto?",
+      "a": "According to the FTC, Trevor Martin (TmarTn) was president and Thomas Cassell (Syndicate) vice president of CSGOLotto, Inc., each owning 42.5%. The FTC says both promoted the site in videos without disclosing that ownership.",
+      "source": "https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/"
+    },
+    {
+      "article": "csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds",
+      "q": "What did the FTC do about CS:GO Lotto?",
+      "a": "It announced a settlement in September 2017, its first complaint against individual social media influencers, and made the order final on 28 November 2017. The two must disclose material connections and monitor paid endorsers until 2037. They neither admitted nor denied the allegations and paid no money.",
+      "source": "https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/"
+    },
+    {
+      "article": "csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds",
+      "q": "Did the FTC find CS:GO Lotto was rigged?",
+      "a": "No. The FTC record does not say so; the case was about undisclosed ownership and paid promotion. The site’s stated 8% house edge is consistent with its archived round data, where the house kept 7.86% and each depositor’s chance equalled their share.",
+      "source": "https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/"
+    },
+    {
+      "article": "csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds",
+      "q": "What was the house edge on CS:GO Lotto?",
+      "a": "Up to 8%, taken from each pool. Because a player’s chance equalled their share of the pool, every entry lost 8% of its stake on average, and re-staking winnings meant losing 8% of everything played over time (calculations for this article).",
+      "source": "https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/"
+    },
+    {
+      "article": "csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds",
+      "q": "Why do winning gambling clips prove nothing?",
+      "a": "Because the wins are what get posted. A channel that films 30 entries at about a 1-in-30 chance has a 63.6% chance of at least one big winning clip, while its expected result is a loss. Only the game’s rule, not its highlights, shows the odds (calculation for this article).",
+      "source": "https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/"
     },
     {
       "article": "richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change",

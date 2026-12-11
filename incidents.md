@@ -2,6 +2,14 @@
 
 Famous runs, heists, collapses and cons from the public record, each written up with the arithmetic that decided it. Summaries are the articles' own; sources are listed on each page.
 
+## [Elmer Sherwin: two Megabucks jackpots, 16 years apart, and the $150 million of spins behind each one](https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/)
+
+In 1989 a 76-year-old won $4.6 million on Nevada’s Megabucks slot on the night The Mirage opened. In 2005, aged 92, he won $21.1 million on the same game. We price the odds behind a Megabucks jackpot, who pays for the growing meter, and why a second win is rare for one person but not for the system.
+
+## [CS:GO Lotto: the owners on camera, an 8% cut, and why a winning clip proves nothing about the odds](https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/)
+
+In 2015 and 2016 two YouTube gaming creators with millions of subscribers posted videos of themselves gambling on a skin-gambling site. The FTC later said they owned it. We price the site’s 8% cut, work out how often a channel gets a winning clip to post, and show why no clip can reveal the odds.
+
 ## [FoMo3D’s first jackpot: one key, 11 stuffed blocks, 10,469 ETH, and why a last-buyer-wins game could only end this way](https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/)
 
 In August 2018 the Ethereum game FoMo3D paid 10,469 ETH, about $2.83 million, to whoever bought the last key before a countdown hit zero. The winner bought one key and then filled 11 blocks with transactions built to fail, so nobody else could buy for 174 seconds. We read the chain block by block, price the attack, and show why a last-buyer-wins game had no other way to end.

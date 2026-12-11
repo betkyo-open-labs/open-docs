@@ -2,6 +2,18 @@
 
 Short answers from the Betkyo Journal's Stories & Incidents category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Elmer Sherwin: two Megabucks jackpots, 16 years apart, and the $150 million of spins behind each one](https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/)
+
+_2026-12-08 · 9 min_
+
+Elmer Sherwin won Nevada’s **Megabucks** progressive slot twice: **$4.6 million** on 22 November 1989, the night The Mirage opened, and **$21.1 million** at the Cannery in North Las Vegas on 15 September 2005, aged 92. The game’s odds have never been published by its maker; an outside reading of a 1990s par sheet puts the top prize at **1 in 49,836,032** per max-bet spin. At $3 a spin that is about **$150 million** of play per jackpot, and the game kept **11–13%** of what it took in (Gaming Control Board), so the public loses about **$17–19 million** for every jackpot paid. Two named spins both hitting is 1 in 2.48 quadrillion, but that is the wrong question; across all regular players, a repeat winner is far less surprising (calculations for this article).
+
+## [CS:GO Lotto: the owners on camera, an 8% cut, and why a winning clip proves nothing about the odds](https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/)
+
+_2026-12-07 · 9 min_
+
+CS:GO Lotto let players stake Counter-Strike weapon skins in pools; one depositor, drawn at random with a chance equal to their share, took the pool less a fee of up to **8%**. The FTC says two YouTubers, its president and vice president, each owning **42.5%**, posted at least **20 videos** of themselves gambling on it without disclosing that, gambling with skins the company supplied, while paid influencers got **$2,500 to $55,000** each. The final order (November 2017) required disclosure and monitoring; they neither admitted nor denied the allegations, and there was no fine. The arithmetic: every entry loses **8%** on average, and a channel that films 30 long-shot tries has a **63.6%** chance of a big winning clip while expecting to lose money (calculations for this article).
+
 ## [FoMo3D’s first jackpot: one key, 11 stuffed blocks, 10,469 ETH, and why a last-buyer-wins game could only end this way](https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/)
 
 _2026-12-04 · 11 min_

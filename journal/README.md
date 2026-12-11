@@ -1,10 +1,10 @@
 # Betkyo Journal — index
 
-131 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
+136 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
 
+- [Crypto](journal/crypto.md) — 13 articles
+- [Stories & Incidents](journal/incidents.md) — 42 articles
 - [Math of Luck](journal/math.md) — 42 articles
-- [Crypto](journal/crypto.md) — 10 articles
-- [Stories & Incidents](journal/incidents.md) — 40 articles
 - [Game Notes](journal/notes.md) — 11 articles
 - [Japan & History](journal/history.md) — 10 articles
 - [Fairness Studies](journal/fairness.md) — 9 articles
@@ -12,6 +12,11 @@
 
 ## Latest
 
+- 2026-12-11 · [The SmartBillions hack, 2017: a lottery dared hackers with 1,500 ETH and lost 400 to a hash cache that was 99% empty](https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/)
+- 2026-12-10 · [The PoWH hack, 2018: 866 ETH paid out for 100 tokens that did not exist, and the 0 − 1 underflow behind it](https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/)
+- 2026-12-09 · [Just-Dice, 2013–2014: the Bitcoin dice site where players were the house, a 63,000 BTC bankroll, and the Kelly math behind its 0.5% cap](https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/)
+- 2026-12-08 · [Elmer Sherwin: two Megabucks jackpots, 16 years apart, and the $150 million of spins behind each one](https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/)
+- 2026-12-07 · [CS:GO Lotto: the owners on camera, an 8% cut, and why a winning clip proves nothing about the odds](https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/)
 - 2026-12-06 · [Richard Lustig: seven lottery prizes, a $40 method, and what his advice really changes in the odds](https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/)
 - 2026-12-05 · [SatoshiDice, 2012–2013: the dice game that was half of Bitcoin’s traffic, a 1.9% edge, and the 126,315 BTC sale](https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/)
 - 2026-12-04 · [FoMo3D’s first jackpot: one key, 11 stuffed blocks, 10,469 ETH, and why a last-buyer-wins game could only end this way](https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/)
@@ -22,11 +27,6 @@
 - 2026-11-26 · [The man who broke the bank at Monte Carlo: Charles Wells, a 100,000-franc table, a 6,000-franc cap and the £40,000 he claimed](https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/)
 - 2026-11-25 · [Terrance Watanabe: a reported $127 million lost in a year, a 30% discount on losses, and $14.7 million in markers settled for $100,000](https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/)
 - 2026-11-24 · [Harry Kakavas v Crown: A$1.479 billion turned over, A$20.5 million lost, and why Australia’s High Court found no exploitation](https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/)
-- 2026-11-23 · [Ashley Revell’s $135,300 on red, priced: the 47% spin, why splitting it was worse, and the long-shot plan that doubles more often](https://betkyo.com/en/blog/ashley-revell-135300-on-red-priced-the-47-percent-spin-and-the-long-shot-plan-that-doubles-more-often/)
-- 2026-11-20 · [Bill Benter: the horse-racing model that beat the Hong Kong tote, the 19% take it had to clear, and the $16 million Triple Trio he never cashed](https://betkyo.com/en/blog/bill-benter-the-horse-racing-model-that-beat-the-hong-kong-tote-and-the-16-million-triple-trio-he-never-cashed/)
-- 2026-11-19 · [Stefan Mandel and the 1992 Virginia Lottery: 7,059,052 combinations, a $27 million jackpot, and why buying every ticket was still a gamble](https://betkyo.com/en/blog/stefan-mandel-and-the-1992-virginia-lottery-7059052-combinations-27-million-and-why-buying-every-ticket-was-a-gamble/)
-- 2026-11-18 · [The fortune cookie Powerball: 110 second prizes where three to five were expected, and the $19.4 million bill](https://betkyo.com/en/blog/the-fortune-cookie-powerball-2005-110-second-prizes-where-3-to-5-were-expected-and-the-19-4-million-bill/)
-- 2026-11-17 · [Brian Molony: C$10.2 million from the bank, $75,000 a hand, and the math of winning it back](https://betkyo.com/en/blog/brian-molony-10-2-million-from-the-bank-75000-a-hand-and-the-math-of-winning-it-back/)
 
 ## Revised articles
 

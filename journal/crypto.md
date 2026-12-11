@@ -2,6 +2,24 @@
 
 Short answers from the Betkyo Journal's Crypto category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [The SmartBillions hack, 2017: a lottery dared hackers with 1,500 ETH and lost 400 to a hash cache that was 99% empty](https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/)
+
+_2026-12-11 · 9 min_
+
+On **4–5 October 2017** two addresses each took **200 ETH** from **SmartBillions**, an Ethereum lottery that had deposited **1,500 ETH** as a public “hack us” prize. An Ethereum contract can read only the last **256** block hashes, so for older tickets the lottery looked up the result in its own cache of past hashes. That cache was filled only when someone played, ten blocks at a time, and **99.3%** of it had never been written. An empty entry decoded as `000000`, so a **0.01 ETH** bet on `000001`, claimed after 256 blocks, matched five of six digits and paid **20,000×**. The owner withdrew the other **1,100 ETH** 13.5 minutes after the second win. Players received **400.43 ETH**, about **$117,000**.
+
+## [The PoWH hack, 2018: 866 ETH paid out for 100 tokens that did not exist, and the 0 − 1 underflow behind it](https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/)
+
+_2026-12-10 · 9 min_
+
+On **1 February 2018** an Ethereum token called **Proof of Weak Hands (POWH)**, launched from 4chan’s /biz/ board as an openly declared pyramid scheme, paid **866.116049 ETH** (about **$889,000** at that day’s price) to one address. Its `transferFrom` checked the owner’s balance but `sell` debited the caller, so a caller holding nothing went from **0 to 0 − 1 = 2^256 − 1** tokens. Selling **100 tokens** when only **9.496** existed then wrapped the supply, the price formula subtracted zero, and the sale was worth the **entire reserve**. It took **10 minutes 39 seconds** and about 0.014 ETH of gas. The drained contract was PoWH Coin; **PoWH3D**, the rewrite launched 24 days later without that function, was not drained.
+
+## [Just-Dice, 2013–2014: the Bitcoin dice site where players were the house, a 63,000 BTC bankroll, and the Kelly math behind its 0.5% cap](https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/)
+
+_2026-12-09 · 11 min_
+
+Just-Dice went live on **20 June 2013**: a Bitcoin dice game with a **1% house edge** (a 50% roll paid 1.98×) and one new idea, a “Be the Bank!” tab where any player could move coins into the house bankroll and take a pro-rata share of every bet, win or lose. Within a week investors had put in over **9,000 BTC**; the highest weekly total the operator published was **63,000.11 BTC**, on 13 October 2013. A player’s profit on one bet was capped at **1%** of the bankroll at launch and **0.5%** by October 2013. That 1% is exactly the Kelly fraction for the house at every win chance, so the cut was a move to half Kelly, which lowers the chance of the bankroll ever halving under max bets from about **50%** to about **12.5%**. The edge was real and still not enough on its own: in one September 2013 weekend a whale called Nakowa won close to **11,000 BTC**, and the site went from about 7,000 BTC of profit to about 2,000 BTC in the red. Just-Dice stopped taking bitcoin bets on **23 June 2014**, citing Canada’s new rules (calculations for this article).
+
 ## [SatoshiDice, 2012–2013: the dice game that was half of Bitcoin’s traffic, a 1.9% edge, and the 126,315 BTC sale](https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/)
 
 _2026-12-05 · 10 min_

@@ -152,6 +152,12 @@ April 2011. A former jockey sits down at the Tropicana and bets one hundred thou
 
 Full article: https://betkyo.com/en/blog/don-johnson-15-million-from-atlantic-city-and-the-20-percent-rebate-that-flipped-the-edge/
 
+## Just-Dice: a 63,000 BTC bankroll anyone could join, and an 11,000 BTC weekend
+
+June 2013. A Bitcoin dice site let any player become the house, and share in every bet. Just Dice kept a 1 percent edge: a 50 percent roll paid 1.98 times. Investors poured in over 9,000 bitcoin in the first week. The published bankroll peaked at 63,000 bitcoin in October 2013. One bet could win at most 1 percent of the bankroll. Later, half a percent. That 1 percent is exactly the Kelly fraction. Half a percent is half Kelly. In September 2013, a whale named Nakowa won close to 11,000 bitcoin in one weekend. The site went from 7,000 bitcoin of profit to 2,000 in the red. Owning the edge isn't winning.
+
+Full article: https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/
+
 ## A$1.479 billion bet, A$20.5M lost: Kakavas v Crown, priced
 
 Melbourne, 2005. A Gold Coast real estate agent began fourteen months of high-stakes baccarat at Crown. His bets added up to one point four eight billion dollars. He finished twenty point five million down. He sued. Three courts said no. In 2013, all seven High Court justices dismissed his appeal. Crown's baccarat edge was about one point three percent: an average price of nineteen million. He lost eleven million more than that. A result that bad happens about one time in five. A commission of point six five percent of turnover handed back half the edge. The tie paid eight to one, like a one-in-nine shot. It's one in ten and a half: the house keeps fourteen percent. Rebates lower the price. They never change its sign. Full story on the Betkyo Journal.
@@ -218,6 +224,12 @@ March twentieth, 2024. A Raptors bench player tells a bettor he's unwell. Then h
 
 Full article: https://betkyo.com/en/blog/jontay-porter-the-under-only-the-player-can-guarantee-and-the-bets-the-nba-just-removed/
 
+## PoWH hack: 866 ETH paid for 100 tokens that did not exist
+
+He sold 100 tokens of a coin with only 9.5 in existence, and got 866 ETH. January 2018: 4chan launches Proof of Weak Hands, a pyramid scheme that says so on the label. Within 13 hours the contract holds about 1,261 ETH. Its transfer checks the owner's balance, then takes the tokens from whoever made the call. The caller holds zero. Zero minus one, in a 256-bit counter, wraps to the maximum. Then he sells 100 tokens. The supply wraps, the price subtracts zero: the whole reserve. One withdrawal: 866 ETH, about 889,000 dollars, for 0.014 ETH of gas. Three weeks later, PoWH3D relaunched it with that function deleted. It was never drained.
+
+Full article: https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/
+
 ## A repeat by spin 8: the birthday problem on roulette and dice
 
 Thirty-seven numbers on the wheel. How many spins until one comes up twice? More likely than not by spin eight. It's the birthday problem. In a room of twenty-three people, two probably share a birthday. Signed-in dice: nine thousand nine hundred ninety-nine results. Even odds of a repeat by roll one hundred nineteen. Why so soon? A hundred nineteen rolls make seven thousand twenty-one pairs, and any pair can match. The roulette strip keeps sixteen spins. Only about one full strip in forty-six has no repeat. Twice in a row? One in thirty-seven. Exactly the chance of any other number. Each spin reads the server seed, your client seed and the nonce. Nothing in it reads the last result. That number again is the expected case, not a sign. Full numbers on the Betkyo Journal.
@@ -253,6 +265,18 @@ Full article: https://betkyo.com/en/blog/jerry-and-marge-selbee-27-million-in-ti
 A hundred dollars, a dollar a bet, about a cent of edge each. Ten thousand bets? Most bankrolls never get there. Dice at two x: half of all hundred-dollar bankrolls are gone by bet six thousand seven hundred twelve. Dice at ten x: by bet nineteen hundred forty. Limbo at a hundred x: by bet two hundred. Nearly the same price. The average stays near ten thousand. Only thirty-three, nineteen and seven percent of bankrolls ever reach it. At a hundred x, thirty-seven percent are gone in exactly a hundred bets: a hundred misses in a row. But after a hundred thousand bets, one point six seven percent still play, against point zero three one at two x. The multiplier barely moved the price. It changed the shape of the session. Pick the shape before you play. Full tables on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/how-long-100-dollars-lasts-priced-the-median-bet-count-at-x2-x10-and-x100/
+
+## Elmer Sherwin won the Megabucks jackpot twice: $4.6M, then $21.1M at 92
+
+Las Vegas, 1989. A 76-year-old hit a 4.6 million dollar Megabucks jackpot on the night The Mirage opened. He had put in 80 dollars of his own and 20 borrowed. Sixteen years later, aged 92, he hit the same jackpot again: 21.1 million dollars. The odds were never published. The best outside estimate is 1 in 49.8 million spins. At 3 dollars a spin, one jackpot takes about 150 million dollars of play. The game kept 11 to 13 percent, so players lose about 17 to 19 million for every jackpot paid. Twice looks impossible only if you multiply two single-spin odds. A regular who keeps playing changes the question. Every spin feeds the meter. The jackpot is the players' own money, handed back to one of them.
+
+Full article: https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/
+
+## SmartBillions hack: 400 ETH won by waiting out 256 blocks
+
+A bet of 0.01 ETH won 200, just by waiting two and a half hours. October 2017: an Ethereum lottery puts 1,500 ETH in its contract and says: hack us. Pick six hex digits. The winner is a future block's hash. Five matches pay 20,000 times. But a contract sees only the last 256 block hashes. For older tickets, it kept its own cache. The cache filled only when someone played. Over 99 percent stayed empty. An empty entry reads as all zeros. One address bets on five zeros and a one, waits 270 blocks, and claims 200 ETH. A second does the same. Then the owner pulls the other eleven hundred ETH out.
+
+Full article: https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/
 
 ## Squid Game token: $0.01 to $2,861 in six days, zero in five minutes
 

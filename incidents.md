@@ -2,6 +2,10 @@
 
 Famous runs, heists, collapses and cons from the public record, each written up with the arithmetic that decided it. Summaries are the articles' own; sources are listed on each page.
 
+## [Planet Poker, 1999: the online shuffle with 86 million decks instead of 52!, found from five cards](https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/)
+
+In 1999 an online poker room published its shuffle code to prove the game was fair. Security researchers read it, found that it could only ever deal 86.4 million decks, and built a program that knew every card at the table after the flop. We reran the arithmetic and the shuffle itself.
+
 ## [Elmer Sherwin: two Megabucks jackpots, 16 years apart, and the $150 million of spins behind each one](https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/)
 
 In 1989 a 76-year-old won $4.6 million on Nevada’s Megabucks slot on the night The Mirage opened. In 2005, aged 92, he won $21.1 million on the same game. We price the odds behind a Megabucks jackpot, who pays for the growing meter, and why a second win is rare for one person but not for the system.

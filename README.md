@@ -26,13 +26,13 @@ Betkyo is operated by Shirokane Interactive, holds no gambling licence at presen
 | Game | One line | Odds articles |
 |---|---|---|
 | [Dice](games/dice.md) | Dice is the purest expression of a crypto original: pick a target, roll under it, get paid. | 8 |
-| [Plinko](games/plinko.md) | Drop a ball down a pegboard and watch it bounce into a multiplier bucket. | 1 |
+| [Plinko](games/plinko.md) | Drop a ball down a pegboard and watch it bounce into a multiplier bucket. | 2 |
 | [RPS](games/rps.md) | Rock, paper, scissors against the dealer — the game everyone already knows, with a bet on it. | 1 |
 | [Hilo](games/hilo.md) | Call the next card higher or lower, and keep calling — every correct call multiplies your pot, and the multiplier itself never stops climbing.. | 3 |
 | [Baccarat](games/baccarat.md) | The table classic: bet Player or Banker, closest to nine wins. | 2 |
 | [Fugu](games/fugu.md) | A minefield with a Tokyo menu: reveal tiles, dodge the fugu, and watch your multiplier climb with every safe pick.. | 1 |
 | [Limbo](games/limbo.md) | Name your own multiplier — anything up to ×10,000 — then see if the round’s result clears it. | 8 |
-| [Chinchiro](games/chinchiro.md) | The izakaya dice duel: three dice against the dealer, best combination wins, top hands pay up to ×6.. | 3 |
+| [Chinchiro](games/chinchiro.md) | The izakaya dice duel: three dice against the dealer, best combination wins, top hands pay up to ×6.. | 4 |
 | [Keno](games/keno.md) | Pick up to 10 numbers out of 40, then watch ten balls drop. | 4 |
 | [Pagoda](games/pagoda.md) | Climb a nine-floor pagoda one safe panel at a time. | 4 |
 | [Wheel](games/wheel.md) | One wheel, one spin, everyone on it together — every player rides the same shared result. | 3 |
@@ -41,10 +41,10 @@ Betkyo is operated by Shirokane Interactive, holds no gambling licence at presen
 | [Dragon Road](games/dragon-road.md) | Ride win streaks across a wall of about 2,000 live baccarat tables. | 2 |
 | [BTC ×1000](games/btc-x1000.md) | Go long or short on the live Bitcoin price with up to 1000× leverage. | 3 |
 | [Tairyō](games/tairyo.md) | Tairyō (大漁 — “big catch”) is Betkyo’s fishing slot: 5 reels, 3 rows, 10 lines, where collector wilds gather the koi values on screen. | 3 |
-| [Omikuji](games/omikuji.md) | A shrine fortune slip you scratch open: match three symbols and the slip pays, up to ×100.. | 2 |
+| [Omikuji](games/omikuji.md) | A shrine fortune slip you scratch open: match three symbols and the slip pays, up to ×100.. | 3 |
 | [Fukubukuro](games/fukubukuro.md) | Lucky bags, Betkyo style: every bag pays something — the question is how much. | 2 |
 | [Roulette](games/roulette.md) | European single-zero roulette — one green pocket, not two, which is the version you want. | 5 |
-| [Sic Bo](games/sic-bo.md) | Three dice, one shake, a whole table of ways to bet it. | 3 |
+| [Sic Bo](games/sic-bo.md) | Three dice, one shake, a whole table of ways to bet it. | 4 |
 | [Bingo](games/bingo.md) | 38 balls, one card, seven pay lines — complete lines to win, with the top pattern paying ×500.. | 4 |
 | [Hanabi](games/hanabi.md) | A summer-festival slot where the reels end in fireworks — line wins build toward a top payout of ×2,000.. | 2 |
 | [Koban Flip](games/koban-flip.md) | Call the koban coin — heads or tails — and let it ride. | 4 |

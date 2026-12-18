@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-18",
   "license": "CC BY 4.0",
-  "count": 770,
+  "count": 811,
   "items": [
     {
       "game": "dice",
@@ -490,6 +490,180 @@
       "source": "https://betkyo.com/en/guide/andar-bahar/"
     },
     {
+      "article": "last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim",
+      "q": "How much does the last buyer lose in a last-buyer game?",
+      "a": "All of their stake, and with a price that grows by a factor r each time, that stake tends to (r − 1)/r of all the money ever paid in: 20% at ×1.25, 33.3% at ×1.5 and 50% at ×2. The share does not shrink as the chain gets longer.",
+      "source": "https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/"
+    },
+    {
+      "article": "last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim",
+      "q": "Why does the last buyer pay a third of everything at +50% a claim?",
+      "a": "The prices form a geometric series. At ×1.5 each new price equals half of everything paid before it, so the last price is about one third of the total. Calculation: share = r^(n−1)(r − 1)/(r^n − 1), which tends to (r − 1)/r.",
+      "source": "https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/"
+    },
+    {
+      "article": "last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim",
+      "q": "When is it worth joining a game where the next player pays you?",
+      "a": "Only if the chance that someone follows is above the break-even. At ×1.5 with a 1% fee you get 1.485 back per 1 paid when followed, so you need a follower with a chance of at least 67.3%. That chance falls as the price climbs.",
+      "source": "https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/"
+    },
+    {
+      "article": "last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim",
+      "q": "How did King of the Ether Throne price its throne?",
+      "a": "Each claim paid the previous monarch, less 1%, and raised the price by 50%. It started at 0.1 ETH on 6 February 2016 and reached a 96 ETH claim about 28 hours later; nobody paid the next price of 144 ETH.",
+      "source": "https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/"
+    },
+    {
+      "article": "king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas",
+      "q": "What happened with King of the Ether Throne?",
+      "a": "In February 2016 the Ethereum game sent payments to contract wallets with only the standard 2,300 gas. The wallets ran out of gas and refused them, and the game did not check, so three payments worth 98.043 ETH stayed in the contract. The developer refunded all three by hand on 19 February 2016.",
+      "source": "https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/"
+    },
+    {
+      "article": "king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas",
+      "q": "How much ether did King of the Ether Throne fail to pay?",
+      "a": "98.043 ETH: 42.273 ETH of compensation and two refunds of 7.77 and 48 ETH. The post-mortem’s timeline says 98.5, but its own three amounts and the three transfers on the chain add up to 98.043. That was about $465 at the price of 19 February 2016.",
+      "source": "https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/"
+    },
+    {
+      "article": "king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas",
+      "q": "What is the 2,300 gas stipend?",
+      "a": "When a Solidity contract of that time sent ether with send(), the receiver got a fixed 2,300 gas to run any code. Enough for a plain account, too little for most contract wallets, so the payment failed and send() returned false.",
+      "source": "https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/"
+    },
+    {
+      "article": "king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas",
+      "q": "Was King of the Ether Throne hacked?",
+      "a": "No. There was no attacker. It was a bug in the developer’s own contract, found by him from an unexpectedly high balance and explained in a public post-mortem.",
+      "source": "https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/"
+    },
+    {
+      "article": "king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas",
+      "q": "How did the King of the Ether Throne game work?",
+      "a": "Paying the claim price made you monarch. Your payment, less 1%, went to the monarch you replaced, and the price rose by 50%. It started at 0.1 ETH on 6 February 2016 and reached 96 ETH about 28 hours later.",
+      "source": "https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/"
+    },
+    {
+      "article": "eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks",
+      "q": "What was the EOSPlay hack?",
+      "a": "On 13 September 2019 an EOS account rented about 300 EOS of network capacity, jammed the chain and played EOSPlay’s dice game, whose roll came from the ID of a block ten blocks after the bet. Empty result blocks made the roll predictable: the attacker won 44 of the 48 rounds whose result block was empty, and 101 of 162 settled rounds overall.",
+      "source": "https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/"
+    },
+    {
+      "article": "eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks",
+      "q": "How much did EOSPlay lose?",
+      "a": "28,785.8441 EOS net on 13 September 2019, about $107,000 at that hour’s price: 240,480.4441 EOS paid out minus 211,694.6 EOS staked by the attacking account, all read from the chain.",
+      "source": "https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/"
+    },
+    {
+      "article": "eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks",
+      "q": "Where does the 30,000 EOS figure come from?",
+      "a": "It matches a single 30,000 EOS transfer from the attacking account to its own second account, made 42 seconds after the last payout. The net loss to the game was 28,786 EOS.",
+      "source": "https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/"
+    },
+    {
+      "article": "eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks",
+      "q": "Did the attacker win 75% of the rolls?",
+      "a": "No. 75% is the ideal of the plan (win on an empty block, re-roll a loss once). The chain shows 62.3% of settled rounds won. The re-roll rounds behaved like a coin flip, 35 wins in 68, and lost money; all the profit came from the empty-block rounds.",
+      "source": "https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/"
+    },
+    {
+      "article": "eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks",
+      "q": "Why is an empty block predictable?",
+      "a": "A block ID is a hash of the block header. With no transactions inside, the header holds little that is not known a moment before the block is made, so its ID can be worked out in advance. A game that takes its random number from that ID can then be read before it rolls.",
+      "source": "https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/"
+    },
+    {
+      "article": "eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks",
+      "q": "Who was behind the EOSPlay hack?",
+      "a": "Only account names are known (mumachayinmm and its sibling accounts). No one was publicly identified, and we do not name or guess at anyone.",
+      "source": "https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/"
+    },
+    {
+      "article": "planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards",
+      "q": "What was the Planet Poker shuffle bug?",
+      "a": "PlanetPoker’s shuffle, published in its FAQ in 1999, seeded its random numbers with the milliseconds since midnight, so it could deal only 86,400,000 different decks instead of 52! (about 8 × 10^67). Researchers showed the deck could be worked out from five known cards.",
+      "source": "https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/"
+    },
+    {
+      "article": "planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards",
+      "q": "How did the researchers predict the cards?",
+      "a": "They synced their program with the game server’s clock, which narrowed the possible seeds to about 200,000. With their two pocket cards and the three flop cards, the program searched those shuffles and found the one exact match, which revealed every other card.",
+      "source": "https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/"
+    },
+    {
+      "article": "planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards",
+      "q": "What was the off-by-one error?",
+      "a": "The code chose swap positions with random(51) + 1, which gives 1 to 51 and never 52. As a result the 52nd card could never end in the 52nd place; in our run of 200,000 shuffles it happened zero times, against about 3,846 for a fair shuffle.",
+      "source": "https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/"
+    },
+    {
+      "article": "planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards",
+      "q": "Did anyone win money with the Planet Poker flaw?",
+      "a": "The researchers’ 1999 article describes a demonstration, not losses, and we found no record of money being taken with it. The software maker, ASF Software, changed its shuffle after the researchers contacted it.",
+      "source": "https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/"
+    },
+    {
+      "article": "governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block",
+      "q": "What was GovernMental?",
+      "a": "An Ethereum game launched in March 2016 that ran openly as a Ponzi scheme. Lenders of at least 1 ETH were promised 110% back from later lenders; if nobody lent for 12 hours, the last lender won the jackpot.",
+      "source": "https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/"
+    },
+    {
+      "article": "governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block",
+      "q": "Why was the GovernMental jackpot stuck?",
+      "a": "Paying it required clearing a list of 490 creditors first, one storage write per entry. That needed a little over 5 million gas, while every block from late April to May had a limit of 4,712,388, so all claims ran out of gas.",
+      "source": "https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/"
+    },
+    {
+      "article": "governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block",
+      "q": "Was the GovernMental jackpot ever paid?",
+      "a": "Yes. On 17 June 2016, after the block gas limit had risen to 5,086,255, a claim with a gas limit of 99.76% of the block went through and paid 1,098.6932 ETH to the last lender, 52 days after the timer ran out.",
+      "source": "https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/"
+    },
+    {
+      "article": "governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block",
+      "q": "What happened to the other lenders?",
+      "a": "The reset deleted the list. 237 creditors were still waiting at that moment, owed 396.2464 ETH in total, and they received nothing.",
+      "source": "https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/"
+    },
+    {
+      "article": "eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart",
+      "q": "What was the EOSBet hack?",
+      "a": "EOSBet, a dice game on the EOS blockchain, was hacked twice in 2018. On 14 September an attacker called the casino’s own transfer action directly and placed 39 bets (38,101 EOS) without sending EOS; EOSBet lost 44,427.4302 EOS. On 15 October a second attacker forwarded receipts for transfers between his own accounts, and 142,845 EOS left EOSBet’s hot wallet.",
+      "source": "https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/"
+    },
+    {
+      "article": "eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart",
+      "q": "How much EOS did EOSBet lose?",
+      "a": "187,272 EOS by its own two statements: 44,427.4302 EOS in September and 142,845 EOS in October, about $977,000 at the prices of those hours. The often-quoted 40,000 and 65,000 EOS are a press rounding and three exchange deposits by the attacker.",
+      "source": "https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/"
+    },
+    {
+      "article": "eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart",
+      "q": "Where does the 65,000 EOS figure come from?",
+      "a": "From three deposits the October attacker made to one exchange: 20,000, 30,000 and 15,000 EOS. The blocks show 138,046 EOS sent to two exchanges in total, and EOSBet said 142,845 EOS left its hot wallet.",
+      "source": "https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/"
+    },
+    {
+      "article": "eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart",
+      "q": "What is a fake transfer notification on EOS?",
+      "a": "The token contract notifies the sender and receiver of every transfer, and a notified contract can forward that notice to a third account. In October 2018 EOSBet treated a forwarded notice as a deposit because it checked only that it was not the sender, never that it was the receiver.",
+      "source": "https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/"
+    },
+    {
+      "article": "eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart",
+      "q": "Were the dice rigged in the EOSBet hack?",
+      "a": "No. Every roll followed the game’s rules at a 1.5% house edge. In September the attacker simply paid nothing for losing bets; his 39 free bets returned about 1.18 times their expected payout, with 58% of the stake winning against a fair 49%.",
+      "source": "https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/"
+    },
+    {
+      "article": "eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart",
+      "q": "Who hacked EOSBet?",
+      "a": "Only account names are known (aabbccddeefg in September; whoiswinner1 and ilovedice123 in October). No one was publicly identified, and we do not name or guess at anyone.",
+      "source": "https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/"
+    },
+    {
       "article": "smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty",
       "q": "What was the SmartBillions hack?",
       "a": "On 4–5 October 2017 two addresses each won 200 ETH from SmartBillions, an Ethereum lottery that had put 1,500 ETH into its contract as a public “hack us” prize. Tickets claimed after 256 blocks were settled against the lottery’s own cache of past block hashes, and 99.3% of that cache was empty; an empty entry decoded as 000000, so a bet on 000001 matched five of six digits and paid 20,000×.",
@@ -524,6 +698,78 @@
       "q": "Who won the SmartBillions prize?",
       "a": "Only addresses are known (0x6245…DB69 and 0x7835…fDA6 for the two 200 ETH payments). No source names a person, and we do not guess.",
       "source": "https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/"
+    },
+    {
+      "article": "cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet",
+      "q": "What are the odds in chō-han?",
+      "a": "Two dice land 36 ways. The sum is even (chō) on 18 of them and odd (han) on 18, so each is exactly 50%. Doubles (zorome) are 6 of the 36, or 16.67%.",
+      "source": "https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/"
+    },
+    {
+      "article": "cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet",
+      "q": "What does chō-han pay on Betkyo?",
+      "a": "Chō and han return ×1.98 of the stake and zorome returns ×5.94. Each bet returns 99% on average (18/36 × 1.98 = 6/36 × 5.94 = 0.99), so the house edge is 1.00% on all three.",
+      "source": "https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/"
+    },
+    {
+      "article": "cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet",
+      "q": "There are 12 even calls and only 9 odd ones. Is even more likely?",
+      "a": "No. The 21 traditional calls do not tell the dice apart, so a mixed roll like 3-4 counts two ways and a double counts one. Chō’s 12 calls cover 18 rolls and han’s 9 calls cover 18 rolls.",
+      "source": "https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/"
+    },
+    {
+      "article": "cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet",
+      "q": "Does a double win a chō bet?",
+      "a": "Yes. A double is twice one face, so its sum is always even. The six doubles are six of chō’s eighteen winning rolls. Each round takes one bet, so you choose between chō at ×1.98 and zorome at ×5.94.",
+      "source": "https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/"
+    },
+    {
+      "article": "cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet",
+      "q": "Is zorome a worse bet than chō or han?",
+      "a": "Not in price: all three cost 1.00% of the stake on average. Zorome swings more than twice as widely (a standard deviation of 2.21 stakes per round against 0.99) and goes ten rounds without a win about 16% of the time.",
+      "source": "https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/"
+    },
+    {
+      "article": "cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet",
+      "q": "How does this compare with the original Edo game?",
+      "a": "The old game paid a true ×2 on the even chance and the house took an open share of winning bets. Here the price is inside the return instead: ×1.98 is equivalent to a 2% cut of the winnings on chō and han.",
+      "source": "https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/"
+    },
+    {
+      "article": "amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair",
+      "q": "What is amidakuji?",
+      "a": "A Japanese paper lottery, known in English as ghost leg. One vertical line is drawn per player, outcomes are hidden at the bottom, short rungs join neighbouring lines, and each player follows a line down, crossing every rung it meets.",
+      "source": "https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/"
+    },
+    {
+      "article": "amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair",
+      "q": "Can two lines end on the same result in amidakuji?",
+      "a": "No. A rung only swaps the two travellers on neighbouring lines, so however many rungs are drawn, each line still ends on a different slot. A ladder is a permutation of its lines.",
+      "source": "https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/"
+    },
+    {
+      "article": "amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair",
+      "q": "Is a hand-drawn amidakuji fair?",
+      "a": "It is fair as long as nobody knows where the outcomes sit when the lines are picked, which is why they are hidden. The ladder itself is not an even shuffle: with 8 lines and 8 random rungs the leftmost line ends in its own column 47.9% of the time instead of 12.5%, and reaches the far slot once in 137,257 sheets.",
+      "source": "https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/"
+    },
+    {
+      "article": "amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair",
+      "q": "Why is it called amidakuji?",
+      "a": "In its early form, in the Muromachi period, the lines were drawn spreading out from a centre. The pattern resembled the rays of the halo behind Amida Buddha, and the lottery was named after it.",
+      "source": "https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/"
+    },
+    {
+      "article": "amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair",
+      "q": "Does it matter which line I pick in Betkyo’s Amidakuji?",
+      "a": "No. The arrangement is drawn from all 40,320 orders of the eight lines with equal chance, so every line reaches every slot one time in eight. The average return is 99% on every line at every level.",
+      "source": "https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/"
+    },
+    {
+      "article": "amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair",
+      "q": "What is the house edge in Betkyo’s Amidakuji?",
+      "a": "1.00% at Low, Medium and High. The eight slot multipliers add up to ×7.92 at each level and each slot is one chance in eight: 7.92 ÷ 8 = 0.99.",
+      "source": "https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/"
     },
     {
       "article": "powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow",

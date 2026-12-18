@@ -16,6 +16,7 @@ Every Plinko round is derived from a server seed committed by SHA-256 hash befor
 ## Odds and derivations
 
 - [Plinko, priced: why the middle bucket pays ×0.2 and the edge pays ×1,000](https://betkyo.com/en/blog/plinko-priced-the-binomial-behind-every-board/) — A Plinko board is a coin flipped once per row. That single fact fixes the odds of every bucket on every board, and it lets the whole multiplier table — 27 boards, from 8 rows on low risk to 16 rows on high — be priced by hand. The centre is where the ball goes; the edge is where the money is; and the two are the same curve read from opposite ends.
+- [Amidakuji: the ladder lottery where no two lines collide, and why a hand-drawn one is not an even draw](https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/) — Draw a line per person, add some rungs, follow your line down. Japan has settled who pays and who goes first this way for centuries. Two facts about it are worth knowing: the rungs can never send two people to the same prize, and a ladder with only a handful of rungs is far from an even draw. With eight lines and eight rungs, the leftmost line ends under itself 48% of the time and reaches the far prize once in 137,257 sheets.
 
 ## Datasets
 

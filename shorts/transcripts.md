@@ -86,6 +86,18 @@ A one percent house edge. Can you see it? Not in one roll. Not in a thousand. Di
 
 Full article: https://betkyo.com/en/blog/how-many-bets-before-the-edge-shows-priced-the-40000-rolls-that-hide-a-1-percent-house-edge/
 
+## EOSBet hack: 187,272 EOS taken by two forged deposits
+
+A dice game paid out 44,000 EOS on bets that were never paid for. September 2018: EOSBet calls itself the biggest app on EOS. You send coins, you roll. One account skips the payment. It calls the game's transfer action directly, 39 times. Losing costs nothing. Winning pays real coins. It takes under twelve minutes. The team patches it, and publishes its code. 31 days later, two accounts send each other real EOS, and forward the receipts to the game. The game checked who sent the coins. It never checked who received them. Another one hundred forty-two thousand, eight hundred and forty-five EOS is gone. Two forged deposits: 187,272 EOS.
+
+Full article: https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/
+
+## EOSPlay hack: 28,786 EOS won by emptying the blocks
+
+In 2019, the EOS dice game EOSPlay rolled from a block made ten blocks after each bet. An attacker paid 300 EOS for rented network capacity and jammed the chain with junk work. Few others got in, so result blocks came out empty, and an empty block's ID is predictable. Rounds with an empty result block: 44 wins in 48. When a loss was coming, one extra transaction reshuffled it. A coin flip: 35 wins in 68. 174 rounds in 57 minutes: 211,695 EOS in, 240,480 EOS out. EOSPlay stopped settling, left 23,460 EOS of bets open, and switched the game off. Net take: twenty-eight thousand, seven hundred and eighty-six EOS, about 107,000 dollars. Not the 30,000 in the headlines.
+
+Full article: https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/
+
 ## The Eudaemons: a roulette computer hidden in a shoe
 
 Las Vegas, 1981. A computer hidden in a shoe tells a player where to bet. The ball lands on thirteen. Physics students timed the ball with a toe switch, in the fifteen seconds before bets close. The shoe computer picked one of eight slices of the wheel, and buzzed it to the bettor through solenoids. The book said the system was worth up to forty-four percent. The man who built it says about twenty. In a simple model, that gap is about two pockets of blur in the prediction. Small errors cost a lot of edge. Then the solenoids started twitching at random. Casino electronics had swamped the radio link. They won about ten thousand dollars in all. In 1985 Nevada made such devices a felony. None of them was charged. On Betkyo's wheel there is no ball to time. Full story on the Betkyo Journal.
@@ -121,6 +133,12 @@ Full article: https://betkyo.com/en/blog/full-tilt-poker-390-million-owed-60-mil
 Four Texas Lottery top prizes, one woman. AP put the odds at one in eighteen septillion. Joan Ginther, a former math professor, won about twenty point four million dollars from 1993 to 2010. But that figure assumes her four winning tickets were the only four tickets she ever bought. Records showed twenty-eight prizes of a thousand dollars or more. Experts estimated over eighty thousand tickets. At one in six hundred thousand a ticket, that volume puts three top prizes near one in twenty-eight hundred. The fifty-dollar game that paid her ten million returned about seventy-seven cents on the dollar. Nothing on record says she cheated. A magazine's theory was never proven, and she was never charged. The real question about any big win: how many people were trying? Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/joan-ginther-four-texas-lottery-jackpots-and-why-1-in-18-septillion-answers-the-wrong-question/
+
+## GovernMental: 1,098.69 ETH jackpot unpaid for 52 days
+
+A game owed one player 1,098 ETH, and for 52 days nobody could pay. 2016: GovernMental, an Ethereum Ponzi game. Lend 1 ETH, get 1.1 back later. If nobody lent for 12 hours, the last lender took the whole jackpot. On 25 April the last lender put in 1 ETH. Twelve hours passed. To pay him, the contract first had to erase its list of 490 lenders. Every claim ran out of gas. A block held 4.7 million; the claim needed over 5 million. On 17 June the network's limit had risen, and a claim finally went through. The winner got 1,098.69 ETH. The 237 lenders still waiting got nothing.
+
+Full article: https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/
 
 ## Hamster Kombat: 300M players, a 60B-token airdrop, and the month they left
 
@@ -163,6 +181,18 @@ Full article: https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-wh
 Melbourne, 2005. A Gold Coast real estate agent began fourteen months of high-stakes baccarat at Crown. His bets added up to one point four eight billion dollars. He finished twenty point five million down. He sued. Three courts said no. In 2013, all seven High Court justices dismissed his appeal. Crown's baccarat edge was about one point three percent: an average price of nineteen million. He lost eleven million more than that. A result that bad happens about one time in five. A commission of point six five percent of turnover handed back half the edge. The tie paid eight to one, like a one-in-nine shot. It's one in ten and a half: the house keeps fourteen percent. Rebates lower the price. They never change its sign. Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/
+
+## King of the Ether Throne: 98 ETH bounced on 2,300 gas
+
+In 2016, an Ethereum game sold a throne whose price rose by half at every claim. Your payment, less one percent, went to the monarch you replaced. From zero point one ether at launch, the price reached ninety-six ether in about twenty-eight hours. But the game paid with only two thousand three hundred gas, and contract wallets needed more. The wallets refused the money, the game never checked, and kept it. Three payments bounced: forty-two, seven point seven seven, and forty-eight ether. Twelve days later, the developer swept the contract and paid all three back by hand. His post-mortem says ninety-eight point five ether. The chain adds up to ninety-eight point oh four three.
+
+Full article: https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/
+
+## Last-buyer game math: the last buyer pays a third of it all
+
+In a game where each new buyer pays the one before, someone is always last. Here is what that costs. Say the price rises fifty percent at every claim, like a famous 2016 Ethereum throne. Each buyer who gets followed is paid about one and a half times their stake. Add up every payment, and the last price is always about one third of the total. Eighteen claims from zero point one ether: two hundred and ninety-five paid in. The last buyer put in ninety-eight. One player in eighteen loses, but that player holds a third of all the money. To break even, you need someone to follow you at least sixty-seven percent of the time. At double each time, the last buyer holds half. The rule: r minus one, over r.
+
+Full article: https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/
 
 ## Richard Lustig: 7 lottery wins and what his tips really change
 
@@ -217,6 +247,12 @@ Full article: https://betkyo.com/en/blog/omikuji-priced-six-fortunes-a-30-9-perc
 Ontario, 1999 to 2006. Lottery store workers won about two hundred big prizes. Luck explains fifty-seven. It began with Bob Edmonds. His clerk said one ticket won a free ticket, and kept quiet about the other. That one had won two hundred fifty thousand dollars. She claimed it. He fought for three and a half years. The settlement was secret, so the CBC asked: how many big wins went to people who sell tickets? The math: sixty thousand sellers, playing one and a half times as much, among 8.9 million adults. The chance of two hundred or more by luck: below one in ten to the forty-eighth. Even on the lottery's own biggest figures, it was still about one in seven point six billion. The CEO was fired, and checkers now face the player. The math proved a pattern, not who cheated.
 
 Full article: https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/
+
+## Planet Poker shuffle: 86 million decks, found from 5 cards
+
+In 1999, a program could see every card in an online poker game after the flop. Planet Poker published its shuffle code, to show the game was fair. A real deck can come out 52 factorial ways. That's an 8 followed by 67 digits. This shuffle was seeded by the clock: milliseconds since midnight. Only 86.4 million decks. Synced to the server's clock, the researchers cut that to about 200,000. Your two cards and the three on the flop were enough to find the whole deck. And an off-by-one bug meant the last card could never stay last. Researchers showed it, and the software maker changed its shuffle.
+
+Full article: https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/
 
 ## Jontay Porter: the under only the player can guarantee (13-to-1, frozen)
 

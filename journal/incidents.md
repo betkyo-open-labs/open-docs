@@ -2,6 +2,12 @@
 
 Short answers from the Betkyo Journal's Stories & Incidents category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Planet Poker, 1999: the online shuffle with 86 million decks instead of 52!, found from five cards](https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/)
+
+_2026-12-14 · 6 min_
+
+In **September 1999** researchers at Reliable Software Technologies showed that the shuffle used by **PlanetPoker**, which the site had published to prove its fairness, was badly broken. It seeded its random numbers with the **milliseconds since midnight**, so it could deal only **86,400,000** different decks out of **52!** (about 8 × 10^67). After syncing with the server clock they cut that to **about 200,000**, and with their **two pocket cards and the three flop cards** their program found the exact deck in real time. An off-by-one bug also meant **card 52 could never end in place 52**: in our run of 200,000 shuffles it happened **0** times. The software maker changed its shuffle after they got in touch.
+
 ## [Elmer Sherwin: two Megabucks jackpots, 16 years apart, and the $150 million of spins behind each one](https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/)
 
 _2026-12-08 · 9 min_

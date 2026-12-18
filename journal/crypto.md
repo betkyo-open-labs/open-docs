@@ -2,6 +2,30 @@
 
 Short answers from the Betkyo Journal's Crypto category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [King of the Ether Throne, 2016: the game where the crown changed hands but 98 ETH of payments bounced](https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/)
+
+_2026-12-17 · 7 min_
+
+King of the Ether Throne launched on Ethereum on **6 February 2016**. Paying the claim price made you monarch; your payment, less 1%, went to the monarch you deposed, and the price rose by 50%. When the deposed monarch held their ether in a **contract wallet**, the game’s payment arrived with only **2,300 gas**, the wallet ran out and refused it, and the game carried on as if it had paid. Three payments bounced: **42.273, 7.77 and 48 ETH, 98.043 ETH** in all (the post-mortem’s timeline says 98.5). On **19 February** the developer swept the contract and sent all three back by hand, about **$465** at that day’s price.
+
+## [EOSPlay, 2019: the dice game that rolled from a future block, and the attacker who made the blocks empty](https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/)
+
+_2026-12-17 · 9 min_
+
+EOSPlay was a dice game on the EOS blockchain that took each roll from the ID of the block **ten blocks after the bet**. On **13 September 2019** (18:47–19:45 UTC) an account named `mumachayinmm` rented about **300 EOS** of network capacity, jammed the chain with throw-away work and played **174 rounds**. When a result block came out empty, its ID could be known in advance: in those **48 rounds the attacker won 44**. Over all 162 settled rounds it won **101 (62.3%)**, not “every roll”. The chain gives the net take from the game as **28,785.8441 EOS, about $107,000**. The “30,000 EOS” in every headline matches one round-number transfer the attacker made to its own second account 42 seconds after the last payout.
+
+## [GovernMental, 2016: a 1,098 ETH jackpot nobody could pay for 52 days, and the 490-name list that cost more gas than a block](https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/)
+
+_2026-12-13 · 6 min_
+
+**GovernMental** was an Ethereum game in which lenders put in at least 1 ETH and were promised 110% back from later lenders. If nobody lent for **12 hours**, the last lender won the jackpot. The last loan came on **25 April 2016**; the payout first had to wipe a list of **490 lenders**, which needed more gas than the block limit of **4,712,388**. Every claim failed for **52 days**, until the limit rose and a claim went through on **17 June 2016**: **1,098.6932 ETH** to the last lender. The **237** lenders still waiting, owed **396.2464 ETH**, got nothing.
+
+## [The EOSBet hacks, 2018: a dice house robbed twice in 31 days, by a bet it never received and a receipt that was not its own](https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/)
+
+_2026-12-12 · 10 min_
+
+EOSBet, a dice game on the EOS blockchain, was hacked twice in 2018. On **14 September** an account called the casino’s own `transfer` action directly, placing **39 bets worth 38,101 EOS without sending any EOS**; winning bets were paid for real, **44,427.4302 EOS** in all. On **15 October**, 31 days later, a second attacker moved real EOS between two of his own accounts and forwarded the receipts to the casino, which never checked that it was the recipient: **142,845 EOS** left its hot wallet, by EOSBet’s own figure. The widely quoted “65,000 EOS” is three of the attacker’s exchange deposits, not the loss. Total: **187,272 EOS**, about **$977,000** at the prices of those hours.
+
 ## [The SmartBillions hack, 2017: a lottery dared hackers with 1,500 ETH and lost 400 to a hash cache that was 99% empty](https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/)
 
 _2026-12-11 · 9 min_

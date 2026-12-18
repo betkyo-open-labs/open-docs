@@ -2,6 +2,24 @@
 
 Short answers from the Betkyo Journal's Math of Luck category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Last-buyer games priced: why the last buyer pays a third of everything when the price rises 50% a claim](https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/)
+
+_2026-12-18 · 6 min_
+
+In a game where each new buyer pays the previous one and the price rises by a factor **r** every time, the last buyer’s stake tends to **(r − 1) / r of all the money ever paid in**: **20%** at ×1.25, **33.3%** at ×1.5, **50%** at ×2. That buyer is one player out of many but holds a fixed slice of the total, and loses all of it. Everyone before was paid **1.485 times** their stake at ×1.5 with a 1% fee, so a claim only breaks even if someone follows with a chance of at least **67.3%**. In King of the Ether Throne (2016), 0.1 ETH became a 96 ETH claim after 17 steps, and nobody paid the next price.
+
+## [Chō-han, priced: ×1.98 on even or odd, ×5.94 on doubles, and the 21 calls that hide an even bet](https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/)
+
+_2026-12-11 · 7 min_
+
+Chō-han is a bet on two dice: **chō** (the sum is even), **han** (the sum is odd), or, at our table, **zorome** (any double). Of the 36 ordered rolls, **18 are even, 18 are odd and 6 are doubles**. Chō and han return **×1.98**; zorome returns **×5.94**. The arithmetic is the same for all three: 18/36 × 1.98 = 6/36 × 5.94 = **0.99**, a **1.00% house edge** whichever bet you make. A fair price would be ×2 and ×6; the difference, 0.02 and 0.06, is the whole cost of the game. A double is always even, so the six zorome rolls are six of chō’s eighteen.
+
+## [Amidakuji: the ladder lottery where no two lines collide, and why a hand-drawn one is not an even draw](https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/)
+
+_2026-12-11 · 8 min_
+
+**Amidakuji (あみだくじ)** is the Japanese ladder lottery, called **ghost leg** in English: vertical lines, one per player, joined by short rungs; you follow your line down and turn at every rung. Because a rung only swaps two neighbours, **no two lines can ever end on the same prize**. But the draw is only even if there are enough rungs: with 8 lines and 8 rungs placed at random, the leftmost line stays in its own column **47.9%** of the time (an even draw would be 12.5%). Our Amidakuji avoids that by drawing the arrangement first, with all **40,320** orders of eight lines equally likely, and then drawing the rungs that carry it out. A line reaches each prize slot **one time in eight**; the eight slots add up to **×7.92** at every risk level, so the return is 7.92 ÷ 8 = **99%** and the house edge is **1.00%**.
+
 ## [Richard Lustig: seven lottery prizes, a $40 method, and what his advice really changes in the odds](https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/)
 
 _2026-12-06 · 9 min_

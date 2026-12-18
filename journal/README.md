@@ -1,10 +1,10 @@
 # Betkyo Journal — index
 
-136 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
+144 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
 
-- [Crypto](journal/crypto.md) — 13 articles
-- [Stories & Incidents](journal/incidents.md) — 42 articles
-- [Math of Luck](journal/math.md) — 42 articles
+- [Math of Luck](journal/math.md) — 45 articles
+- [Crypto](journal/crypto.md) — 17 articles
+- [Stories & Incidents](journal/incidents.md) — 43 articles
 - [Game Notes](journal/notes.md) — 11 articles
 - [Japan & History](journal/history.md) — 10 articles
 - [Fairness Studies](journal/fairness.md) — 9 articles
@@ -12,21 +12,21 @@
 
 ## Latest
 
+- 2026-12-18 · [Last-buyer games priced: why the last buyer pays a third of everything when the price rises 50% a claim](https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/)
+- 2026-12-17 · [King of the Ether Throne, 2016: the game where the crown changed hands but 98 ETH of payments bounced](https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/)
+- 2026-12-17 · [EOSPlay, 2019: the dice game that rolled from a future block, and the attacker who made the blocks empty](https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/)
+- 2026-12-14 · [Planet Poker, 1999: the online shuffle with 86 million decks instead of 52!, found from five cards](https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/)
+- 2026-12-13 · [GovernMental, 2016: a 1,098 ETH jackpot nobody could pay for 52 days, and the 490-name list that cost more gas than a block](https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/)
+- 2026-12-12 · [The EOSBet hacks, 2018: a dice house robbed twice in 31 days, by a bet it never received and a receipt that was not its own](https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/)
 - 2026-12-11 · [The SmartBillions hack, 2017: a lottery dared hackers with 1,500 ETH and lost 400 to a hash cache that was 99% empty](https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/)
+- 2026-12-11 · [Chō-han, priced: ×1.98 on even or odd, ×5.94 on doubles, and the 21 calls that hide an even bet](https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/)
+- 2026-12-11 · [Amidakuji: the ladder lottery where no two lines collide, and why a hand-drawn one is not an even draw](https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/)
 - 2026-12-10 · [The PoWH hack, 2018: 866 ETH paid out for 100 tokens that did not exist, and the 0 − 1 underflow behind it](https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/)
 - 2026-12-09 · [Just-Dice, 2013–2014: the Bitcoin dice site where players were the house, a 63,000 BTC bankroll, and the Kelly math behind its 0.5% cap](https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/)
 - 2026-12-08 · [Elmer Sherwin: two Megabucks jackpots, 16 years apart, and the $150 million of spins behind each one](https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/)
 - 2026-12-07 · [CS:GO Lotto: the owners on camera, an 8% cut, and why a winning clip proves nothing about the odds](https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/)
 - 2026-12-06 · [Richard Lustig: seven lottery prizes, a $40 method, and what his advice really changes in the odds](https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/)
 - 2026-12-05 · [SatoshiDice, 2012–2013: the dice game that was half of Bitcoin’s traffic, a 1.9% edge, and the 126,315 BTC sale](https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/)
-- 2026-12-04 · [FoMo3D’s first jackpot: one key, 11 stuffed blocks, 10,469 ETH, and why a last-buyer-wins game could only end this way](https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stuffing-11-ethereum-blocks-for-174-seconds-and-why-last-buyer-wins-games-end-this-way/)
-- 2026-12-03 · [The Bulgarian lottery repeat: the same six numbers four days apart, 18 winners, and why 1 in 5.2 million was the wrong question](https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/)
-- 2026-12-02 · [The Ontario lottery retailer scandal: 200 insider wins where 57 were expected, and the Poisson test that exposed it](https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/)
-- 2026-11-30 · [The Fix Six: a $1,152 Pick Six ticket rewritten after four races, a $3.1 million payout, and the 43-1 longshot that exposed it](https://betkyo.com/en/blog/the-fix-six-a-1152-dollar-pick-six-ticket-rewritten-after-four-races-3-1-million-and-the-43-1-longshot-that-exposed-it/)
-- 2026-11-29 · [The Golden Nugget’s unshuffled deck: 41 straight baccarat wins, $1.5 million, and the judge who said the game never happened](https://betkyo.com/en/blog/the-golden-nugget-unshuffled-deck-41-straight-baccarat-wins-1-5-million-and-the-judge-who-voided-the-game/)
-- 2026-11-26 · [The man who broke the bank at Monte Carlo: Charles Wells, a 100,000-franc table, a 6,000-franc cap and the £40,000 he claimed](https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-carlo-charles-wells-a-100000-franc-table-and-the-6000-franc-cap/)
-- 2026-11-25 · [Terrance Watanabe: a reported $127 million lost in a year, a 30% discount on losses, and $14.7 million in markers settled for $100,000](https://betkyo.com/en/blog/terrance-watanabe-127-million-in-a-year-a-30-percent-discount-and-14-7-million-in-markers-settled-for-100000/)
-- 2026-11-24 · [Harry Kakavas v Crown: A$1.479 billion turned over, A$20.5 million lost, and why Australia’s High Court found no exploitation](https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/)
 
 ## Revised articles
 

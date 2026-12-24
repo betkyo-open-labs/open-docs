@@ -2,6 +2,24 @@
 
 Short answers from the Betkyo Journal's Math of Luck category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Secret Santa odds: why 63% of draws fail, and the 1708 card game built on the same number](https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/)
+
+_2026-12-23 · 6 min_
+
+In a Secret Santa draw from a hat, the chance that **nobody** gets their own name is about **36.8%** (1 ÷ e), so **63.2%** of draws fail and must be repeated. The size of the group hardly matters: **37.5%** work with 4 people, **36.8%** with 6, 10 or 100. On average it takes **2.72** full draws to get a good one. Letting people put their own name back and draw again is quicker, but with 10 people the last person is stuck with their own name **7.6%** of the time, and the results are no longer equally likely. If couples may not draw each other, only about **1 draw in 8** works. A method that never fails: shuffle the list once and have each person give to the next.
+
+## [Ponzi scheme math: who gets paid in a 1.5× doubler, and why 40% never are](https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/)
+
+_2026-12-21 · 6 min_
+
+In a pay-the-front queue where each deposit is promised **1.5×** back and **90%** of every deposit goes into the pot, exactly **60%** of all depositors are paid, whenever deposits stop; the **last 40%** lose everything. The share paid is (1 − fee) ÷ multiplier: **75%** at 1.2×, **45%** at 2×, **30%** at 3×. The average return is always **90%**, the fee is the only edge, but it is split into a sure gain for early entrants and a total loss for late ones. Each newcomer also waits longer than the last: with steady deposits, joining on **day 30** means a **20-day** wait. On the 2016 Ethereum doubler **Rubixi**, players as a group got back **91.6%**, as the arithmetic predicts, but only **37 of 150** deposits were paid.
+
+## [A 1 in 100 chance, priced: how many tries until it happens (63% at 100, 459 for 99%)](https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/)
+
+_2026-12-19 · 6 min_
+
+With a **1 in 100** chance per try, the chance of at least one hit in n tries is **1 − 0.99ⁿ**: **63.4% after 100 tries**, an even chance at **69**, **90% at 230**, **95% at 299** and **99% at 459** (calculation for this article). **13.4%** of players are still waiting after 200 tries, and 4.9% after 300. For any “1 in N”, N tries give about **63%** (the limit is 1 − 1/e = 63.2%), so the rule of thumb works for drop rates, dice and long-shot bets alike. Past misses change nothing: after 200 misses the next 100 tries still give 63.4%. On Betkyo’s limbo, a ×100 target wins **0.99%** of rounds, so 100 rounds give **63.0%** of at least one hit.
+
 ## [Last-buyer games priced: why the last buyer pays a third of everything when the price rises 50% a claim](https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/)
 
 _2026-12-18 · 6 min_

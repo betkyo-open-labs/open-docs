@@ -2,6 +2,12 @@
 
 Short answers from the Betkyo Journal's Stories & Incidents category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [CryptoLogic, 2001: the few hours when every craps roll came up doubles](https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/)
+
+_2026-12-25 · 5 min_
+
+CryptoLogic was a Toronto company whose software ran online casinos. For a few hours in **late August 2001** an intruder altered one of its game servers so that **every craps roll came up doubles** and **every slot spin was a match**. **140 players** at two casinos won **$1.9 million**, and they were paid. A double always adds up to an even number, so **a seven cannot come up**, and in craps the seven is how most bets lose. CryptoLogic first told investors the net cost would be **$600,000** after insurance. Five months later it wrote off the other **$1.3 million** too. The two casinos were never named, and we found no report that anyone was charged.
+
 ## [Planet Poker, 1999: the online shuffle with 86 million decks instead of 52!, found from five cards](https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/)
 
 _2026-12-14 · 6 min_

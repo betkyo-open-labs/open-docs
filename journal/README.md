@@ -1,10 +1,10 @@
 # Betkyo Journal — index
 
-144 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
+154 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
 
-- [Math of Luck](journal/math.md) — 45 articles
-- [Crypto](journal/crypto.md) — 17 articles
-- [Stories & Incidents](journal/incidents.md) — 43 articles
+- [Stories & Incidents](journal/incidents.md) — 44 articles
+- [Crypto](journal/crypto.md) — 23 articles
+- [Math of Luck](journal/math.md) — 48 articles
 - [Game Notes](journal/notes.md) — 11 articles
 - [Japan & History](journal/history.md) — 10 articles
 - [Fairness Studies](journal/fairness.md) — 9 articles
@@ -12,21 +12,21 @@
 
 ## Latest
 
+- 2026-12-25 · [CryptoLogic, 2001: the few hours when every craps roll came up doubles](https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/)
+- 2026-12-24 · [EOS MAX, 2018: 54,448 EOS won by a player who had already seen the dice](https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/)
+- 2026-12-23 · [TronWow, 2019: 2.14 million TRX won by betting on numbers the dice did not have](https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/)
+- 2026-12-23 · [Secret Santa odds: why 63% of draws fail, and the 1708 card game built on the same number](https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/)
+- 2026-12-22 · [EOSCast, 2018: 63,014 EOS paid out in seven minutes for 12 bets that never sent a coin](https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/)
+- 2026-12-21 · [Rubixi, 2016: the Ethereum pyramid anyone could own, 156 owners, and the 660 ETH nobody got back](https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/)
+- 2026-12-21 · [Ponzi scheme math: who gets paid in a 1.5× doubler, and why 40% never are](https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/)
+- 2026-12-20 · [DEOSGames, 2018: a contract that refused to lose, 30 wins out of 30, and 4,383 EOS](https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/)
+- 2026-12-19 · [A 1 in 100 chance, priced: how many tries until it happens (63% at 100, 459 for 99%)](https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/)
+- 2026-12-18 · [Last Winner, 2018: a predictable airdrop, two jackpots won behind full blocks, and 15,166 ETH](https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/)
 - 2026-12-18 · [Last-buyer games priced: why the last buyer pays a third of everything when the price rises 50% a claim](https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/)
 - 2026-12-17 · [King of the Ether Throne, 2016: the game where the crown changed hands but 98 ETH of payments bounced](https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/)
 - 2026-12-17 · [EOSPlay, 2019: the dice game that rolled from a future block, and the attacker who made the blocks empty](https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/)
 - 2026-12-14 · [Planet Poker, 1999: the online shuffle with 86 million decks instead of 52!, found from five cards](https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/)
 - 2026-12-13 · [GovernMental, 2016: a 1,098 ETH jackpot nobody could pay for 52 days, and the 490-name list that cost more gas than a block](https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/)
-- 2026-12-12 · [The EOSBet hacks, 2018: a dice house robbed twice in 31 days, by a bet it never received and a receipt that was not its own](https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/)
-- 2026-12-11 · [The SmartBillions hack, 2017: a lottery dared hackers with 1,500 ETH and lost 400 to a hash cache that was 99% empty](https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/)
-- 2026-12-11 · [Chō-han, priced: ×1.98 on even or odd, ×5.94 on doubles, and the 21 calls that hide an even bet](https://betkyo.com/en/blog/cho-han-odds-priced-1-98-on-even-or-odd-5-94-on-doubles-and-the-21-calls-that-hide-an-even-bet/)
-- 2026-12-11 · [Amidakuji: the ladder lottery where no two lines collide, and why a hand-drawn one is not an even draw](https://betkyo.com/en/blog/amidakuji-the-ladder-lottery-why-no-two-lines-collide-and-how-many-rungs-make-it-fair/)
-- 2026-12-10 · [The PoWH hack, 2018: 866 ETH paid out for 100 tokens that did not exist, and the 0 − 1 underflow behind it](https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/)
-- 2026-12-09 · [Just-Dice, 2013–2014: the Bitcoin dice site where players were the house, a 63,000 BTC bankroll, and the Kelly math behind its 0.5% cap](https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-where-players-were-the-house-a-63000-btc-bankroll-and-the-kelly-math-of-its-cap/)
-- 2026-12-08 · [Elmer Sherwin: two Megabucks jackpots, 16 years apart, and the $150 million of spins behind each one](https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16-years-apart-and-the-150-million-dollars-of-spins-behind-each-one/)
-- 2026-12-07 · [CS:GO Lotto: the owners on camera, an 8% cut, and why a winning clip proves nothing about the odds](https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/)
-- 2026-12-06 · [Richard Lustig: seven lottery prizes, a $40 method, and what his advice really changes in the odds](https://betkyo.com/en/blog/richard-lustig-seven-lottery-wins-a-40-dollar-method-and-what-quick-picks-same-numbers-and-more-tickets-really-change/)
-- 2026-12-05 · [SatoshiDice, 2012–2013: the dice game that was half of Bitcoin’s traffic, a 1.9% edge, and the 126,315 BTC sale](https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/)
 
 ## Revised articles
 

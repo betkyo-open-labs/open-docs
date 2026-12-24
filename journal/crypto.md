@@ -2,6 +2,42 @@
 
 Short answers from the Betkyo Journal's Crypto category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [EOS MAX, 2018: 54,448 EOS won by a player who had already seen the dice](https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/)
+
+_2026-12-24 · 6 min_
+
+EOS MAX was a dice game on the EOS blockchain with rolls from 1 to 100. On **18 December 2018** one account won **54,448 EOS** from it after stakes, about **$140,000** at that day’s prices. In the main run it won **54 of 61** bets where fair dice give about 20, and in **20** of them the roll landed **exactly one below** the line it had picked. The roll was worked out from the account name, a bet counter and the stake. The line was **not** part of it. So the same stake at the same count always gave the same roll, whatever number you picked. Reports from that week say bets could be undone before they were final. Look once, let the bet vanish, then place it again with the line just above the answer.
+
+## [TronWow, 2019: 2.14 million TRX won by betting on numbers the dice did not have](https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/)
+
+_2026-12-23 · 6 min_
+
+TronWow was a dice game on the TRON blockchain with rolls from 1 to 100. On **10 April 2019** one account placed **1,132** bets of 20 TRX that the roll would fall **outside 155 and 255**. Every roll from 1 to 100 does, so the bet could not lose, but the game priced it as if only **one** number could win and paid **97 times** the stake. All **1,117** of those bets that were settled won, 1,115 of them in under twelve minutes. After stakes the account was **2,144,674 TRX** ahead, about **$65,000** at the time. The attack is listed as a “random number attack”. We recomputed 6,494 rolls from the chain and found nothing wrong with them.
+
+## [EOSCast, 2018: 63,014 EOS paid out in seven minutes for 12 bets that never sent a coin](https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/)
+
+_2026-12-22 · 7 min_
+
+EOSCast was a one-draw-a-minute betting game on the EOS blockchain. On **30 October 2018** the account `refundwallet` first tried to bet with a token of its own that was also called “EOS”; the game ignored all **8** tries. Then it called the game’s own deposit function directly, **12 times**, claiming stakes of **55,200 EOS** without sending any coin. The game booked all 12 as paid: 9 won, 3 lost, and it paid out **63,014.1 real EOS** in under seven minutes, about **$323,000** and **87.7%** of everything it held. The draws themselves were fair. The attacker did not need to know the result, because a lost bet cost nothing. The often-quoted **70,000** and **72,912 EOS** do not match the chain.
+
+## [Rubixi, 2016: the Ethereum pyramid anyone could own, 156 owners, and the 660 ETH nobody got back](https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/)
+
+_2026-12-21 · 7 min_
+
+**Rubixi** was a “doubler” game on Ethereum, launched on **14 March 2016**: send at least 1 ETH, join a queue, and get paid **1.2× to 3×** back out of later deposits, minus a **10%** fee. Its setup function had a different name from the contract, so it never ran and stayed a public function that made **whoever called it the owner**. For 49 hours nobody owned the contract; then the **creator’s own address** called it and took **90.29 ETH** in fees. From **2 April** outsiders fought over the button and took **21.96 ETH**. In all, **1,367.10 ETH** came in; **113 of 150** deposits, **659.70 ETH**, were never paid back, and nobody who joined after the second day was paid at all. The button is still being pressed: **156** owner changes up to **7 December 2026**.
+
+## [DEOSGames, 2018: a contract that refused to lose, 30 wins out of 30, and 4,383 EOS](https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/)
+
+_2026-12-20 · 7 min_
+
+DEOSGames ran a dice game on EOS. At **13:20 UTC on 9 September 2018** the account `runningsnail`, one day old, installed a small contract; four minutes later it started betting. Every bet it got a result for, **30 out of 30**, was a win, including **24 jackpots of 197 EOS** on 10 EOS bets. The reason is on the chain: the house paid the bet and told the player the result in one transaction, and the player’s contract made that transaction fail whenever the result said **LOST**, so on EOS the whole settlement was undone. Net take: **4,383.46 EOS**, about **$22,200–22,500**. The widely quoted **4,728 EOS** is the 24 jackpots alone, and the **339 EOS deposit** does not appear on the chain.
+
+## [Last Winner, 2018: a predictable airdrop, two jackpots won behind full blocks, and 15,166 ETH](https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/)
+
+_2026-12-18 · 9 min_
+
+Last Winner was a closed-source FoMo3D copy launched on Ethereum on **6 August 2018**. Five accounts, grouped by the security firms SECBIT and AnChain.ai, took money from it two ways. Its **airdrop** drew from numbers anyone could compute before buying, so their contracts bought only when the draw would pay: **21,201 buys, every one ahead**, **3,940.56 ETH** net. The **jackpot** for the last buyer went to one of the five accounts in rounds **1, 2, 5 and 8**, **12,587.22 ETH** in all; in rounds 1 and 2 the block or blocks after its winning buy were about **97–98% filled** by accounts the group had funded. Net after gas: **15,165.52 ETH**, about **$4.7 million**. The widely quoted **12,948 ETH** is round 1 only, counted before stakes and gas.
+
 ## [King of the Ether Throne, 2016: the game where the crown changed hands but 98 ETH of payments bounced](https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/)
 
 _2026-12-17 · 7 min_

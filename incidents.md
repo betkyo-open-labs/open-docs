@@ -2,6 +2,10 @@
 
 Famous runs, heists, collapses and cons from the public record, each written up with the arithmetic that decided it. Summaries are the articles' own; sources are listed on each page.
 
+## [CryptoLogic, 2001: the few hours when every craps roll came up doubles](https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/)
+
+In late August 2001 somebody got into a casino game server and changed the results. Every throw of the dice was a double. Every spin of the slots lined up. The 140 people who happened to be playing won $1.9 million, and they were allowed to keep it. Why doubles? Because a double can never be a seven.
+
 ## [Planet Poker, 1999: the online shuffle with 86 million decks instead of 52!, found from five cards](https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/)
 
 In 1999 an online poker room published its shuffle code to prove the game was fair. Security researchers read it, found that it could only ever deal 86.4 million decks, and built a program that knew every card at the table after the flop. We reran the arithmetic and the shuffle itself.

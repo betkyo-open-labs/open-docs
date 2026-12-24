@@ -56,6 +56,12 @@ Full article: https://betkyo.com/en/blog/crown-melbourne-2013-the-camera-scam-32
 
 Full article: https://betkyo.com/en/blog/csgo-lotto-2016-the-owners-on-camera-the-8-percent-cut-and-why-a-winning-clip-proves-nothing-about-the-odds/
 
+## DEOSGames hack: the contract that refused to lose
+
+In September twenty eighteen, one account hit the jackpot of an EOS dice game twenty-four times in twenty-three minutes. Ten EOS on a roll under five paid a hundred and ninety-seven. The odds: about one in twenty. Four minutes before its first bet, the account installed a small contract on itself. The house paid each bet and told the player the result in one single transaction. If the result said lost, the player's contract made that transaction fail. On EOS, a failure undoes everything. Thirty results came back. Thirty wins. Other players lost twenty-nine times in the same half hour. The news said four thousand seven hundred and twenty-eight. That is the jackpots alone, before the stakes. A result the player can cancel is not a result.
+
+Full article: https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/
+
 ## Dice odds, priced exactly: why the screen's 99% is not what you get
 
 Dice. Pick a target, roll under it, and the screen says you get ninety-nine percent back. But the roll has nine thousand nine hundred and ninety-nine possible results, not ten thousand. So roll under fifty wins forty-nine point nine nine five percent of the time. A roll of exactly fifty loses both ways. Then the payout is cut to two decimals. Roll under eighty needs one point two three seven five. It pays one point two three. That target returns ninety-eight point four percent. The worst setting, ninety-seven point oh six, returns ninety-eight point oh three. Across all nine thousand six hundred and one slider settings, the average return is ninety-eight point seven two percent. The fix is simple. Type the multiplier, not the percentage. Two times returns ninety-eight point nine nine. Full derivation at betkyo dot com slash blog. Eighteen plus. Play responsibly.
@@ -91,6 +97,18 @@ Full article: https://betkyo.com/en/blog/how-many-bets-before-the-edge-shows-pri
 A dice game paid out 44,000 EOS on bets that were never paid for. September 2018: EOSBet calls itself the biggest app on EOS. You send coins, you roll. One account skips the payment. It calls the game's transfer action directly, 39 times. Losing costs nothing. Winning pays real coins. It takes under twelve minutes. The team patches it, and publishes its code. 31 days later, two accounts send each other real EOS, and forward the receipts to the game. The game checked who sent the coins. It never checked who received them. Another one hundred forty-two thousand, eight hundred and forty-five EOS is gone. Two forged deposits: 187,272 EOS.
 
 Full article: https://betkyo.com/en/blog/eosbet-hack-2018-187272-eos-lost-to-a-fake-bet-and-a-forged-receipt-31-days-apart/
+
+## EOSCast hack: 63,014 EOS paid for bets nobody funded
+
+In October twenty eighteen, a betting game paid out sixty three thousand coins for bets that nobody had paid for. EOSCast was less than ten hours old, and its account held about seventy two thousand coins. First, the attacker made a token with the same name as the real coin, and bet with it. Refused, eight out of eight. Then came a simpler idea. Call the game directly, and just say you have paid. Twelve claims, worth fifty five thousand two hundred coins. The game believed every one. Three of the bets lost. It did not matter, because losing cost nothing. In seven minutes, about three hundred and twenty thousand dollars was gone. Eighty eight percent of the bankroll. The draw was fair every time we checked. Nobody had checked whether the money arrived.
+
+Full article: https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/
+
+## EOS MAX hack: 54,448 EOS won after seeing the dice
+
+One player needed under four. The dice rolled three. Under sixteen: fifteen. Under nine: eight. The game was E O S Max, in twenty eighteen. Pick a line, and you win if the dice land under it. Landing exactly one below your line is a one in a hundred shot. This account did it twenty times in a night. We recomputed the rolls. They were honest. Each came from your name, your bet count and your stake. The line you picked was not on that list. Same stake, same roll, whatever you chose. Reports say bets could be undone before they were final. See the roll, undo, and bet again just above it. In under four hours the account was up fifty four thousand coins, about a hundred and forty thousand dollars. The fix was one more ingredient: the time. A fair roll is no use if someone can see it first.
+
+Full article: https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/
 
 ## EOSPlay hack: 28,786 EOS won by emptying the blocks
 
@@ -194,6 +212,12 @@ In a game where each new buyer pays the one before, someone is always last. Here
 
 Full article: https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/
 
+## Last Winner hack: 15,166 ETH from airdrops and full blocks
+
+In August twenty eighteen, five Ethereum accounts took about fifteen thousand ether from a game called Last Winner. Each key had a chance at an airdrop prize, drawn from numbers anyone could read. So their contracts bought only when the draw would pay. Twenty-one thousand buys, and every one came out ahead. That netted about thirty-nine hundred ether, but the failed tries cost eighteen hundred in gas. The real money was the last-buyer jackpot. One key, then a block filled with junk from accounts they funded. Other players' purchases landed one block too late. Round one paid seven thousand seven hundred and fifty-five ether. Round two, four thousand five hundred and forty-six. The famous twelve thousand nine hundred and forty-eight was one round, gross. The chain says about fifteen thousand net.
+
+Full article: https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/
+
 ## Richard Lustig: 7 lottery wins and what his tips really change
 
 Florida, 1993 to 2010. One man collected seven lottery prizes and sold a method for winning more. Three of the seven made up ninety-seven percent of the money. He never said how much he spent on tickets. Tip one: never use quick picks. The odds are exactly the same either way. Picking patterns only means sharing. When one-three-five-seven-nine came up, ninety-eight people split the prize. Tip two: buy more tickets. Your chance rises, and so does your loss: about half of every dollar. Tip three: put winnings back in. On average, that loses the whole bankroll. Draws have no memory. Picking numbers changes who you share with, not whether you win.
@@ -242,6 +266,12 @@ Omikuji. Nine cells, three of a kind pays. But the whole card is decided by one 
 
 Full article: https://betkyo.com/en/blog/omikuji-priced-six-fortunes-a-30-9-percent-hit-rate-and-the-two-daikichi-card-that-pays-nothing/
 
+## 1 in 100 chance: how many tries until it actually happens?
+
+A one in a hundred chance. How many tries until it happens? Not a hundred. After a hundred tries, the chance you have hit it at least once is sixty-three percent. The rule is one minus zero point nine nine, to the power of the number of tries. An even chance takes sixty-nine tries. Ninety-nine percent takes four hundred and fifty-nine. Thirteen percent of players are still waiting after two hundred tries. And misses do not add up. After two hundred misses, the next hundred tries still give sixty-three percent. Take any chance of one in N, and try N times: you land near sixty-three percent. One in six, or one in a thousand. So one in a hundred is a rate, not a schedule. The full table is on the Betkyo Journal.
+
+Full article: https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/
+
 ## Ontario lottery retailer scandal: 200 wins where luck gave 57
 
 Ontario, 1999 to 2006. Lottery store workers won about two hundred big prizes. Luck explains fifty-seven. It began with Bob Edmonds. His clerk said one ticket won a free ticket, and kept quiet about the other. That one had won two hundred fifty thousand dollars. She claimed it. He fought for three and a half years. The settlement was secret, so the CBC asked: how many big wins went to people who sell tickets? The math: sixty thousand sellers, playing one and a half times as much, among 8.9 million adults. The chance of two hundred or more by luck: below one in ten to the forty-eighth. Even on the lottery's own biggest figures, it was still about one in seven point six billion. The CEO was fired, and checkers now face the player. The math proved a pattern, not who cheated.
@@ -253,6 +283,12 @@ Full article: https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-20
 In 1999, a program could see every card in an online poker game after the flop. Planet Poker published its shuffle code, to show the game was fair. A real deck can come out 52 factorial ways. That's an 8 followed by 67 digits. This shuffle was seeded by the clock: milliseconds since midnight. Only 86.4 million decks. Synced to the server's clock, the researchers cut that to about 200,000. Your two cards and the three on the flop were enough to find the whole deck. And an off-by-one bug meant the last card could never stay last. Researchers showed it, and the software maker changed its shuffle.
 
 Full article: https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/
+
+## Ponzi scheme math: who gets paid in a 1.5× doubler?
+
+A doubler pays you one and a half times your money, out of the next person's deposit. So who actually gets paid? Each deposit puts ninety percent into the pot. Each payout takes out one and a half. So point nine divided by one point five: sixty percent of everyone who ever joins gets paid. Ten people or ten thousand, it doesn't matter. The last forty percent get nothing back. And each newcomer waits longer. Join on day thirty, and you wait about twenty days. To keep the wait at one day, deposits must grow about thirty-six times in a week. One real doubler, in twenty sixteen, returned ninety-two percent of the money, yet paid just thirty-seven of 150. No luck involved. Your place in the line decides it.
+
+Full article: https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/
 
 ## Jontay Porter: the under only the player can guarantee (13-to-1, frozen)
 
@@ -284,11 +320,23 @@ Rock, paper, scissors against the dealer. A win pays one point nine seven times 
 
 Full article: https://betkyo.com/en/blog/rps-priced-the-1-97-win-a-1-5-percent-edge-per-win-and-how-it-compounds/
 
+## Rubixi hack: the Ethereum pyramid anyone could own
+
+In March twenty sixteen, an Ethereum game promised up to triple your money. Its owner button was left in public. Send one ether or more and join a line. New deposits paid the people in front, minus a ten percent fee. The setup code had the wrong name, so it never ran. Anyone who called it later became the owner. For two days nobody owned it. Then the creator's own address pressed the button, and took eighty ether in fees. From April, strangers took turns. Ten addresses that year, twenty-eight changes of owner. They got about twenty-two ether. The line had stalled long before. Nobody who joined after day two was ever paid. A hundred and thirteen deposits, six hundred and sixty ether, never came back. The famous bug moved less than two percent of the money. The pyramid did the rest.
+
+Full article: https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/
+
 ## SatoshiDice: the dice game that was half of Bitcoin's transactions
 
 Bitcoin, 2012. A dice site with no accounts. You bet by sending bitcoin to an address. Every bet got an answer on the blockchain, win or lose. Two transactions per bet. So one dice game became about half of all Bitcoin transactions. The posted house edge was one point nine percent. But a flat fee came off every payout. On a small bet, the real cost was close to ten percent. Losers got one satoshi back, so Bitcoin changed its rules about tiny outputs. In 2013 the site sold for one hundred twenty-six thousand bitcoin. A posted edge is a floor. What you pay is the edge plus every fee around the bet.
 
 Full article: https://betkyo.com/en/blog/satoshidice-2012-the-dice-game-that-was-half-of-bitcoin-a-1-9-percent-edge-and-the-126315-btc-sale/
+
+## Secret Santa odds: why 63% of draws fail
+
+Put every name in a hat and draw. The chance that somebody pulls their own name is sixty three percent. You would think a bigger group is safer. It is not. Ten people or a hundred, the number stays the same. Each person is less likely to do it, but there are more people who can. The two cancel out exactly. So a clean draw takes two point seven tries on average. The usual fix is to put your own name back and pick again. That is not quite fair. With four people, one result now comes up three times as often as another. The same number ran a French card game in seventeen oh eight. The dealer won sixty four percent of first rounds. The draw that never fails? Shuffle the list once, and give to the next name down.
+
+Full article: https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/
 
 ## Jerry & Marge Selbee: the $2M roll-down that made a $2 ticket worth $2.14
 
@@ -361,6 +409,12 @@ Full article: https://betkyo.com/en/blog/the-tran-organization-false-shuffles-42
 April 1980, live on Pennsylvania television. The Daily Number comes up six, six, six. The host had arranged it. Three machines, ten ping-pong balls each. Every ball except the fours and sixes was injected with white latex paint. That cut a thousand possible numbers down to eight. A one-dollar ticket paid five hundred. Honest, it was worth fifty cents. Rigged, about sixty-two dollars fifty. Two brothers bought about fourteen thousand tickets, roughly twenty-four hundred on six-six-six. On TV the balls looked normal. The money did not. Too many bets sat on eight numbers out of a thousand. The host, Nick Perry, was convicted in May 1981 and served two years. Most of the money was never paid. A draw is only as fair as whoever can touch the randomness. Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/the-triple-six-fix-1980-pennsylvania-lottery-weighted-balls-eight-numbers-and-the-bets-that-gave-it-away/
+
+## TronWow hack: 1,117 wins out of 1,117 on fair dice
+
+In twenty nineteen, one account won the same long shot bet one thousand one hundred and seventeen times. It never lost. The game was TronWow. You bet on a range, and it rolls one to a hundred. Cover fewer numbers and it pays more. Cover just one, and it pays ninety seven times your stake. You could also bet on the roll landing outside a range. The account asked for outside one fifty five to two fifty five. The dice stop at a hundred. Every single roll is outside. The bet could not lose. But the game only did the sums. On paper, one number was left, so it paid the top price, every time. Twelve minutes later, the account was up two point one four million coins, about sixty five thousand dollars. It was filed as a random number attack. We recomputed the rolls. The dice were fair. The price was not.
+
+Full article: https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/
 
 ## A reported $127M lost in a year, and a 30% discount: Watanabe, priced
 

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-24",
   "license": "CC BY 4.0",
-  "count": 811,
+  "count": 864,
   "items": [
     {
       "game": "dice",
@@ -488,6 +488,324 @@
       "q": "Is Andar Bahar provably fair?",
       "a": "Yes. Every Betkyo original commits to its randomness before you bet: a server seed fixed by its SHA-256 hash and mixed with your own client seed, or, for the shared-round games, a hash chain published in advance. The fairness page explains the exact scheme.",
       "source": "https://betkyo.com/en/guide/andar-bahar/"
+    },
+    {
+      "article": "cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles",
+      "q": "What was the CryptoLogic hack?",
+      "a": "In late August 2001 an intruder changed the results on a CryptoLogic game server used by two online casinos. For a few hours every craps roll was a double and every slot spin a match, and 140 players won $1.9 million.",
+      "source": "https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/"
+    },
+    {
+      "article": "cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles",
+      "q": "Why did doubles make craps unlosable?",
+      "a": "A double always adds up to an even number, so a seven cannot come up. In craps most bets lose on a seven. Only a few results, such as two ones or two sixes on the first roll of the pass line, could still lose.",
+      "source": "https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/"
+    },
+    {
+      "article": "cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles",
+      "q": "Did the players have to give the money back?",
+      "a": "No. The casinos paid them in full, because nothing linked them to the intruder.",
+      "source": "https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/"
+    },
+    {
+      "article": "cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles",
+      "q": "How much did it cost CryptoLogic?",
+      "a": "The company first reported a net cost of $600,000 after an expected insurance payment of $1.3 million. In February 2002 it wrote off the $1.3 million as well, which makes $1.9 million in all.",
+      "source": "https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/"
+    },
+    {
+      "article": "cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles",
+      "q": "Was the hacker caught?",
+      "a": "We found no report that anyone was named or charged. The company said it was likely somebody with inside knowledge of its system. It did not name the two casinos.",
+      "source": "https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/"
+    },
+    {
+      "article": "eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice",
+      "q": "What was the EOS MAX hack?",
+      "a": "On 18 December 2018 one account won 54,448 EOS after stakes from the EOS MAX dice game. Its winning lines sat just above the numbers that came up, which shows it knew the rolls before it placed the bets that counted.",
+      "source": "https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/"
+    },
+    {
+      "article": "eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice",
+      "q": "How could the player know the roll?",
+      "a": "The roll came from the account name, a bet counter and the stake, but not from the line the player picked. Reports from that week say bets could be undone before they were final. A bet repeated with the same stake then gave the same roll, so the first try worked as a preview.",
+      "source": "https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/"
+    },
+    {
+      "article": "eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice",
+      "q": "Was the dice game rigged or the random number broken?",
+      "a": "No. We recomputed all 92 of the account’s bets and 375 bets by other players, and every roll follows from the published formula. Other players won about as often as fair dice allow.",
+      "source": "https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/"
+    },
+    {
+      "article": "eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice",
+      "q": "How much was lost?",
+      "a": "The dice game lost 54,448.23 EOS to this account, about $140,000 at that day’s prices of $2.41 to $2.78. With the slot game it comes to 55,528 EOS, close to the 55,526.05 reported at the time.",
+      "source": "https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/"
+    },
+    {
+      "article": "eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice",
+      "q": "How did EOS MAX fix it?",
+      "a": "By the afternoon of 19 December (UTC) the formula for each roll also contained the time of the bet, so repeating a bet later gave a new number.",
+      "source": "https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/"
+    },
+    {
+      "article": "tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have",
+      "q": "What was the TronWow hack?",
+      "a": "On 10 April 2019 one account used a TRON dice game’s “outside a range” bet with a range of 155 to 255, although the dice only roll 1 to 100. The bet could not lose, but the game priced it as a 1 in 100 shot and paid 97 times the stake, 1,117 times.",
+      "source": "https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/"
+    },
+    {
+      "article": "tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have",
+      "q": "How much was taken from TronWow?",
+      "a": "The contract paid the account 2,167,678 TRX in all. After 23,004 TRX of stakes, the gain was 2,144,674 TRX, about $65,000 at that hour’s price of $0.0303.",
+      "source": "https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/"
+    },
+    {
+      "article": "tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have",
+      "q": "Did the attacker predict the random numbers?",
+      "a": "No. We recomputed 6,494 rolls from the chain, and they match the secrets the game had locked in before each bet. The attacker’s rolls were spread from 1 to 100 like anyone else’s. Every one of them won because of the bet, not because of the roll.",
+      "source": "https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/"
+    },
+    {
+      "article": "tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have",
+      "q": "Why did the bet pay 97 times the stake?",
+      "a": "The game paid 97 divided by the number of rolls it thought could win. It worked that number out from the gap between the two ends of the range, and for 155 and 255 the answer was one.",
+      "source": "https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/"
+    },
+    {
+      "article": "tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have",
+      "q": "Was the money returned?",
+      "a": "We found no sign of it. The only later payments between the game and the account went the other way: on 11 April the game refunded 15 unsettled bets of 20 TRX each.",
+      "source": "https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/"
+    },
+    {
+      "article": "secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number",
+      "q": "What are the odds of drawing your own name in Secret Santa?",
+      "a": "For you personally, 1 in the number of people: 10% in a group of ten. For anyone in the group, about 63.2%, and that figure barely changes from six people upwards.",
+      "source": "https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/"
+    },
+    {
+      "article": "secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number",
+      "q": "How many times do you have to draw again in a Secret Santa?",
+      "a": "If the whole group starts again each time someone gets their own name, it takes 2.72 draws on average. With ten people, about 25% of groups still have no valid draw after three attempts.",
+      "source": "https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/"
+    },
+    {
+      "article": "secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number",
+      "q": "Is it fair to put your own name back and draw again?",
+      "a": "Not exactly. With ten people the last person is left with their own name 7.6% of the time, and the valid results are not equally likely. With four people one result comes up three times as often as another.",
+      "source": "https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/"
+    },
+    {
+      "article": "secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number",
+      "q": "What is a derangement?",
+      "a": "An arrangement in which nothing ends up in its own place. Four items have 9 derangements out of 24 orders. As the group grows, the share settles at 1 ÷ e, about 36.79%.",
+      "source": "https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/"
+    },
+    {
+      "article": "secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number",
+      "q": "What was the game of Treize?",
+      "a": "A French card game studied by Pierre Rémond de Montmort in 1708. The dealer called one to thirteen while turning cards and won on any match. With a full deck that happens 64.3% of the time in the first round.",
+      "source": "https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/"
+    },
+    {
+      "article": "eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin",
+      "q": "What was the EOSCast hack?",
+      "a": "On 30 October 2018 an EOS account called the EOSCast betting game’s own deposit function 12 times and claimed to have staked 55,200 EOS. No coin was sent, but the game booked the bets as paid. Nine of them won, and the game paid out 63,014.1 real EOS in under seven minutes.",
+      "source": "https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/"
+    },
+    {
+      "article": "eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin",
+      "q": "How much was stolen from EOSCast?",
+      "a": "63,014.1 EOS, about $323,000 at that hour’s price of $5.13. That was 87.7% of the 71,814 EOS the game held. The figures 70,000 and 72,912 EOS, still quoted in some lists, do not match the chain.",
+      "source": "https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/"
+    },
+    {
+      "article": "eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin",
+      "q": "Was EOSCast hacked with a fake EOS token?",
+      "a": "No. The attacker did try a home-made token called “EOS” first, eight times, and the game ignored it every time. The bets that were paid moved no token at all: the attacker called the game directly and claimed to have paid.",
+      "source": "https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/"
+    },
+    {
+      "article": "eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin",
+      "q": "Did the attacker know the winning numbers?",
+      "a": "There is no sign of it. The bets were placed before the blocks that decided them existed, three of the 12 lost, and a result that good or better happens about 39.5% of the time by luck. Knowing the result was not needed, because losing cost nothing.",
+      "source": "https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/"
+    },
+    {
+      "article": "eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin",
+      "q": "Is the EOSCast hack the same as the EOSBet hack?",
+      "a": "It is the same flaw as EOSBet’s first hack, on 14 September 2018, but a different game and a different account, 46 days later. EOSBet’s second hack, in October, used another method.",
+      "source": "https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/"
+    },
+    {
+      "article": "eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin",
+      "q": "Was the money returned?",
+      "a": "We found no transfer back to the game from the accounts we followed. The game reopened on 11 November 2018 after new money was added, and its last bet that we found is from 1 February 2019.",
+      "source": "https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/"
+    },
+    {
+      "article": "rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back",
+      "q": "What was the Rubixi hack?",
+      "a": "Rubixi was a 2016 Ethereum pyramid game whose setup function had a different name from the contract, so it never ran and stayed public. Calling it made the caller the owner, who could withdraw the fees. From 2 April 2016 outside addresses did this repeatedly and took 21.96 ETH.",
+      "source": "https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/"
+    },
+    {
+      "article": "rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back",
+      "q": "How much ETH was involved in Rubixi?",
+      "a": "1,367.10 ETH came in, about $16,900 at the time. 1,250.82 ETH was paid back to 37 deposits, 112.25 ETH was taken as fees (90.29 by the creator’s address, 21.96 by other owners) and 4.02 ETH is still in the contract. 113 deposits, 659.70 ETH, were never paid.",
+      "source": "https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/"
+    },
+    {
+      "article": "rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back",
+      "q": "Who used the Rubixi owner bug first?",
+      "a": "The creator’s own address. The owner was the zero address for about 49 hours after launch, and on 16 March 2016 at 22:17 UTC the creator called the public function and became owner. The first outside owner arrived on 2 April.",
+      "source": "https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/"
+    },
+    {
+      "article": "rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back",
+      "q": "Why did Rubixi stop paying?",
+      "a": "Each deposit was promised 1.2× to 3× back, but only 90% of new money went into the pot, so every payout needed more new deposits than the last. The last deposit ever paid arrived on 15 March 2016; nothing that came in after that was paid.",
+      "source": "https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/"
+    },
+    {
+      "article": "rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back",
+      "q": "Can someone still become owner of Rubixi?",
+      "a": "Yes. The function has been called 179 times up to 7 December 2026, with 156 owner changes, but since 2017 all owners together collected only 0.07 ETH. The 3.00 ETH in the pot can only go to the next unpaid depositor, and no deposit has arrived since 9 April 2016.",
+      "source": "https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/"
+    },
+    {
+      "article": "rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back",
+      "q": "Who was behind Rubixi?",
+      "a": "Only addresses are known. A forum account presented itself as the operator, but no person is identified on the chain, and we do not name or guess at anyone.",
+      "source": "https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/"
+    },
+    {
+      "article": "ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are",
+      "q": "How many people get paid in a Ponzi scheme?",
+      "a": "In a pay-the-front doubler, the share is (1 − fee) ÷ multiplier. With a 1.5× promise and a 10% fee, 60% of all depositors are paid and the last 40% get nothing, whenever deposits stop. At 2× it is 45%, at 3× only 30%.",
+      "source": "https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/"
+    },
+    {
+      "article": "ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are",
+      "q": "How long can a Ponzi scheme last?",
+      "a": "As long as new money keeps arriving, but each newcomer waits longer: with steady deposits and a 1.5× promise, joining on day 30 means waiting about 20 days. Keeping the wait at one day needs deposits to grow 1.67 times a day, about 4.5 million times in a month.",
+      "source": "https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/"
+    },
+    {
+      "article": "ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are",
+      "q": "Is a doubler like a casino game?",
+      "a": "On average, yes: with a 10% fee it returns 90% of all deposits, like a game with a 10% edge. But a casino round is independent and random, while a doubler’s result is decided by your place in the line: early entrants gain, late ones lose everything.",
+      "source": "https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/"
+    },
+    {
+      "article": "ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are",
+      "q": "Why does one large deposit hurt a doubler?",
+      "a": "The line pays strictly in order. A 100 ETH deposit promised 1.5× needs 166.7 ETH of new money before anyone behind it is paid. In our test it let only 72 of the next 200 one-ether depositors be paid.",
+      "source": "https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/"
+    },
+    {
+      "article": "ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are",
+      "q": "Did the math hold on the Rubixi contract?",
+      "a": "In total, yes: players got back 91.6% of what they put in, close to the 90% left after fees. But only 37 of 150 deposits were paid, because the early ones were promised 2× and 3× and several large deposits blocked the line.",
+      "source": "https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/"
+    },
+    {
+      "article": "deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose",
+      "q": "What was the DEOSGames hack?",
+      "a": "On 9 September 2018 the EOS account runningsnail installed a contract that made any DEOSGames dice settlement fail if it reported a loss. Because EOS undoes a failed transaction completely, the account only ever received wins: 30 out of 30, including 24 jackpots of 197 EOS, for a net 4,383.46 EOS.",
+      "source": "https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/"
+    },
+    {
+      "article": "deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose",
+      "q": "How much EOS was taken from DEOSGames?",
+      "a": "4,383.4616 EOS net: 4,750.9616 EOS of payouts minus 367.5 EOS of stakes, about $22,200–22,500 at the time. The often-quoted 4,728 EOS is the 24 jackpots alone, before stakes.",
+      "source": "https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/"
+    },
+    {
+      "article": "deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose",
+      "q": "What is a rollback attack on EOS?",
+      "a": "An attack where the player’s account is a contract that runs during the game’s settlement and makes the whole transaction fail when the result is a loss. EOS then undoes everything in that transaction, so only winning results are ever recorded.",
+      "source": "https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/"
+    },
+    {
+      "article": "deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose",
+      "q": "Was the DEOSGames dice random number broken?",
+      "a": "Not as far as the chain shows. The seed came from the house, and other players lost 29 times in the same half hour. The account won because it could cancel losing settlements, not because it could predict the roll.",
+      "source": "https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/"
+    },
+    {
+      "article": "deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose",
+      "q": "Did DEOSGames get its EOS back?",
+      "a": "No return is visible on the chain. The account sent nothing back to the house, and 4,380 EOS moved on to another account by 11 September. DEOSGames paused the game, said it had improved its contract and reopened.",
+      "source": "https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/"
+    },
+    {
+      "article": "deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose",
+      "q": "Who was behind the DEOSGames attack?",
+      "a": "Only account names are known. No one was publicly identified, and we do not name or guess at anyone.",
+      "source": "https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/"
+    },
+    {
+      "article": "a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent",
+      "q": "If something has a 1 in 100 chance, how many tries does it take?",
+      "a": "There is no number that guarantees it. The chance of at least one hit in n tries is 1 − 0.99ⁿ: 63.4% after 100 tries, 50% after 69, 90% after 230, 95% after 299 and 99% after 459.",
+      "source": "https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/"
+    },
+    {
+      "article": "a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent",
+      "q": "What are the odds of getting a 1% chance in 100 tries?",
+      "a": "About 63.4%. The chance that all 100 tries miss is 0.99¹⁰⁰ = 36.6%, so roughly one player in three has nothing after 100 tries.",
+      "source": "https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/"
+    },
+    {
+      "article": "a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent",
+      "q": "Does a 1 in 100 chance get more likely after many misses?",
+      "a": "No. Each try is still 1 in 100, and after 200 misses the next 100 tries still give 63.4%, the same as for a fresh start. Only a game that changes its odds as you lose can make a hit “due”.",
+      "source": "https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/"
+    },
+    {
+      "article": "a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent",
+      "q": "Why does N tries at 1 in N give about 63%?",
+      "a": "The chance that all N tries miss is (1 − 1/N)ᴺ, which approaches 1/e ≈ 36.8% as N grows. One minus that is about 63.2%, whatever N is.",
+      "source": "https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/"
+    },
+    {
+      "article": "last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks",
+      "q": "What was the Last Winner hack?",
+      "a": "In August 2018 five Ethereum accounts took money from Last Winner, a FoMo3D copy, in two ways: they bought into its airdrop only when its predictable draw would pay (21,201 buys, all ahead, 3,940.56 ETH net), and one of them won four jackpots, 12,587.22 ETH, two of them with the following blocks filled by accounts the group had funded. Net after gas: 15,165.52 ETH.",
+      "source": "https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/"
+    },
+    {
+      "article": "last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks",
+      "q": "How much ETH was taken from Last Winner?",
+      "a": "15,165.52 ETH after costs (17,067.45 ETH before gas) over the whole run, about $4.7 million at the time, summed from the accounts’ transactions on the chain. The often-quoted 12,948 ETH is round 1 only, counted before the attackers’ own stakes and gas.",
+      "source": "https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/"
+    },
+    {
+      "article": "last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks",
+      "q": "Why was the Last Winner airdrop predictable?",
+      "a": "Its random number was a hash of block data and the buyer’s address, values a contract can compute in the same transaction before buying. Contracts could also pick a buyer address in advance, so they bought only when the draw would win.",
+      "source": "https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/"
+    },
+    {
+      "article": "last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks",
+      "q": "How was the Last Winner jackpot won?",
+      "a": "By buying a key near the end of the timer and then filling the next block or blocks with transactions from funded accounts: 98.1% of the block after the winning buy in round 1, and 97.1% of each block with the winning buys in round 2. Other players’ purchases arrived too late.",
+      "source": "https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/"
+    },
+    {
+      "article": "last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks",
+      "q": "Was the Last Winner hack worth $18 million?",
+      "a": "No. $18 million is 12,948 ETH at about $1,390 an ether, a January 2018 price. At August 2018 prices 12,948 ETH was about $4.1 million, and the whole run netted about $4.7 million.",
+      "source": "https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/"
+    },
+    {
+      "article": "last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks",
+      "q": "Who was behind the Last Winner attack?",
+      "a": "Only account addresses are known. No one was publicly identified, and we do not name or guess at anyone.",
+      "source": "https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/"
     },
     {
       "article": "last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim",

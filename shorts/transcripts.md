@@ -8,6 +8,12 @@ Narration text of the YouTube Shorts on the OfficialBetkyo channel, for search a
 
 Full article: https://betkyo.com/en/blog/an-ai-host-that-is-not-allowed-to-say-a-number-how-betkyos-telegram-chat-turns-a-sentence-into-a-bet/
 
+## How many rolls to get all six numbers on a die? 14.7 on average
+
+To see all six numbers on one die, you need fourteen point seven rolls on average. The first number takes one roll. Whatever comes up is new. Each new number is harder to find. The fourth takes two rolls. The fifth takes three. The last one takes six. Five rolls out of six show you something you already have. Now try a sticker album. The World Cup one has nine hundred and eighty stickers, seven in a pack. With perfect luck, a hundred and forty packs fill it. On average it takes over a thousand. The last sticker alone takes a hundred and forty packs. As many as the whole album with perfect luck. So share with a friend. Pool every pack, and each of you needs about a third fewer.
+
+Full article: https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/
+
 ## Bill Benter: the $16M Triple Trio he never cashed
 
 Hong Kong, 2001. A computer's bet hits all nine horses: about sixteen million dollars. He never cashed it. Bill Benter started as a Las Vegas card counter, and landed in a casino blacklist. In 1985 he took three IBM computers and a racing model to Hong Kong. Season one lost most of the stake. Years later, the fix: start from the crowd's own odds, and let the model correct them. His 1994 paper shows the catch. The track kept about nineteen percent; only the crowd's worst errors paid. He bet a fraction of Kelly; at full Kelly, losing half the bank is common. Four seasons in five made money. In June 1997 the club suspended his phone account, to protect the betting public, it said. The money went to charity. A model can out-guess a crowd, never a fixed edge. Full story on the Betkyo Journal.
@@ -50,6 +56,12 @@ Melbourne, 2013. A high roller wins a reported thirty-two million Australian dol
 
 Full article: https://betkyo.com/en/blog/crown-melbourne-2013-the-camera-scam-32-million-in-eight-hands-and-the-edge-one-card-flips/
 
+## CryptoLogic hack: every craps roll came up doubles
+
+In two thousand and one, every roll on an online craps table came up doubles. Every single one. Someone had got into the game server. The slots changed too: a match on every spin. Why doubles? A double always adds up to an even number. Seven is odd. In craps, seven is how most bets lose. With only doubles, a seven can never come up. It ran for a few hours. A hundred and forty players won one point nine million dollars. Nothing linked the players to the break-in, so the casinos paid them in full. The software company counted on insurance for most of it. Five months later it wrote that off too. We found no report that anyone was caught. A smaller change would have been much harder to spot.
+
+Full article: https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/
+
 ## CS:GO Lotto: why a winning gambling clip proves nothing
 
 2016. Two of YouTube's biggest gaming creators posted videos of themselves gambling on a skin gambling site. According to the FTC, they were its president and vice president, and never said so. The site kept up to eight percent of every pool. So every entry lost eight percent on average, whatever you bet. Film thirty one-in-thirty tries, and you have a sixty-four percent chance of a big win to post. Those same thirty tries are still expected to lose money. The FTC's order: disclose any connection, until 2037. They neither admitted nor denied it. A winning clip shows you the highlight. Only the rule shows you the odds.
@@ -86,6 +98,12 @@ Dragon Road. A wall of baccarat tables on long streaks. Twenty-one Bankers in a 
 
 Full article: https://betkyo.com/en/blog/dragon-road-priced-2000-tables-four-21-hand-streaks-a-day-and-the-next-hand-at-45-86/
 
+## DC Lottery glitch: 132 draws without one repeated digit
+
+One hundred and thirty-two lottery results, and not one of them had the same digit twice. Washington, DC, spring twenty twenty-six. A coding error stopped the draw machines from repeating a digit. Every result looked fine on its own. Seven, three, one. Two, one, eight, three. But a ticket like seven, seven, one had no chance at all. That lasted twenty-two days. On fair machines, about half of all four-digit results have a repeat. With five digits it is seventy percent. Count all three daily games. By day four, the odds of no repeats were below one in five million. Tennessee had the same problem in two thousand and seven. The court record points to one wrong letter. A lab had run forty-five thousand test draws first. All in the test mode, and that one worked.
+
+Full article: https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/
+
 ## A 1% house edge hides for 40,000 rolls
 
 A one percent house edge. Can you see it? Not in one roll. Not in a thousand. Dice under fifty pays one point nine eight. Costs one cent a dollar. Swings ninety-nine. The loss grows with the number of rolls. The swing grows with the square root. They cross near forty thousand. After a hundred rolls, forty-six players in a hundred are still ahead. After ten thousand, fifteen. Higher targets hide it longer. Limbo at ten x: three hundred fifty-seven thousand rounds. At a hundred x, nearly four million. At nine hundred an hour, forty thousand rolls is five working days. Four million is a year and a half. The house never waits. A thousand players, forty rolls each, is forty thousand rolls in one ledger. So the edge is read, not seen. It is in the multiplier. Full tables on the Betkyo Journal.
@@ -115,6 +133,12 @@ Full article: https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-pl
 In 2019, the EOS dice game EOSPlay rolled from a block made ten blocks after each bet. An attacker paid 300 EOS for rented network capacity and jammed the chain with junk work. Few others got in, so result blocks came out empty, and an empty block's ID is predictable. Rounds with an empty result block: 44 wins in 48. When a loss was coming, one extra transaction reshuffled it. A coin flip: 35 wins in 68. 174 rounds in 57 minutes: 211,695 EOS in, 240,480 EOS out. EOSPlay stopped settling, left 23,460 EOS of bets open, and switched the game off. Net take: twenty-eight thousand, seven hundred and eighty-six EOS, about 107,000 dollars. Not the 30,000 in the headlines.
 
 Full article: https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/
+
+## EOS.WIN hack: 9,175 EOS in 43 seconds by picking a place in line
+
+In forty-three seconds, one account took almost fifty thousand dollars from an online dice game. Each roll was worked out from public facts. One of them was your place in line. One more player settled ahead of you, and you got a new, unrelated number. So the account sent five helpers ahead with tiny stakes. Its own big one came last. Just before the draw, a helper could step aside. Only as many as it needed stayed in. With nobody ahead, its first big roll would be seventy-eight. With three ahead, fourteen. It needed under twenty. Six of its ten big rolls came in. With nobody ahead, only two would have. The next day the count left the formula. No secret was cracked. Everything the account needed was public.
+
+Full article: https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/
 
 ## The Eudaemons: a roulette computer hidden in a shoe
 
@@ -151,6 +175,12 @@ Full article: https://betkyo.com/en/blog/full-tilt-poker-390-million-owed-60-mil
 Four Texas Lottery top prizes, one woman. AP put the odds at one in eighteen septillion. Joan Ginther, a former math professor, won about twenty point four million dollars from 1993 to 2010. But that figure assumes her four winning tickets were the only four tickets she ever bought. Records showed twenty-eight prizes of a thousand dollars or more. Experts estimated over eighty thousand tickets. At one in six hundred thousand a ticket, that volume puts three top prizes near one in twenty-eight hundred. The fifty-dollar game that paid her ten million returned about seventy-seven cents on the dollar. Nothing on record says she cheated. A magazine's theory was never proven, and she was never charged. The real question about any big win: how many people were trying? Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/joan-ginther-four-texas-lottery-jackpots-and-why-1-in-18-septillion-answers-the-wrong-question/
+
+## God Game hack: a 24-cent note emptied a $67,000 pot
+
+An online game held sixty-seven thousand dollars. One forgotten note worth twenty-four cents emptied it. God Game, August twenty eighteen. Every new buyer paid a fee, and the token holders shared it. One wallet bought in for three dollars. The tokens moved on, but a note stayed: already paid. Earned: zero. Already paid: twenty-four cents. So the answer is just below zero. The game had no minus sign. It read the answer as a six with thirty-nine zeros. That created thirty billion new tokens. On paper, each was now worth two hundred seventy-one ether. Selling nine tenths of one token was enough. Two hundred forty-four ether left in a single payment. The other holders were owed more than all the ether in the world. Their withdrawals failed.
+
+Full article: https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/
 
 ## GovernMental: 1,098.69 ETH jackpot unpaid for 52 days
 
@@ -199,6 +229,12 @@ Full article: https://betkyo.com/en/blog/just-dice-2013-the-bitcoin-dice-site-wh
 Melbourne, 2005. A Gold Coast real estate agent began fourteen months of high-stakes baccarat at Crown. His bets added up to one point four eight billion dollars. He finished twenty point five million down. He sued. Three courts said no. In 2013, all seven High Court justices dismissed his appeal. Crown's baccarat edge was about one point three percent: an average price of nineteen million. He lost eleven million more than that. A result that bad happens about one time in five. A commission of point six five percent of turnover handed back half the edge. The tie paid eight to one, like a one-in-nine shot. It's one in ten and a half: the house keeps fourteen percent. Rebates lower the price. They never change its sign. Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/harry-kakavas-v-crown-1-479-billion-turned-over-20-5-million-lost-and-why-the-high-court-found-no-exploitation/
+
+## Montreal Casino keno 1994: the machine that repeated its numbers
+
+Three keno draws in a row paid the same player two hundred thousand dollars each. Montreal, nineteen ninety-four. Each time, he had nineteen of the twenty numbers. Once is about one in three quadrillion. The machine read its numbers from a fixed list. The list only looked random. A small clock should have picked a new starting place each time. That clock was missing. So whenever the power went off, the list began again from the top. The player fed seven thousand old draws into his home computer. It found the repeat. One familiar draw told him where the list was. From there he knew what came next. Police looked into it, and seventeen days later he was paid. The next keno had to go to a lab first.
+
+Full article: https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/
 
 ## King of the Ether Throne: 98 ETH bounced on 2,300 gas
 
@@ -254,6 +290,12 @@ September 1996, Las Vegas. A retiree plays a few coins and wins two hundred thou
 
 Full article: https://betkyo.com/en/blog/dennis-nikrasch-the-locksmith-who-reprogrammed-the-slot-chip-ten-jackpots-6-million-and-a-swap-under-a-minute/
 
+## El Niño lottery odds: 1 in 3 wins, but only 1 in 13 gains
+
+One ticket in three wins Spain's big January lottery. Most of those winners gain nothing. The draw is called El Niño. It is on the sixth of January, and a ticket costs twenty euros. Take a hundred tickets. Sixty five of them get nothing at all. Twenty seven get exactly twenty euros. That is their own money, handed back. Only about eight come out ahead. That is one ticket in thirteen. The Christmas draw is far less friendly. There, only fourteen in a hundred get anything. But both draws pay out the same share of the money. Seventy percent. So when a sign says one in three wins, ask how many get back more than they paid.
+
+Full article: https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/
+
 ## 41 straight baccarat wins from an unshuffled deck: the Golden Nugget case, priced
 
 Atlantic City, 2012. Fourteen players won forty-one baccarat hands in a row. Nobody had shuffled the cards. The maker shipped the deck unshuffled. The cards came out in a pattern that repeated every sixteen hands. The players saw it, raised bets from ten dollars to five thousand, and won about one and a half million. By luck, forty-one straight Banker wins is about one in one point two six trillion. Short repeats mean nothing: five matching results happen once in seventy-eight tries. Sixteen is past a million to one. The regulator found no cheating. In 2015 a judge voided the game and ordered the money back. At Banker's one percent edge, the house needs about a hundred and forty-five million in fair bets to earn that. No shuffle, no gamble. Full story on the Betkyo Journal.
@@ -278,6 +320,12 @@ Ontario, 1999 to 2006. Lottery store workers won about two hundred big prizes. L
 
 Full article: https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/
 
+## Perfect bridge deal: 4 complete suits, odds of 1 in 2.2 octillion
+
+Four players each get a complete suit of cards. The chance is one in two point two octillion. If everyone on Earth dealt a pack every second, you would wait about eight point six billion years. Yet newspapers reported it in eighteen eighty-three, and again and again since then. People blame bad shuffling. But two ordinary shuffles of a new pack make it twenty-eight times rarer. Cards that stick together go to four different people. So the hands come out too even. What does work is two perfect shuffles. Left, right, left, right. Then it happens every time. If it were luck, deals with just one swapped pair of cards would turn up a thousand times as often. So we don't think it was luck. Very neat hands, an arranged pack, or a story that grew.
+
+Full article: https://betkyo.com/en/blog/odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer/
+
 ## Planet Poker shuffle: 86 million decks, found from 5 cards
 
 In 1999, a program could see every card in an online poker game after the flop. Planet Poker published its shuffle code, to show the game was fair. A real deck can come out 52 factorial ways. That's an 8 followed by 67 digits. This shuffle was seeded by the clock: milliseconds since midnight. Only 86.4 million decks. Synced to the server's clock, the researchers cut that to about 200,000. Your two cards and the three on the flop were enough to find the whole deck. And an off-by-one bug meant the last card could never stay last. Researchers showed it, and the software maker changed its shuffle.
@@ -301,6 +349,12 @@ Full article: https://betkyo.com/en/blog/jontay-porter-the-under-only-the-player
 He sold 100 tokens of a coin with only 9.5 in existence, and got 866 ETH. January 2018: 4chan launches Proof of Weak Hands, a pyramid scheme that says so on the label. Within 13 hours the contract holds about 1,261 ETH. Its transfer checks the owner's balance, then takes the tokens from whoever made the call. The caller holds zero. Zero minus one, in a 256-bit counter, wraps to the maximum. Then he sells 100 tokens. The supply wraps, the price subtracts zero: the whole reserve. One withdrawal: 866 ETH, about 889,000 dollars, for 0.014 ETH of gas. Three weeks later, PoWH3D relaunched it with that function deleted. It was never drained.
 
 Full article: https://betkyo.com/en/blog/powh-hack-2018-866-eth-drained-by-selling-100-tokens-that-did-not-exist-the-0-minus-1-underflow/
+
+## CryptoPunks bug: 85 Punks for 1,927 ETH, and every coin came back
+
+One buyer paid nineteen hundred and twenty-seven ether for eighty-five pictures. Every coin came back. The pictures were CryptoPunks, in June twenty seventeen. Claiming one was free, and some went on sale. The plan was simple. A buyer pays, the market holds the money, and the seller collects it. But the first market mixed up two steps. It wrote the buyer's name where the seller's belonged. So the buyer got the picture and could collect the payment too. The seller got nothing. One wallet bought eighty-five of them in two days. The same coins went around about nine times. The makers built a second market, undid all the sales, and gave the pictures back to the sellers. One coin still sits in the old market. The person who paid it never came back for it.
+
+Full article: https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/
 
 ## A repeat by spin 8: the birthday problem on roulette and dice
 
@@ -361,6 +415,12 @@ Full article: https://betkyo.com/en/blog/elmer-sherwin-two-megabucks-jackpots-16
 A bet of 0.01 ETH won 200, just by waiting two and a half hours. October 2017: an Ethereum lottery puts 1,500 ETH in its contract and says: hack us. Pick six hex digits. The winner is a future block's hash. Five matches pay 20,000 times. But a contract sees only the last 256 block hashes. For older tickets, it kept its own cache. The cache filled only when someone played. Over 99 percent stayed empty. An empty entry reads as all zeros. One address bets on five zeros and a one, waits 270 blocks, and claims 200 ETH. A second does the same. Then the owner pulls the other eleven hundred ETH out.
 
 Full article: https://betkyo.com/en/blog/smartbillions-hack-2017-400-eth-won-by-waiting-out-256-blocks-and-the-hash-cache-that-was-99-percent-empty/
+
+## Solo Bitcoin miner odds: 1 in 180 million was per block
+
+One in a hundred and eighty million. Those were a tiny Bitcoin miner’s odds, and the unit was wrong. November twenty twenty-five. One small miner finishes a block worth two hundred and sixty-five thousand dollars. The news gave that chance as per day. It was really the chance for one single block. A block takes about ten minutes. Then the guessing starts again, with a fresh chance. A day has about a hundred and forty-four blocks. So per day, it was one in one point two six million. Run it for a whole year, and the chance is about one in three and a half thousand. Now switch on three and a half thousand of them. Together they find about one block a year. So some small miner gets lucky now and then. With long odds, always ask: per what? And how many tried?
+
+Full article: https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/
 
 ## Squid Game token: $0.01 to $2,861 in six days, zero in five minutes
 

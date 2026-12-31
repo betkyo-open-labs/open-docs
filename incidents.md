@@ -2,6 +2,14 @@
 
 Famous runs, heists, collapses and cons from the public record, each written up with the arithmetic that decided it. Summaries are the articles' own; sources are listed on each page.
 
+## [Montreal Casino keno 1994: C$600,000 in three draws from a machine that repeated its list](https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/)
+
+One evening in April 1994 the same player took the top keno prize in three draws running. The machine had a small part missing, and every time the power went off it began the same list of draws again. A home computer had found the repeat.
+
+## [The DC Lottery glitch of 2026: 132 draws without one repeated digit](https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/)
+
+For 22 days in 2026 the DC Lottery’s draw machines could not pick the same digit twice. A ticket like 7-7-1 had no chance at all. Each result looked perfectly normal, and only the whole list gave it away. Tennessee had been through the same thing in 2007, and a court record shows what went wrong there: one wrong letter.
+
 ## [CryptoLogic, 2001: the few hours when every craps roll came up doubles](https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/)
 
 In late August 2001 somebody got into a casino game server and changed the results. Every throw of the dice was a double. Every spin of the slots lined up. The 140 people who happened to be playing won $1.9 million, and they were allowed to keep it. Why doubles? Because a double can never be a seven.
@@ -177,6 +185,10 @@ For two decades, teams built around MIT students carried a real mathematical edg
 ## [The Run: how Archie Karas turned $50 into $40 million — and why he had to lose it](https://betkyo.com/en/blog/archie-karas-the-run/)
 
 Between 1992 and 1995, a Greek-American gambler ran fifty dollars into a reported forty million, then gave every cent back. The greatest heater in gambling history is also its cleanest math lesson.
+
+## [The Tōkaidō: 53 stations, two weeks on foot, and 16 rolls of a die](https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/)
+
+The old road from Edo to Kyoto had 53 post towns and took about two weeks to walk. People who could not go played it at home as a board game. On a plain board, one die needs about as many rolls as the walk took days, and there is a reason for that.
 
 ## [Japan’s four public races: how the state runs the only legal betting](https://betkyo.com/en/blog/japans-four-public-races-how-the-state-runs-the-only-legal-betting/)
 

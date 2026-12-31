@@ -15,6 +15,7 @@ Betkyo is operated by Shirokane Interactive, holds no gambling licence at presen
 | [house-edge.md](house-edge.md) | The house edge of every game and what it costs per hour |
 | [journal/](journal/README.md) | Summaries of every Journal article by category, plus the list of revised articles |
 | [incidents.md](incidents.md) | Famous runs, heists and cons from the public record, with the math |
+| [stories/](stories/README.md) | Source sheets for writers and video makers: one page per case, with figures and sources |
 | [glossary.md](glossary.md) | Casino maths and provably-fair terms |
 | [faq/faq.json](faq/faq.json) | Every FAQ pair from the guides and articles, machine-readable (CC BY 4.0) |
 | [llms.txt](llms.txt) | A compact index for answer engines |

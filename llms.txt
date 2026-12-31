@@ -43,8 +43,8 @@
 - [Stories & Incidents](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/incidents.md)
 - [Crypto](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/crypto.md)
 - [Math of Luck](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/math.md)
-- [Game Notes](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/notes.md)
 - [Japan & History](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/history.md)
+- [Game Notes](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/notes.md)
 - [Fairness Studies](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/fairness.md)
 - [Mind & Responsibility](https://github.com/betkyo-open-labs/open-docs/blob/main/journal/mind.md)
 

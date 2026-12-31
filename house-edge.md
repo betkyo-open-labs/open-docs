@@ -7,7 +7,7 @@ The edges below are the exact figures computed in the Journal's game articles, r
 | GAME | HOUSE EDGE | PER 100 BETS |
 | --- | --- | --- |
 | Blackjack, basic strategy | 0.57% | $5.70 |
-| Dice · Limbo · Crash targets · Plinko · Hi-Lo · Pagoda (Hard) | 1.00% | $10.00 |
+| Dice · Limbo · Crash targets · Plinko · Hi-Lo · Chō-Han · Amidakuji · Oicho-Kabu · Pagoda (Hard) | 1.00% | $10.00 |
 | Wheel | 1.04% | $10.40 |
 | Baccarat, Banker | 1.06% | $10.60 |
 | Keno (all 40 tables) | 0.93–1.35% | $9.30–13.50 |
@@ -30,11 +30,11 @@ _Mines runs 1.0–2.5% depending on the rung (small multipliers cost more); dice
 | GAME | ROUND | ROUNDS / HOUR | EDGE | COST / HOUR |
 | --- | --- | --- | --- | --- |
 | Crash | 10 s betting + 0.9 s lock + ~14.3 s flight + 3 s break ≈ 28 s | ≈128 | 1.00% | ≈$13 |
-| Dragon Road (one table) | 20 s betting + 1.5 s lock + 4 s result = 25.5 s | ≈141 | 1.16% (Banker) | ≈$16 |
+| Dragon Road (one table) | 20 s betting + 1.5 s lock + 4 s result = 25.5 s | ≈141 | 1.06% (Banker) | ≈$15 |
 | Wheel | 10 s betting + 0.7 s lock + 9 s spin = 19.7 s | ≈183 | 1.04% | ≈$19 |
 | Double | 12 s betting + 0.7 s lock + 6 s result = 18.7 s | ≈193 | 6.67% | ≈$128 |
 
-_Crash’s flight is the only variable: the multiplier doubles every 10 seconds and the round busts at a point with P(bust > x) = 0.99 ÷ x, so the average flight is ≈14.3 s; one round in a hundred busts instantly. Dragon Road Player is 1.37%, Tie 14.3%._
+_Crash’s flight is the only variable: the multiplier doubles every 10 seconds and the round busts at a point with P(bust > x) = 0.99 ÷ x, so the average flight is ≈14.3 s; one round in a hundred busts instantly. Dragon Road Player is 1.24%, Tie 14.36%._
 
 ## Dice at a 50% target (1% edge): cost per hour by stake and pace
 

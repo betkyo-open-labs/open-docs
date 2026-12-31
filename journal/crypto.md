@@ -2,6 +2,24 @@
 
 Short answers from the Betkyo Journal's Crypto category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [CryptoPunks bug: 85 Punks bought for 1,927 ETH, and every coin went back to the buyer](https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/)
+
+_2026-12-31 · 6 min_
+
+The first CryptoPunks contract went live on **9 June 2017** with a mistake in its market. When a Punk was sold, the contract wrote the **buyer’s** name where the seller’s belonged, so the buyer got the Punk and could also collect the payment. There were **96 sales**, and the sellers received **0 ETH** for them. One wallet made **85** of the purchases between 18 and 20 June. It paid in **1,927 ETH** and withdrew exactly the same amount, but never had more than **211.6 ETH** inside at one time. The makers created a second contract on **22 June**, undid all the sales and gave the Punks back to their sellers. That second contract is the CryptoPunks collection people know today.
+
+## [God.Game hack, 2018: 243.89 ETH taken after a 0.01 ETH purchase](https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/)
+
+_2026-12-29 · 7 min_
+
+God.Game was an Ethereum game in which token holders shared the fees of later buyers. On **20 August 2018** one wallet bought tokens for **0.01 ETH**. Fifty-two minutes later **243.89 ETH**, about **$66,900**, left the pot in a single withdrawal. In between, the game had made a bookkeeping mistake: it still held a note saying “already paid **0.000859 ETH**” for tokens that had moved on. Zero earned minus that note is slightly less than zero, and the game read the result as about **6 followed by 39 zeros** ETH. That number was used to create **30 billion** new tokens, and selling **0.9** of one was enough to claim almost the whole pot.
+
+## [EOS.WIN, 2018: 9,175 EOS won in 43 seconds by picking a place in line](https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/)
+
+_2026-12-26 · 7 min_
+
+EOS.WIN ran a dice game on the EOS blockchain. On **11 November 2018** one account won **9,175 EOS** from it after stakes, about **$49,700**, with ten bets in **43 seconds**. Each roll was worked out from public facts, and one of them was a counter that went up with every settled bet, so the number you got depended on **your place in line**. The account sent **five small helper bets** ahead of its own and let through only as many as it needed. In all 33 rounds played this way it won **19**, where fair dice give about 7. In every one of those 19 wins, the number of helpers let through was the smallest that gave a winning roll. A widely quoted figure of 20,000 EOS does not match the dice game’s records.
+
 ## [EOS MAX, 2018: 54,448 EOS won by a player who had already seen the dice](https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/)
 
 _2026-12-24 · 6 min_
@@ -88,19 +106,19 @@ SatoshiDice was announced on **24 April 2012**. You bet by sending bitcoin to on
 
 ## [What the withdraw window checks before it sends](https://betkyo.com/en/blog/what-the-withdraw-window-checks-before-it-sends/)
 
-_2026-09-11 · 7 min_
+_2026-09-11, revised 2026-12-28 · 7 min_
 
-Before the site sends a withdrawal it runs a short fixed list of checks in the browser and then one more on the server. The **amount** must be a positive number, no more than your **balance** in that coin, and at least the coin’s **minimum withdrawal**, which the window shows next to the **network fee** for the coin you chose. For coins that run on more than one network you must pick the **network**, and the request carries the base coin of that network so the funds cannot be sent down the wrong chain. For coins that use a **destination tag or memo**, the tag is a separate field and is sent alongside the address. If you have enabled a **one-time code**, the window requires a **six-digit code** and sends it with the request; the server verifies it. The request itself is one call, with the amount converted to the coin’s smallest unit, and it either succeeds with a confirmation toast or returns an error that is shown to you unchanged. None of these checks can catch a wrong address, which is why [the address article](https://betkyo.com/en/blog/address-poisoning-the-wrong-address-is-already-in-your-history/) exists.
+A withdrawal here takes two steps. In the **form** the window checks that the **address** has the shape the chosen network uses, that the **amount** is no more than your **balance** and at least the coin’s **minimum withdrawal**, and that a **tag or memo**, if you give one, fits the chain. The **network fee is taken out of the amount** you withdraw, and the form shows what is left as **You receive**. Then a **review step** prints the network, the whole address, the tag, the amount, the fee and what you receive once more. If you have turned on **two-factor sign-in**, that is where the **six-digit code** goes. Only **Confirm withdrawal** sends the request, and the server checks it again. None of this can tell whose address it is, which is why [the address article](https://betkyo.com/en/blog/address-poisoning-the-wrong-address-is-already-in-your-history/) exists.
 
 ## [Dust: the balance you cannot withdraw, and why it exists](https://betkyo.com/en/blog/dust-the-balance-you-cannot-withdraw-and-why-it-exists/)
 
-_2026-09-11 · 7 min_
+_2026-09-11, revised 2026-12-26 · 7 min_
 
 **Dust** is a balance so small that the network fee to move it would cost as much as, or more than, the balance itself. It exists because a blockchain charges for the act of writing a transaction, not for the amount written: on Bitcoin the fee depends on the size of the transaction in bytes, on Ethereum on the gas it uses, and neither knows or cares whether the value inside is a cent or a million. Dust accumulates from rounding, from fees that leave a remainder, from partial withdrawals, and occasionally from strangers, since a tiny unsolicited transfer is the classic first move of [an address-poisoning scam](https://betkyo.com/en/blog/address-poisoning-the-wrong-address-is-already-in-your-history/). Bitcoin nodes will refuse to relay an output below a dust threshold at all, a few hundred satoshis by default. The withdraw window on this site holds a **minimum withdrawal per coin**, stored in the coin’s smallest unit alongside its fee and shown converted to normal units, and a request below it is refused before it is sent. The minimum is not there to keep your money. It is there because a withdrawal smaller than its own fee is a transaction that spends your balance on the network and delivers nothing.
 
 ## [Address poisoning: the wrong address is already in your history](https://betkyo.com/en/blog/address-poisoning-the-wrong-address-is-already-in-your-history/)
 
-_2026-09-11 · 7 min_
+_2026-09-11, revised 2026-12-26 · 7 min_
 
 **Address poisoning** is a scam that plants a look-alike address in your transaction history so that you copy it by mistake. The attacker generates a wallet address whose **first and last few characters match** an address you use often, then sends you a tiny or zero-value transfer from it. The next time you scroll your history for “the address I always send to” and copy it, you copy the attacker’s, and the transfer is final. In **May 2024** a wallet sent **1,155 WBTC**, about seventy million dollars, to a poisoned address in one transaction; the funds were later returned after negotiation, which almost never happens. The defence is a rule, not a tool: **never copy a receiving address from history.** On this site the deposit address is fetched from the wallet service when you open the deposit window, shown with a copy button that writes the exact string and a QR code that encodes it; a destination tag, where a coin needs one, has its own copy button. Copy from there, check more than the ends, and send a small test when the amount is large.
 
@@ -112,13 +130,13 @@ A **stablecoin** is a token whose issuer promises it can be redeemed for one uni
 
 ## [What a confirmation is, and why your deposit waits for several](https://betkyo.com/en/blog/what-a-confirmation-is/)
 
-_2026-09-01, revised 2026-11-06 · 8 min_
+_2026-09-01, revised 2026-12-26 · 8 min_
 
-A **confirmation** is one block mined on top of the block that contains your transaction. Zero confirmations means the network has seen the transaction; it has not yet agreed on it. Each further block makes reversing it exponentially harder — in the Bitcoin whitepaper’s own calculation, an attacker with 10% of the network has a **20% chance of undoing a one-confirmation transaction and about 0.02% after six**, which is where the “six confirmations” convention comes from. A casino waits before crediting because a deposit that is credited, wagered and then reversed is money the house has already paid out. **The required count is set per coin and printed on the deposit screen next to the address.**
+A **confirmation** is one block, counted from the block that contains your transaction: that block is the first confirmation, and every block built on top of it adds one. Zero confirmations means the network has seen the transaction; it has not yet agreed on it. Each further block makes reversing it exponentially harder — in the Bitcoin whitepaper’s own calculation, an attacker with 10% of the network has a **20% chance of undoing a one-confirmation transaction and about 0.02% after six**, which is where the “six confirmations” convention comes from. A casino waits before crediting because a deposit that is credited, wagered and then reversed is money the house has already paid out. **The required count is set per coin and printed on the deposit screen next to the address.**
 
 ## [Right coin, wrong network: how a deposit goes missing](https://betkyo.com/en/blog/right-coin-wrong-network/)
 
-_2026-09-01, revised 2026-11-06 · 8 min_
+_2026-09-01, revised 2026-12-26 · 8 min_
 
 A token like USDT is not one asset. It is a separate asset on every chain it exists on — TRON, Ethereum, Polygon and others — and a deposit address is valid on **exactly one** of them. Send the Ethereum version to an address that is only being watched on TRON and the coins arrive on a chain nobody is looking at. Some mistakes protect themselves: a TRON address begins with **T**, a Bitcoin address with **1, 3 or bc1**, and a wallet will refuse to send across formats. The dangerous case is the one that looks right — **Ethereum, Polygon and other EVM chains all use the same 0x address**, so a transfer on the wrong one goes through without complaint. This wallet asks you to choose the network **before** it issues an address, and some coins (XRP) need a **destination tag** as well as an address.
 

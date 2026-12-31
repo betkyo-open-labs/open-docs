@@ -1,46 +1,49 @@
 # Betkyo Journal — index
 
-154 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
+164 articles. Every game figure in the Journal is read from the engine source that pays it; incident figures come from the public record. Methodology: [How the Journal verifies a number](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/).
 
-- [Stories & Incidents](journal/incidents.md) — 44 articles
-- [Crypto](journal/crypto.md) — 23 articles
-- [Math of Luck](journal/math.md) — 48 articles
+- [Stories & Incidents](journal/incidents.md) — 46 articles
+- [Crypto](journal/crypto.md) — 26 articles
+- [Math of Luck](journal/math.md) — 52 articles
+- [Japan & History](journal/history.md) — 11 articles
 - [Game Notes](journal/notes.md) — 11 articles
-- [Japan & History](journal/history.md) — 10 articles
 - [Fairness Studies](journal/fairness.md) — 9 articles
 - [Mind & Responsibility](journal/mind.md) — 9 articles
 
 ## Latest
 
+- 2027-01-01 · [Montreal Casino keno 1994: C$600,000 in three draws from a machine that repeated its list](https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/)
+- 2026-12-31 · [CryptoPunks bug: 85 Punks bought for 1,927 ETH, and every coin went back to the buyer](https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/)
+- 2026-12-30 · [Solo Bitcoin miner odds: 1 in 180 million was per block, and per day it was 1 in 1.26 million](https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/)
+- 2026-12-30 · [Bet 2%, 4% or 8% of what you have: what 100 dice rolls do to it](https://betkyo.com/en/blog/betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls/)
+- 2026-12-29 · [The Tōkaidō: 53 stations, two weeks on foot, and 16 rolls of a die](https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/)
+- 2026-12-29 · [God.Game hack, 2018: 243.89 ETH taken after a 0.01 ETH purchase](https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/)
+- 2026-12-28 · [The DC Lottery glitch of 2026: 132 draws without one repeated digit](https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/)
+- 2026-12-27 · [How many rolls to get all six numbers on a die: 14.7 on average, and the last number takes 6 of them](https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/)
+- 2026-12-26 · [EOS.WIN, 2018: 9,175 EOS won in 43 seconds by picking a place in line](https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/)
+- 2026-12-25 · [El Niño lottery odds: 1 ticket in 3 wins, and most winners only get their €20 back](https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/)
 - 2026-12-25 · [CryptoLogic, 2001: the few hours when every craps roll came up doubles](https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/)
 - 2026-12-24 · [EOS MAX, 2018: 54,448 EOS won by a player who had already seen the dice](https://betkyo.com/en/blog/eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice/)
 - 2026-12-23 · [TronWow, 2019: 2.14 million TRX won by betting on numbers the dice did not have](https://betkyo.com/en/blog/tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have/)
 - 2026-12-23 · [Secret Santa odds: why 63% of draws fail, and the 1708 card game built on the same number](https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/)
 - 2026-12-22 · [EOSCast, 2018: 63,014 EOS paid out in seven minutes for 12 bets that never sent a coin](https://betkyo.com/en/blog/eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin/)
-- 2026-12-21 · [Rubixi, 2016: the Ethereum pyramid anyone could own, 156 owners, and the 660 ETH nobody got back](https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/)
-- 2026-12-21 · [Ponzi scheme math: who gets paid in a 1.5× doubler, and why 40% never are](https://betkyo.com/en/blog/ponzi-scheme-math-who-gets-paid-in-a-1-5x-doubler-and-why-40-percent-never-are/)
-- 2026-12-20 · [DEOSGames, 2018: a contract that refused to lose, 30 wins out of 30, and 4,383 EOS](https://betkyo.com/en/blog/deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose/)
-- 2026-12-19 · [A 1 in 100 chance, priced: how many tries until it happens (63% at 100, 459 for 99%)](https://betkyo.com/en/blog/a-1-in-100-chance-priced-how-many-tries-until-it-happens-63-percent-at-100-and-459-for-99-percent/)
-- 2026-12-18 · [Last Winner, 2018: a predictable airdrop, two jackpots won behind full blocks, and 15,166 ETH](https://betkyo.com/en/blog/last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks/)
-- 2026-12-18 · [Last-buyer games priced: why the last buyer pays a third of everything when the price rises 50% a claim](https://betkyo.com/en/blog/last-buyer-game-math-why-the-last-buyer-pays-a-third-of-everything-at-50-percent-a-claim/)
-- 2026-12-17 · [King of the Ether Throne, 2016: the game where the crown changed hands but 98 ETH of payments bounced](https://betkyo.com/en/blog/king-of-the-ether-throne-2016-98-eth-that-bounced-because-the-throne-paid-with-2300-gas/)
-- 2026-12-17 · [EOSPlay, 2019: the dice game that rolled from a future block, and the attacker who made the blocks empty](https://betkyo.com/en/blog/eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks/)
-- 2026-12-14 · [Planet Poker, 1999: the online shuffle with 86 million decks instead of 52!, found from five cards](https://betkyo.com/en/blog/planet-poker-1999-the-online-shuffle-with-86-million-decks-instead-of-52-factorial-found-from-five-cards/)
-- 2026-12-13 · [GovernMental, 2016: a 1,098 ETH jackpot nobody could pay for 52 days, and the 490-name list that cost more gas than a block](https://betkyo.com/en/blog/governmental-2016-a-1098-eth-jackpot-nobody-could-pay-for-52-days-and-the-490-name-list-that-cost-more-gas-than-a-block/)
 
 ## Revised articles
 
 Articles whose figures were corrected or refreshed after publication, with the revision date. The old text stays visible on the page with the correction note.
 
-- 2026-11-05 → 2026-11-07 · [Your balance, your deposits, your wins — in the chat: Betkyo in Telegram](https://betkyo.com/en/blog/betkyo-in-telegram-your-balance-your-deposits-your-wins-in-the-chat/)
-- 2026-11-04 → 2026-11-06 · [The Squid Game token: ×286,000 in six days, zero in five minutes, and the market where you could buy but not sell](https://betkyo.com/en/blog/the-squid-game-token-286000x-in-six-days-zero-in-five-minutes-and-the-market-where-you-could-buy-but-not-sell/)
+- 2026-11-07 → 2026-12-28 · [An AI host that is not allowed to say a number: how Betkyo’s Telegram chat turns a sentence into a bet](https://betkyo.com/en/blog/an-ai-host-that-is-not-allowed-to-say-a-number-how-betkyos-telegram-chat-turns-a-sentence-into-a-bet/)
+- 2026-11-05 → 2026-12-28 · [Your balance, your deposits, your wins — in the chat: Betkyo in Telegram](https://betkyo.com/en/blog/betkyo-in-telegram-your-balance-your-deposits-your-wins-in-the-chat/)
+- 2026-11-04 → 2026-12-26 · [The Squid Game token: ×286,000 in six days, zero in five minutes, and the market where you could buy but not sell](https://betkyo.com/en/blog/the-squid-game-token-286000x-in-six-days-zero-in-five-minutes-and-the-market-where-you-could-buy-but-not-sell/)
 - 2026-11-03 → 2026-11-06 · [How many bets before the edge shows, priced: the 40,000 rolls that hide a 1% house edge](https://betkyo.com/en/blog/how-many-bets-before-the-edge-shows-priced-the-40000-rolls-that-hide-a-1-percent-house-edge/)
 - 2026-11-01 → 2026-11-06 · [Full Tilt Poker: $390 million owed, $60 million in the bank, and the email that said player funds were segregated](https://betkyo.com/en/blog/full-tilt-poker-390-million-owed-60-million-in-the-bank-and-the-email-that-said-player-funds-were-segregated/)
 - 2026-10-30 → 2026-11-06 · [The Tran Organization: false shuffles, 42 guilty pleas, and the slug of cards that came back in order](https://betkyo.com/en/blog/the-tran-organization-false-shuffles-42-guilty-pleas-and-the-slug-of-cards-that-came-back-in-order/)
 - 2026-10-19 → 2026-11-06 · [Jontay Porter: the under only the player can guarantee, and the bets the NBA just removed](https://betkyo.com/en/blog/jontay-porter-the-under-only-the-player-can-guarantee-and-the-bets-the-nba-just-removed/)
+- 2026-10-18 → 2026-12-26 · [Ippei Mizuhara: 19,000 bets, a 12% loss rate, and the bankroll that was never his](https://betkyo.com/en/blog/ippei-mizuhara-19000-bets-and-the-12-percent-that-broke-someone-elses-bankroll/)
 - 2026-10-17 → 2026-11-06 · [The Stake hack: $41 million in nine hours, and the vault that provably fair does not cover](https://betkyo.com/en/blog/the-stake-hack-41-million-in-nine-hours-and-the-vault-provably-fair-does-not-cover/)
 - 2026-10-13 → 2026-11-06 · [The statistician who read scratch tickets without scratching them: Mohan Srivastava and the singleton flaw](https://betkyo.com/en/blog/mohan-srivastava-the-statistician-who-read-scratch-tickets-without-scratching-them/)
 - 2026-10-11 → 2026-11-06 · [Omikuji, priced: six fortunes, a 30.9% hit rate, and the two-大吉 card that pays nothing](https://betkyo.com/en/blog/omikuji-priced-six-fortunes-a-30-9-percent-hit-rate-and-the-two-daikichi-card-that-pays-nothing/)
+- 2026-10-08 → 2026-12-26 · [The price of an hour: what each game costs per hour at your stake and pace](https://betkyo.com/en/blog/the-price-of-an-hour-what-each-game-costs-per-hour-at-your-stake-and-pace/)
 - 2026-10-07 → 2026-11-06 · [Doubling $100, priced: the chance of doubling before busting at every stake, every edge and every odds](https://betkyo.com/en/blog/doubling-100-dollars-priced-the-chance-of-doubling-before-busting-at-every-stake-and-edge/)
 - 2026-10-06 → 2026-11-06 · [Chinchiro, priced: the dealer rolls first, the no-hand push, and the exact 2.616% edge](https://betkyo.com/en/blog/chinchiro-priced-the-dealer-rolls-first-and-the-push-that-makes-a-2-6-percent-edge/)
 - 2026-09-30 → 2026-11-06 · [Mines, priced: every multiplier for 1 to 24 mines, the 1% that does not compound, and the first pick that returns 97.5%](https://betkyo.com/en/blog/mines-odds-priced-every-multiplier-for-1-to-24-mines-and-the-first-pick-that-returns-97-5/)
@@ -61,14 +64,18 @@ Articles whose figures were corrected or refreshed after publication, with the r
 - 2026-09-13 → 2026-11-06 · [Japan’s four public races: how the state runs the only legal betting](https://betkyo.com/en/blog/japans-four-public-races-how-the-state-runs-the-only-legal-betting/)
 - 2026-09-12 → 2026-11-06 · [How the Journal verifies a number: the method behind every figure on this site](https://betkyo.com/en/blog/how-the-journal-verifies-a-number-methodology/)
 - 2026-09-12 → 2026-11-06 · [Glossary: casino math and provably fair terms, defined in two sentences each](https://betkyo.com/en/blog/glossary-of-casino-math-and-provably-fair-terms/)
+- 2026-09-11 → 2026-12-28 · [What the withdraw window checks before it sends](https://betkyo.com/en/blog/what-the-withdraw-window-checks-before-it-sends/)
 - 2026-09-11 → 2026-11-06 · [Tommy Carmichael and the light wand: what a slot sensor could not see](https://betkyo.com/en/blog/tommy-carmichael-and-the-light-wand-what-a-slot-sensor-could-not-see/)
 - 2026-09-11 → 2026-11-06 · [The Ritz laser scanner: £1.3 million in two nights, and why it was not a crime](https://betkyo.com/en/blog/the-ritz-laser-scanner-and-the-1-3-million-that-was-not-a-crime/)
+- 2026-09-11 → 2026-12-26 · [The machine zone: what a slot floor is designed to do to time](https://betkyo.com/en/blog/the-machine-zone-what-a-slot-floor-is-designed-to-do-to-time/)
 - 2026-09-11 → 2026-11-06 · [Takarakuji: Japan’s lottery, from temple tomikuji to a billion yen](https://betkyo.com/en/blog/takarakuji-japans-lottery-from-temple-tomikuji-to-one-billion-yen/)
 - 2026-09-11 → 2026-11-06 · [One rounding, not many: why the verifier matches the server bit for bit](https://betkyo.com/en/blog/one-rounding-not-many-why-the-verifier-matches-the-server-bit-for-bit/)
 - 2026-09-11 → 2026-11-06 · [One nonce, many numbers: what the cursor counts](https://betkyo.com/en/blog/one-nonce-many-numbers-what-the-cursor-counts/)
+- 2026-09-11 → 2026-12-26 · [Dust: the balance you cannot withdraw, and why it exists](https://betkyo.com/en/blog/dust-the-balance-you-cannot-withdraw-and-why-it-exists/)
 - 2026-09-11 → 2026-11-06 · [Designing Koban Flip: every face is fixed when you buy the coin](https://betkyo.com/en/blog/designing-koban-flip-every-face-is-fixed-when-you-buy-the-coin/)
 - 2026-09-11 → 2026-11-06 · [Designing Fukubukuro: the lucky bag that always pays something](https://betkyo.com/en/blog/designing-fukubukuro-the-lucky-bag-that-always-pays-something/)
 - 2026-09-11 → 2026-11-06 · [Casino Hold’em priced: the qualifying rule and the ante bonus](https://betkyo.com/en/blog/casino-holdem-priced-the-qualifying-rule-and-the-ante-bonus/)
+- 2026-09-11 → 2026-12-26 · [Address poisoning: the wrong address is already in your history](https://betkyo.com/en/blog/address-poisoning-the-wrong-address-is-already-in-your-history/)
 - 2026-09-11 → 2026-11-06 · [A roulette bet is a string: self-describing keys and the ×36 table](https://betkyo.com/en/blog/a-roulette-bet-is-a-string-self-describing-keys-and-the-36-table/)
 - 2026-09-10 → 2026-11-06 · [The hot hand: thirty years a fallacy, then the fallacy was the mistake](https://betkyo.com/en/blog/the-hot-hand-fallacy-fallacy/)
 - 2026-09-09 → 2026-11-06 · [Wheel bias: the two men who beat roulette by writing numbers down, and why a court said it was legal](https://betkyo.com/en/blog/wheel-bias-jagger-and-garcia-pelayo/)
@@ -79,11 +86,11 @@ Articles whose figures were corrected or refreshed after publication, with the r
 - 2026-09-04 → 2026-11-06 · [Plinko, priced: why the middle bucket pays ×0.2 and the edge pays ×1,000](https://betkyo.com/en/blog/plinko-priced-the-binomial-behind-every-board/)
 - 2026-09-03 → 2026-11-06 · [Edge sorting: how Phil Ivey read the backs of the cards, and why two courts called it cheating](https://betkyo.com/en/blog/phil-ivey-edge-sorting/)
 - 2026-09-03 → 2026-11-06 · [Designing Hanabi: a slot whose free spins build ×1, ×2, ×3, ×5 — and what its source file admits](https://betkyo.com/en/blog/designing-hanabi-the-firework-ladder/)
-- 2026-09-01 → 2026-11-06 · [What a confirmation is, and why your deposit waits for several](https://betkyo.com/en/blog/what-a-confirmation-is/)
+- 2026-09-01 → 2026-12-26 · [What a confirmation is, and why your deposit waits for several](https://betkyo.com/en/blog/what-a-confirmation-is/)
 - 2026-09-01 → 2026-11-06 · [Two rides, two curves: what Limbo and Crash actually charge](https://betkyo.com/en/blog/two-rides-two-curves/)
 - 2026-09-01 → 2026-11-06 · [3:2 or 6:5: the one number that decides a blackjack table](https://betkyo.com/en/blog/three-to-two-or-six-to-five/)
 - 2026-09-01 → 2026-11-06 · [The price of one more flip: how a 2% fee becomes 18%](https://betkyo.com/en/blog/the-price-of-one-more-flip/)
-- 2026-09-01 → 2026-11-06 · [Right coin, wrong network: how a deposit goes missing](https://betkyo.com/en/blog/right-coin-wrong-network/)
+- 2026-09-01 → 2026-12-26 · [Right coin, wrong network: how a deposit goes missing](https://betkyo.com/en/blog/right-coin-wrong-network/)
 - 2026-08-31 → 2026-11-06 · [The superuser: when the house could see your cards](https://betkyo.com/en/blog/the-superuser-scandal/)
 - 2026-08-31 → 2026-11-06 · [The near-miss effect: why almost winning feels like information](https://betkyo.com/en/blog/the-near-miss-effect/)
 - 2026-08-31 → 2026-11-06 · [8/5 Jacks or Better: the one game here you can play wrong](https://betkyo.com/en/blog/nine-six-jacks-or-better/)
@@ -91,11 +98,12 @@ Articles whose figures were corrected or refreshed after publication, with the r
 - 2026-08-28 → 2026-11-06 · [What a keno risk level actually changes — and what it does not](https://betkyo.com/en/blog/what-a-keno-risk-level-changes/)
 - 2026-08-28 → 2026-11-21 · [The auditor was the attack: Ronald Harris and the slot machine he was paid to check](https://betkyo.com/en/blog/ronald-harris-slot-machine-scandal/)
 - 2026-08-07 → 2026-11-06 · [Where the money sits: hot wallets, cold storage and what “proof of reserves” proves](https://betkyo.com/en/blog/where-the-money-sits/)
-- 2026-08-07 → 2026-11-06 · [The room is the game: how casino floors are built to keep you in them](https://betkyo.com/en/blog/the-room-is-the-game/)
+- 2026-08-07 → 2026-12-26 · [The room is the game: how casino floors are built to keep you in them](https://betkyo.com/en/blog/the-room-is-the-game/)
 - 2026-08-07 → 2026-11-06 · [Pachinko: how Japan built a gambling industry in a country where gambling is illegal](https://betkyo.com/en/blog/pachinko-and-the-three-shop-system/)
 - 2026-08-07 → 2026-11-06 · [Oicho-Kabu: the card game that gave the yakuza their name](https://betkyo.com/en/blog/oicho-kabu-and-the-word-yakuza/)
 - 2026-08-07 → 2026-11-06 · [The night black came up twenty-six times: Monte Carlo, 1913](https://betkyo.com/en/blog/the-monte-carlo-black-streak/)
 - 2026-07-24 → 2026-11-06 · [How a casino round is derived: a step-by-step walkthrough](https://betkyo.com/en/blog/verify-a-casino-round/)
+- 2026-07-24 → 2026-12-26 · [Playing like it matters: a practical responsible-play toolkit](https://betkyo.com/en/blog/responsible-play-toolkit/)
 - 2026-07-24 → 2026-11-06 · [Designing Pagoda’s ladder: a game with no bad button](https://betkyo.com/en/blog/pagoda-design-notes/)
 - 2026-07-24 → 2026-11-06 · [Omikuji: the shrine lottery that predates every casino](https://betkyo.com/en/blog/omikuji-the-shrine-lottery/)
 - 2026-07-24 → 2026-11-06 · [The students who beat the house: how the MIT Blackjack Team ran counting as a business](https://betkyo.com/en/blog/mit-blackjack-team/)

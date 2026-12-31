@@ -4,7 +4,7 @@ Short answers from the Betkyo Journal's Mind & Responsibility category. Each ent
 
 ## [The machine zone: what a slot floor is designed to do to time](https://betkyo.com/en/blog/the-machine-zone-what-a-slot-floor-is-designed-to-do-to-time/)
 
-_2026-09-11 · 9 min_
+_2026-09-11, revised 2026-12-26 · 9 min_
 
 The **machine zone** is the name players themselves gave to the absorbed, time-blind state that continuous machine play produces, and the anthropologist **Natasha Dow Schüll** made it the subject of **Addiction by Design** (2012) after fifteen years of fieldwork in Las Vegas. Her finding was that the zone is not an accident of the player but a product of the machine: **fast, uninterrupted play**, an ergonomic cabinet, **losses displayed as wins**, near misses, and a floor with no clocks and no natural stopping points are each design decisions, and each extends **time on device**, the metric the industry optimises. Later laboratory work supports the mechanism: **losses disguised as wins**, where a multi-line slot pays back less than the stake with the sound and light of a win, produce the physiological signature of winning and make players overestimate how often they won. None of this is a personal failing; it is what the design is for. The defence is structural rather than willpower: play with a clock, set a **session or loss limit before you start**, and notice that a game which never pauses is a game that has decided when you stop for you.
 
@@ -34,13 +34,13 @@ A near miss is a loss that **looks** like it was close to a win — and the brai
 
 ## [The room is the game: how casino floors are built to keep you in them](https://betkyo.com/en/blog/the-room-is-the-game/)
 
-_2026-08-07, revised 2026-11-06 · 8 min_
+_2026-08-07, revised 2026-12-26 · 8 min_
 
 Casino environments are engineered to remove the cues that prompt people to stop: **time markers**, **natural exits**, and the **feeling of spending money**. Chips abstract cash, missing clocks and windows remove the sense of duration, and layouts make leaving a decision you have to make repeatedly. Online the same three levers exist as **balance-as-a-number**, **infinite session length**, and **one-tap repeat** — and the countermeasures are the same in both: decide the end before you start, and put it somewhere the room cannot argue with.
 
 ## [Playing like it matters: a practical responsible-play toolkit](https://betkyo.com/en/blog/responsible-play-toolkit/)
 
-_2026-07-24 · 8 min_
+_2026-07-24, revised 2026-12-26 · 8 min_
 
 Responsible play is one skill practiced three ways: **decide the price before you play** (a fixed entertainment budget you can lose entirely), **make stopping structural, not willpower** (session ends, cool-offs, self-exclusion), and **treat loss-chasing as a red light** — it is the single warning sign clinical criteria and researchers agree on most. If gambling is harming you, free professional help exists and is linked below.
 

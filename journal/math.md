@@ -2,6 +2,30 @@
 
 Short answers from the Betkyo Journal's Math of Luck category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Solo Bitcoin miner odds: 1 in 180 million was per block, and per day it was 1 in 1.26 million](https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/)
+
+_2026-12-30 · 6 min_
+
+A solo miner running at 6 TH/s, the speed in the famous 2025 story, had a chance of about **1 in 182 million per block**. A day holds about 144 blocks, so **per day it was 1 in 1.26 million**, and per year **1 in 3,457**. The average wait at that speed is about **3,456 years**. A machine at 1.2 TH/s has odds five times longer, about 1 in 6.3 million per day. Small winners still appear because many machines are guessing at once: about **3,456 of them** at 6 TH/s would find one block a year on average. These are our calculations from the difficulty of the block itself.
+
+## [Bet 2%, 4% or 8% of what you have: what 100 dice rolls do to it](https://betkyo.com/en/blog/betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls/)
+
+_2026-12-30 · 6 min_
+
+Betting a fixed percentage slows a loss down, but it does not change the odds. We simulated it with the rules of our own dice game **Nobori**, where every shot is 2%, 4% or 8% of what you hold and costs a little over **1%** on average. After 100 shots the average run still has **98%**, **96%** or **92%** of its stake. The typical run, the one in the middle, has **87%**, **65%** or **28%**. A few big runs hold the average up. Larger bets reach double more often, and still finish ahead less often: 38% of runs at 2%, 18% at 8%.
+
+## [How many rolls to get all six numbers on a die: 14.7 on average, and the last number takes 6 of them](https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/)
+
+_2026-12-27 · 7 min_
+
+It takes **14.7 rolls on average** to see all six numbers on a fair die. Half of all tries are finished by roll **13**, 90% by roll **23** and 99% by roll **36**. Doing it in the minimum of six rolls happens **1.54%** of the time, about once in 65. The slow part is the end: the last missing number alone takes **6 rolls** on average, 41% of the whole wait. The same rule prices a sticker album. If all **980** stickers in the 2026 World Cup album are equally likely, one person buying alone needs about **1,042 packets**, and the last sticker accounts for **140** of them.
+
+## [El Niño lottery odds: 1 ticket in 3 wins, and most winners only get their €20 back](https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/)
+
+_2026-12-25 · 5 min_
+
+A €20 ticket in the El Niño draw of 6 January 2027 has about a **34.6%** chance of a prize, roughly **1 in 3**. But **27.1%** is the refund, which only returns the €20. The chance of finishing ahead is about **7.6%**, or **1 in 13**, and **65.4%** of tickets get nothing. The first prize, €200,000 per ticket, is **1 in 100,000**. The Spanish Christmas lottery pays something on only **13.8%** of tickets and puts **5.2%** ahead. Both draws return the same **70%** of sales: on average €14 of every €20.
+
 ## [Secret Santa odds: why 63% of draws fail, and the 1708 card game built on the same number](https://betkyo.com/en/blog/secret-santa-odds-why-63-percent-of-draws-fail-and-the-1708-card-game-built-on-the-same-number/)
 
 _2026-12-23 · 6 min_
@@ -76,9 +100,9 @@ Omikuji pays when three matching fortune glyphs appear on the nine-cell card. Th
 
 ## [The price of an hour: what each game costs per hour at your stake and pace](https://betkyo.com/en/blog/the-price-of-an-hour-what-each-game-costs-per-hour-at-your-stake-and-pace/)
 
-_2026-10-08 · 6 min_
+_2026-10-08, revised 2026-12-26 · 6 min_
 
-Expected cost per hour = **stake × bets per hour × house edge**. Per 100 bets of $10 that is **$10 on dice, limbo, plinko, hi-lo and crash targets (1%)**, **$10.60 on baccarat Banker**, **$15 on RPS**, **$20 on Koban Flip**, **$26–28 on Chinchiro, roulette and Sic Bo Big/Small**, **$33–42 on the slots** (Bingo, Tairyō, Hanabi) and **$67 on Double**. The communal games set the pace for you: a Crash round averages **28 s** (10 s betting, ~14 s flight, 3 s break), so $10 a round costs about **$13 an hour**; Wheel runs ~183 spins an hour (**$19**), a Dragon Road seat ~141 hands (**$16**), and Double ~193 spins — **$128 an hour** at the same stake, because its 6.67% edge is paid every 19 seconds. Self-paced games cost whatever pace you set: dice at one bet every four seconds is 900 bets an hour, **$90 an hour at $10** and **$9 at $1**.
+Expected cost per hour = **stake × bets per hour × house edge**. Per 100 bets of $10 that is **$10 on dice, limbo, plinko, hi-lo and crash targets (1%)**, **$10.60 on baccarat Banker**, **$15 on RPS**, **$20 on Koban Flip**, **$26–28 on Chinchiro, roulette and Sic Bo Big/Small**, **$33–42 on the slots** (Bingo, Tairyō, Hanabi) and **$67 on Double**. The communal games set the pace for you: a Crash round averages **28 s** (10 s betting, ~14 s flight, 3 s break), so $10 a round costs about **$13 an hour**; Wheel runs ~183 spins an hour (**$19**), a Dragon Road seat ~141 hands (**$15**), and Double ~193 spins — **$128 an hour** at the same stake, because its 6.67% edge is paid every 19 seconds. Self-paced games cost whatever pace you set: dice at one bet every four seconds is 900 bets an hour, **$90 an hour at $10** and **$9 at $1**.
 
 ## [Doubling $100, priced: the chance of doubling before busting at every stake, every edge and every odds](https://betkyo.com/en/blog/doubling-100-dollars-priced-the-chance-of-doubling-before-busting-at-every-stake-and-edge/)
 

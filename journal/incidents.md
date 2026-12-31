@@ -2,6 +2,18 @@
 
 Short answers from the Betkyo Journal's Stories & Incidents category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Montreal Casino keno 1994: C$600,000 in three draws from a machine that repeated its list](https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/)
+
+_2027-01-01 · 7 min_
+
+In April 1994 a player at the Casino de Montréal hit **19 of the 20 numbers** in three electronic keno draws in a row and took the top prize of **C$200,000** each time, **C$600,000** in all. The machine took its numbers from a fixed list that only looked random. A small battery clock should have picked a new starting place each time. **The clock was missing**, so after every loss of power the list began again at the top. The player had run about **7,000 past draws** through an old home computer and found the repeat. Police looked into it, no collusion was found, and after 17 days he and his family were paid more than C$620,000.
+
+## [The DC Lottery glitch of 2026: 132 draws without one repeated digit](https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/)
+
+_2026-12-28 · 6 min_
+
+From **31 March to 21 April 2026** a coding error stopped the DC Lottery’s draw machines from picking the same digit twice in one result in the midday and evening draws of DC 3, DC 4 and DC 5. We checked the lottery’s own list: **132 results, 0 with a repeated digit**. Tickets with a repeated digit could not win for **22 days**. Fair machines show a repeat in 28% of three-digit results, about half of four-digit ones and 70% of five-digit ones, so by day four the run already had a chance of about **1 in 5.2 million**. The lottery offered free plays and coupons. The same kind of fault hit Tennessee in 2007, and a court record traces that one to a single wrong letter in the game settings.
+
 ## [CryptoLogic, 2001: the few hours when every craps roll came up doubles](https://betkyo.com/en/blog/cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles/)
 
 _2026-12-25 · 5 min_
@@ -142,7 +154,7 @@ Cash WinFall (Massachusetts, 2004–2012) capped its jackpot at **$2 million**: 
 
 ## [The Squid Game token: ×286,000 in six days, zero in five minutes, and the market where you could buy but not sell](https://betkyo.com/en/blog/the-squid-game-token-286000x-in-six-days-zero-in-five-minutes-and-the-market-where-you-could-buy-but-not-sell/)
 
-_2026-11-04, revised 2026-11-06 · 9 min_
+_2026-11-04, revised 2026-12-26 · 9 min_
 
 SQUID launched on 26 October 2021 at **$0.01** on PancakeSwap, the only market for it. By 1 November it printed **$2,861.80 at 09:35 London time** and **$0.0007926 five minutes later**, a fall of 99.9999%. Holders could buy but, under the token’s “anti-dumping mechanism”, could not sell without a second token earned inside a game that did not exist; CoinMarketCap had warned of exactly that. The developers took an estimated **$3.38 million** and left **up to 43,000 holders**. In a pool where nobody sells, lifting a price ×286,000 takes only ×535 the starting liquidity, so the “$2,861” was the last buyer’s price, not anyone’s exit. A price is only a price if there is a way out at it.
 
@@ -190,7 +202,7 @@ On **17 April 2024** the NBA banned **Jontay Porter**, a two-way player with the
 
 ## [Ippei Mizuhara: 19,000 bets, a 12% loss rate, and the bankroll that was never his](https://betkyo.com/en/blog/ippei-mizuhara-19000-bets-and-the-12-percent-that-broke-someone-elses-bankroll/)
 
-_2026-10-18 · 8 min_
+_2026-10-18, revised 2026-12-26 · 8 min_
 
 Between late 2021 and January 2024 **Ippei Mizuhara**, Shohei Ohtani’s interpreter, placed **about 19,000 sports bets** with an illegal bookmaker — roughly **25 a day, averaging about $12,800 each**. His winning bets came to **$142.3 million**, his losing bets to **$182.9 million**: a **net loss of about $40.7 million**, or **12.5% of everything he wagered**. To cover the debts he moved **about $17 million** out of Ohtani’s bank account, impersonating the player on calls to the bank. He pleaded guilty in 2024 to bank fraud and filing a false tax return and in **February 2025 was sentenced to 57 months** in federal prison, with **$16,975,010** in restitution to Ohtani and **$1,149,400** to the IRS. The arithmetic is the lesson: a standard sports book keeps about **4.5%** of a break-even bettor’s money; losing 12.5% means he was picking at roughly **46%** against the 52.4% a bettor needs to break even at −110, and a bookmaker extending credit let him keep going long past the point where any prepaid balance would have stopped him.
 

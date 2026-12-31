@@ -2,6 +2,12 @@
 
 Short answers from the Betkyo Journal's Japan & History category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [The Tōkaidō: 53 stations, two weeks on foot, and 16 rolls of a die](https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/)
+
+_2026-12-29 · 7 min_
+
+The **Tōkaidō** was the main road between Edo, today’s Tokyo, and Kyoto: about **492 km**, with **53 post towns** on the way. Walking it usually took **13 to 15 days**, and longer when a river was in flood. In the Edo period it was also a dice game, played on paper boards that started at Nihonbashi in Edo and ended in Kyoto. On a plain board with one die the trip takes **16 rolls on average**, because an average roll covers about 32 km, roughly a day’s walk. The road is a good lesson in small risks too: if each stretch goes well **95%** of the time, only about **1 trip in 15** gets through all 53.
+
 ## [Japan’s four public races: how the state runs the only legal betting](https://betkyo.com/en/blog/japans-four-public-races-how-the-state-runs-the-only-legal-betting/)
 
 _2026-09-13, revised 2026-11-06 · 9 min_

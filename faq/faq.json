@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-31",
   "license": "CC BY 4.0",
-  "count": 864,
+  "count": 914,
   "items": [
     {
       "game": "dice",
@@ -488,6 +488,306 @@
       "q": "Is Andar Bahar provably fair?",
       "a": "Yes. Every Betkyo original commits to its randomness before you bet: a server seed fixed by its SHA-256 hash and mixed with your own client seed, or, for the shared-round games, a hash chain published in advance. The fairness page explains the exact scheme.",
       "source": "https://betkyo.com/en/guide/andar-bahar/"
+    },
+    {
+      "article": "montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list",
+      "q": "What happened with keno at the Montreal Casino in 1994?",
+      "a": "On 10 April 1994 one player won the top keno prize of C$200,000 in three electronic draws in a row. The machine repeated the same list of draws whenever it had lost power, and he had found the repeat with a home computer.",
+      "source": "https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/"
+    },
+    {
+      "article": "montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list",
+      "q": "Why did the keno machine repeat its numbers?",
+      "a": "It worked out its draws from a starting number. A small battery clock should have made that number different every time, but the clock was missing. After each loss of power the machine started from the same number and gave the same draws again.",
+      "source": "https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/"
+    },
+    {
+      "article": "montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list",
+      "q": "Was the player paid?",
+      "a": "Yes. Police looked into the case and he took a lie-detector test. No collusion was found, and he and his family were paid more than C$620,000 on 27 April 1994, 17 days later. The three prizes themselves were C$600,000.",
+      "source": "https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/"
+    },
+    {
+      "article": "montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list",
+      "q": "What are the odds of hitting 19 of 20 keno numbers?",
+      "a": "On a 20-number ticket in a fair draw of 20 from 80, about 1 in 2.9 quadrillion. For three such draws in a row it is about 1 in 26 followed by 45 zeros. Both are our own calculation.",
+      "source": "https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/"
+    },
+    {
+      "article": "montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list",
+      "q": "Can past keno results predict the next draw?",
+      "a": "Not in a game that works properly. Every draw is a fresh one, and earlier results do not change its odds. Montreal was an exception because a part was missing and the machine kept going back to the start of the same list.",
+      "source": "https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/"
+    },
+    {
+      "article": "cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer",
+      "q": "What was the CryptoPunks bug?",
+      "a": "In the first contract, from June 2017, a sale recorded the buyer as the person who was owed the money. The buyer received the Punk and could collect the payment again, and the seller received nothing.",
+      "source": "https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/"
+    },
+    {
+      "article": "cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer",
+      "q": "How many Punks were bought with the bug?",
+      "a": "By our count of the chain there were 96 sales of 95 different Punks from 9 to 25 June 2017, and the mistake was in all of them. One wallet made 85 of the purchases.",
+      "source": "https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/"
+    },
+    {
+      "article": "cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer",
+      "q": "Were 1,927 ETH taken?",
+      "a": "No. The wallet paid in 1,927.132 ETH over 85 purchases and withdrew the same amount. It never had more than 211.6 ETH in the contract at once. The sellers lost their Punks in the first contract and never got the agreed price.",
+      "source": "https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/"
+    },
+    {
+      "article": "cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer",
+      "q": "Did the sellers get their Punks back?",
+      "a": "Yes, in the second contract. It was created on 22 June 2017, and the Punks were handed out on 23 June with all sales undone. Inside the old contract, at least 33 of the 85 Punks were also returned in early 2022.",
+      "source": "https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/"
+    },
+    {
+      "article": "cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer",
+      "q": "What are V1 Punks or PrePunks?",
+      "a": "They are the tokens in the first, faulty contract, which still exists. The owner of the CryptoPunks rights has called them PrePunks since December 2026 and does not count them as part of the CryptoPunks collection.",
+      "source": "https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/"
+    },
+    {
+      "article": "solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million",
+      "q": "What are the odds of a solo miner finding a Bitcoin block?",
+      "a": "It depends on speed and difficulty. At the difficulty of November 2025, a 6 TH/s miner had 1 in 182 million per block, 1 in 1.26 million per day and 1 in 3,457 per year. At 1.2 TH/s the yearly chance was 1 in 17,283.",
+      "source": "https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/"
+    },
+    {
+      "article": "solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million",
+      "q": "Was the 1 in 180 million figure wrong?",
+      "a": "The number was right for one block, which takes about ten minutes. The words “each day” were wrong. A day has about 144 blocks, so the daily chance was about 1 in 1.26 million.",
+      "source": "https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/"
+    },
+    {
+      "article": "solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million",
+      "q": "How long would a 6 TH/s miner wait for a block?",
+      "a": "About 3,456 years on average at the difficulty of November 2025. Half of all such machines would find one within 2,396 years. The difficulty keeps changing, so this is a picture of the odds and not a forecast.",
+      "source": "https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/"
+    },
+    {
+      "article": "solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million",
+      "q": "Why do small solo miners win if the odds are so long?",
+      "a": "Because there are many of them. Together, 3,456 machines at 6 TH/s would find one block a year on average, and at least one block in about 63% of years. Each single machine still has only 1 in 3,457 per year.",
+      "source": "https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/"
+    },
+    {
+      "article": "solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million",
+      "q": "Does solo mining pay off on average?",
+      "a": "In our example it does not. A 6 TH/s machine drawing 90 watts costs $149.01 a year at the average US home price of November 2025, and its average reward is $75.01. Almost all machines get nothing at all in a given year. Cheaper power changes the result.",
+      "source": "https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/"
+    },
+    {
+      "article": "betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls",
+      "q": "Does betting a percentage of your bankroll change the odds?",
+      "a": "No. Every roll keeps the same house edge. The bets get smaller as you lose, so the money lasts longer, but the cost stays about the same share of everything you bet.",
+      "source": "https://betkyo.com/en/blog/betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls/"
+    },
+    {
+      "article": "betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls",
+      "q": "Can you go broke if you only ever bet a percentage?",
+      "a": "On paper you always have something left. In practice there is a smallest bet. In our simulation a shot was never less than 1% of the starting stake, and about 8% of the runs at 8% a shot were empty within 100 shots.",
+      "source": "https://betkyo.com/en/blog/betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls/"
+    },
+    {
+      "article": "betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls",
+      "q": "Is it better to bet 2% or 8% of what you have?",
+      "a": "The edge is the same. Over 100 simulated rolls the 2% player bets about 2 stakes in total and the 8% player 7.7, so the larger size costs about four times as much on average. The typical run kept 87% at 2% and 28% at 8%.",
+      "source": "https://betkyo.com/en/blog/betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls/"
+    },
+    {
+      "article": "betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls",
+      "q": "What is the house edge in Nobori?",
+      "a": "1.03% on the ×4 rung, 1.11% on ×8 and 1.19% on ×20, the same as those rolls in Dice. Over a long run it blends to about 1.05% of the amount bet.",
+      "source": "https://betkyo.com/en/blog/betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls/"
+    },
+    {
+      "article": "betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls",
+      "q": "Why is the average result higher than the typical one?",
+      "a": "Because a few runs win more often than usual, or on the higher rungs, and end far ahead. They pull the average up, while more than half of all runs end below it.",
+      "source": "https://betkyo.com/en/blog/betting-a-percentage-of-what-you-have-2-4-or-8-percent-over-100-dice-rolls/"
+    },
+    {
+      "article": "tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die",
+      "q": "What were the 53 stations of the Tōkaidō?",
+      "a": "They were post towns on the road between Edo (Tokyo) and Kyoto, from Shinagawa to Ōtsu. Each kept men and horses for official travel and had inns for everyone else. The system began in 1601, and the last of the 53, Shōno, was added in 1624.",
+      "source": "https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/"
+    },
+    {
+      "article": "tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die",
+      "q": "How long did it take to walk from Edo to Kyoto?",
+      "a": "Usually 13 to 15 days for about 492 km, or some 33 km a day. Relay couriers covered it in 3 to 4 days. High water at a river could add days.",
+      "source": "https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/"
+    },
+    {
+      "article": "tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die",
+      "q": "Why was there no bridge over the Ōi River?",
+      "a": "The government did not allow a bridge or a ferry there. The usual reason given is the defence of Edo, and floods made bridges on the big rivers hard to keep. Porters carried travellers across until 1870.",
+      "source": "https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/"
+    },
+    {
+      "article": "tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die",
+      "q": "How many dice rolls does it take to get from Edo to Kyoto in sugoroku?",
+      "a": "About 16 on average on a plain board with one die and no penalty squares, and about 78% of games take 13 to 17. If the last roll has to be exact, the average is about 20.",
+      "source": "https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/"
+    },
+    {
+      "article": "tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die",
+      "q": "What is the chance that something with a 95% success rate works 53 times in a row?",
+      "a": "About 6.6%, or 1 in 15. For an even chance over 53 steps, each step has to succeed about 98.7% of the time.",
+      "source": "https://betkyo.com/en/blog/tokaido-53-stations-two-weeks-on-foot-and-16-rolls-of-a-die/"
+    },
+    {
+      "article": "god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase",
+      "q": "What was the God.Game hack?",
+      "a": "On 20 August 2018 a wallet withdrew 243.89 ETH from God.Game, an Ethereum token game that was about 25 hours old. It was 99.84% of the pot. A bookkeeping mistake had made the game accept an impossible dividend, and new tokens were created with it.",
+      "source": "https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/"
+    },
+    {
+      "article": "god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase",
+      "q": "How did 0.01 ETH turn into 243.89 ETH?",
+      "a": "Tokens bought for 0.01 ETH moved on, but a note saying 0.000859 ETH had already been paid stayed behind. Zero minus that note is below zero, and the game read it as a gigantic positive number. The number bought 30 billion new tokens, which made the price of one token jump to about 271 ETH.",
+      "source": "https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/"
+    },
+    {
+      "article": "god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase",
+      "q": "How much was lost in dollars?",
+      "a": "About $66,900, at $274.32 per ETH on that day (CoinMarketCap). The same wallet took 0.57 ETH more within 23 minutes, for a total of 244.46 ETH.",
+      "source": "https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/"
+    },
+    {
+      "article": "god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase",
+      "q": "Did it happen on 20 or 22 August 2018?",
+      "a": "The withdrawal is recorded on the chain at 16:57:26 UTC on 20 August. The 22nd is the date of the project’s announcement, as reported by the security firm SECBIT.",
+      "source": "https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/"
+    },
+    {
+      "article": "god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase",
+      "q": "Did the players get their ETH back?",
+      "a": "Not from the game. None of the 154 earlier buyers received anything from it after the mistake, and the wallet that created the game sent no refunds. We found no record of a refund by another route.",
+      "source": "https://betkyo.com/en/blog/god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase/"
+    },
+    {
+      "article": "dc-lottery-glitch-2026-132-draws-without-one-repeated-digit",
+      "q": "What was the DC Lottery glitch?",
+      "a": "From 31 March to 21 April 2026 a coding error stopped the draw machines for DC 3, DC 4 and DC 5 from picking the same digit twice in one result. It affected the midday and evening draws. All 132 results in that time have only different digits.",
+      "source": "https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/"
+    },
+    {
+      "article": "dc-lottery-glitch-2026-132-draws-without-one-repeated-digit",
+      "q": "Which tickets could not win?",
+      "a": "Tickets with the same digit two or more times, such as 111, 7765 or 89843, in the midday and evening draws. The DC 3 and DC 4 night draws at 11:30 pm were not affected.",
+      "source": "https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/"
+    },
+    {
+      "article": "dc-lottery-glitch-2026-132-draws-without-one-repeated-digit",
+      "q": "Did players get their money back?",
+      "a": "The lottery offered free plays for online tickets and coupons of the same value for paper tickets, plus a contest with $150,000 in prizes. According to Lottery.net the coupon exchange ran from 18 May to 19 October 2026.",
+      "source": "https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/"
+    },
+    {
+      "article": "dc-lottery-glitch-2026-132-draws-without-one-repeated-digit",
+      "q": "How likely are 132 fair draws without a repeated digit?",
+      "a": "Far too unlikely to be chance. The three games together pass 1 in 1,000 on the evening of the second day and 1 in a million at midday on the fourth day.",
+      "source": "https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/"
+    },
+    {
+      "article": "dc-lottery-glitch-2026-132-draws-without-one-repeated-digit",
+      "q": "Has this happened to other lotteries?",
+      "a": "Yes. Tennessee had no repeated digits from 28 July to 20 August 2007, and New Mexico’s Pick 4 had none in its first 33 draws in 2019. Arizona’s Pick 3 could not draw a 9 for about five weeks in 1998.",
+      "source": "https://betkyo.com/en/blog/dc-lottery-glitch-2026-132-draws-without-one-repeated-digit/"
+    },
+    {
+      "article": "how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six",
+      "q": "How many rolls does it take to get all six numbers on a die?",
+      "a": "14.7 on average. Half of all tries are finished by roll 13, 90% by roll 23 and 99% by roll 36. There is no number of rolls that guarantees it.",
+      "source": "https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/"
+    },
+    {
+      "article": "how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six",
+      "q": "What is the chance of rolling all six numbers in six rolls?",
+      "a": "5 in 324, or 1.54%. That is about once in 65 tries. In ten rolls the chance is 27.2%, and in twenty it is 84.8%.",
+      "source": "https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/"
+    },
+    {
+      "article": "how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six",
+      "q": "Why does the last number take so long?",
+      "a": "Because only one face in six can help you by then. At the start every roll brings something new. With one number missing, five rolls in six show you something you already have, so the wait is 6 rolls on average.",
+      "source": "https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/"
+    },
+    {
+      "article": "how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six",
+      "q": "How many packs does it take to complete the 2026 World Cup sticker album?",
+      "a": "About 1,042 packets of seven on average for one person who never swaps, or £1,303 at £1.25 a packet, if all 980 stickers are equally likely. Two people who share everything need about 689 each. This is our own calculation.",
+      "source": "https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/"
+    },
+    {
+      "article": "how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six",
+      "q": "What is the coupon collector problem?",
+      "a": "It asks how many random draws you need to see every item in a set at least once. For a set of n equally likely items the average is n × (1 + 1/2 + 1/3 + … + 1/n). For a die that is 6 × 2.45 = 14.7.",
+      "source": "https://betkyo.com/en/blog/how-many-rolls-to-get-all-six-numbers-on-a-die-and-why-the-last-one-takes-six/"
+    },
+    {
+      "article": "eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line",
+      "q": "What was the EOS.WIN hack of November 2018?",
+      "a": "On 11 November 2018 one account won 9,175 EOS after stakes from the EOS.WIN dice game, with ten bets in 43 seconds. It placed five small helper bets ahead of each big one and let through only as many as it needed for a winning roll.",
+      "source": "https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/"
+    },
+    {
+      "article": "eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line",
+      "q": "How could a place in line change the roll?",
+      "a": "The game worked out each roll from public facts, and one of them was a running count of settled bets. Every bet settled in front of yours moved the count up by one, and that gave a different number.",
+      "source": "https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/"
+    },
+    {
+      "article": "eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line",
+      "q": "Was a win guaranteed?",
+      "a": "No. With zero to four helpers to choose from, about 67% of rounds have a winning choice. Four of the ten big bets lost.",
+      "source": "https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/"
+    },
+    {
+      "article": "eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line",
+      "q": "Was the loss 9,175 or 20,000 EOS?",
+      "a": "The game’s records show 9,175.37 EOS in the 43 seconds and 9,180.21 EOS with the account’s small test bets included. SlowMist lists 20,000 EOS. We found nothing in the dice game that supports it, and we did not check the site’s other games in full.",
+      "source": "https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/"
+    },
+    {
+      "article": "eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line",
+      "q": "How did EOS.WIN fix it?",
+      "a": "New code on 12 November 2018 took the count of settled bets out of the roll and lowered the largest prize. The time stayed in the formula until a public code change in January 2019, after another attack.",
+      "source": "https://betkyo.com/en/blog/eos-win-hack-2018-9175-eos-won-in-43-seconds-by-picking-a-place-in-line/"
+    },
+    {
+      "article": "el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back",
+      "q": "What are the odds of winning the El Niño lottery?",
+      "a": "About 34.6% for any prize on one ticket, but 27.1% is only the €20 refund. The chance of getting back more than you paid is about 7.6%, or 1 in 13. The first prize is 1 in 100,000.",
+      "source": "https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/"
+    },
+    {
+      "article": "el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back",
+      "q": "Is El Niño better than the Spanish Christmas lottery?",
+      "a": "Both return 70% of sales as prizes. El Niño pays small prizes more often, with 34.6% of tickets getting something against 13.8%. The Christmas draw has bigger top prizes: €400,000 per ticket against €200,000.",
+      "source": "https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/"
+    },
+    {
+      "article": "el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back",
+      "q": "What is the reintegro in El Niño?",
+      "a": "A refund of the ticket price. It goes to every other number that ends in the last digit of the first prize, and to every number that ends in one of two more digits drawn separately, so three endings in ten get €20 back.",
+      "source": "https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/"
+    },
+    {
+      "article": "el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back",
+      "q": "When is the El Niño draw in 2027?",
+      "a": "On Wednesday 6 January 2027 at 12:00, Spanish mainland time. It has 55 series of 100,000 numbers and €770 million in prizes.",
+      "source": "https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/"
+    },
+    {
+      "article": "el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back",
+      "q": "Do ten tickets with ten different endings always win something?",
+      "a": "Three of the ten endings are refunded, which is €60 back on €200 spent. That is not a profit: the average return is still 70%, so ten tickets lose €60 on average.",
+      "source": "https://betkyo.com/en/blog/el-nino-lottery-odds-one-ticket-in-three-wins-and-most-winners-only-get-their-20-euros-back/"
     },
     {
       "article": "cryptologic-hack-2001-1-9-million-won-when-every-craps-roll-came-up-doubles",
@@ -2520,7 +2820,7 @@
     {
       "article": "the-price-of-an-hour-what-each-game-costs-per-hour-at-your-stake-and-pace",
       "q": "Which game is cheapest per hour?",
-      "a": "Per bet, blackjack at basic strategy (0.57%) and the 1% originals. Per hour it depends on pace: the communal games are fixed — Crash about $13 an hour at $10 a round, Wheel $19, Dragon Road $16, Double $128 — and self-paced games cost whatever pace you set.",
+      "a": "Per bet, blackjack at basic strategy (0.57%) and the 1% originals. Per hour it depends on pace: the communal games are fixed — Crash about $13 an hour at $10 a round, Wheel $19, Dragon Road $15, Double $128 — and self-paced games cost whatever pace you set.",
       "source": "https://betkyo.com/en/blog/the-price-of-an-hour-what-each-game-costs-per-hour-at-your-stake-and-pace/"
     },
     {
@@ -3395,14 +3695,14 @@
     },
     {
       "article": "what-the-withdraw-window-checks-before-it-sends",
-      "q": "Why does the withdraw button stay disabled?",
-      "a": "Because one of the checks failed: the amount is not positive, exceeds your balance, or is below the coin’s minimum, or a required field such as the network, tag or six-digit code is missing. The message under the amount says which.",
+      "q": "Why does the window not let me go on?",
+      "a": "Something is missing or does not fit: the address is not one of the chosen network, or the amount is above your balance or below the coin’s minimum. The window opens that field and says which. On the review step the confirm button waits for the six-digit code if two-factor sign-in is on. If there is no form at all, a wagering rule or a locked bonus still holds the balance back, and the window says so.",
       "source": "https://betkyo.com/en/blog/what-the-withdraw-window-checks-before-it-sends/"
     },
     {
       "article": "what-the-withdraw-window-checks-before-it-sends",
       "q": "Where do I see the minimum and the fee?",
-      "a": "In the warning text under the form, for the coin and network you have selected. Both are stored per coin in the coin’s smallest unit and shown converted to normal units.",
+      "a": "Under the form, for the coin you have selected. The fee also has its own line above the button, next to the amount you will receive once it is taken out.",
       "source": "https://betkyo.com/en/blog/what-the-withdraw-window-checks-before-it-sends/"
     },
     {
@@ -3414,13 +3714,13 @@
     {
       "article": "what-the-withdraw-window-checks-before-it-sends",
       "q": "What is the tag field?",
-      "a": "A destination tag or memo for coins whose address identifies a shared wallet. It is sent as its own field only for those coins; without it the funds arrive at the address but not at you.",
+      "a": "A destination tag on the XRP Ledger or a memo on TON. Fill it in only if the receiving exchange gives you one; without it the funds reach the exchange but not your account there.",
       "source": "https://betkyo.com/en/blog/what-the-withdraw-window-checks-before-it-sends/"
     },
     {
       "article": "what-the-withdraw-window-checks-before-it-sends",
       "q": "Does the window check the address?",
-      "a": "Only that it is present. It cannot tell whose address it is, which is why you should copy it from the place that issued it and read more than the first and last characters.",
+      "a": "It checks the shape: an address that does not fit the chosen network is refused. It cannot tell whose address it is, which is why you should copy it from the place that issued it and read more than the first and last characters.",
       "source": "https://betkyo.com/en/blog/what-the-withdraw-window-checks-before-it-sends/"
     },
     {
@@ -3510,7 +3810,7 @@
     {
       "article": "the-machine-zone-what-a-slot-floor-is-designed-to-do-to-time",
       "q": "What is the practical defence?",
-      "a": "Decide the end of the session before it starts, using the settings page limits; keep a clock in view; read the multiplier rather than the animation; and stop on a schedule rather than on a feeling.",
+      "a": "Decide the end of the session before it starts, and set a loss or wager limit under Settings → Play limits; keep a clock in view; read the multiplier rather than the animation; and stop on a schedule rather than on a feeling.",
       "source": "https://betkyo.com/en/blog/the-machine-zone-what-a-slot-floor-is-designed-to-do-to-time/"
     },
     {
@@ -4254,7 +4554,7 @@
     {
       "article": "what-a-confirmation-is",
       "q": "What is a blockchain confirmation?",
-      "a": "One block added on top of the block containing your transaction. Zero means the network has seen it but not agreed on it; each further block makes reversing it exponentially less likely.",
+      "a": "One block, counted from the block that contains your transaction. That block is the first confirmation and each later block adds one. Zero means the network has seen it but not agreed on it; each further block makes reversing it exponentially less likely.",
       "source": "https://betkyo.com/en/blog/what-a-confirmation-is/"
     },
     {
@@ -4914,7 +5214,7 @@
     {
       "article": "responsible-play-toolkit",
       "q": "How does self-exclusion work on Betkyo?",
-      "a": "Contact support and specify a duration between six months and five years. The exclusion cannot be undone within that period, and opening a new account during it is prohibited — the permanence is the protection.",
+      "a": "Choose 6 months, 1 year, 5 years or permanent under Settings → Play limits, or ask support. No new bets can be placed from that moment, and neither you nor support can shorten it. When it ends, the account stays closed to betting until you ask for it to be reopened. Opening another account in the meantime is prohibited: the permanence is the protection.",
       "source": "https://betkyo.com/en/blog/responsible-play-toolkit/"
     },
     {

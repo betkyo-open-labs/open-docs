@@ -138,7 +138,7 @@ In March 2024 a Toronto Raptors bench player told a bettor he would leave the ga
 
 Shohei Ohtani’s interpreter placed about 19,000 bets with an illegal bookmaker between late 2021 and January 2024: $142.3 million won, $182.9 million lost, a net hole of $40.7 million, filled with about $17 million taken from the player’s bank account. The court record puts numbers on what “chasing” actually costs.
 
-## [The Stake hack: $41 million in nine hours, and the vault that provably fair does not cover](https://betkyo.com/en/blog/the-stake-hack-41-million-in-nine-hours-and-the-vault-provably-fair-does-not-cover/)
+## [The Stake hack: $41 million gone, nine hours to recover, and the vault that provably fair does not cover](https://betkyo.com/en/blog/the-stake-hack-41-million-in-nine-hours-and-the-vault-provably-fair-does-not-cover/)
 
 On 4 September 2023 the largest crypto casino in the world started paying out to someone who had not won. About $41 million left its Ethereum, BNB Chain and Polygon hot wallets in minutes; services were back the same evening; days later the FBI named North Korea’s Lazarus Group. The games were never touched. That is the point.
 
@@ -234,4 +234,4 @@ Three dice, a bowl, and a hand ranking Kaiji got mostly right. The rules of chin
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

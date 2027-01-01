@@ -1,10 +1,10 @@
 # The Bulgarian lottery repeat: the same six numbers four days apart, 18 winners, and why 1 in 5.2 million was the wrong question
 
-_Source sheet. Written 2026-12-03. The full article, with the reasoning, is in the [Betkyo Journal](https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/)._
+_Source sheet. Written 2026-12-03, revised 2027-01-01. The full article, with the reasoning, is in the [Betkyo Journal](https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/)._
 
 ## The short version
 
-On **6 September 2009** the third drawing of Bulgaria’s TOTO 2 **“6 of 42”** game produced **4, 15, 23, 24, 35, 42**, and on **10 September** the machine drew the same six again, live on television. The chance that one specific draw repeats the one before is **1 in 5,245,786** (most English explainers wrongly used 6/49 and 1 in 14 million). An inquiry found no wrongdoing. The useful distinction is between **any two draws ever matching**, which was close to even odds over the game’s history, and **a draw matching the one right before it**, which stays rare even across hundreds of lotteries. The **18 winners** were not luck at all: people who re-bet the last winning line (calculations for this article).
+On **6 September 2009** the third drawing of Bulgaria’s TOTO 2 **“6 of 42”** game produced **4, 15, 23, 24, 35, 42**, and on **10 September** the machine drew the same six again, live on television. The chance that one specific draw repeats the one before is **1 in 5,245,786** (most English explainers wrongly used 6/49 and 1 in 14 million). An inquiry found no wrongdoing. The useful distinction is between **any two draws ever matching**, which over the game’s history had a chance of 24% within one drawing and 92% across all three, and **a draw matching the one right before it**, which stays rare even across hundreds of lotteries. The **18 winners** were not luck at all: people who re-bet the last winning line (calculations for this article).
 
 ## Figures
 
@@ -73,4 +73,4 @@ CC BY 4.0: reuse and adapt it, also commercially, with credit to "Betkyo Open La
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

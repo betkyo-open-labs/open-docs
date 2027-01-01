@@ -1,6 +1,6 @@
 # Story sheets for writers and video makers
 
-52 documented cases from gambling and crypto history: heists, broken random numbers, lottery repeats, court rulings. Each sheet has the short version, the figures in tables and the sources we read.
+53 documented cases from gambling and crypto history: heists, broken random numbers, lottery repeats, court rulings. Each sheet has the short version, the figures in tables and the sources we read.
 
 - **Free to use** under CC BY 4.0. Credit "Betkyo Open Labs, open-docs" and link to the sheet. That is all we ask.
 - **Link here, not to a casino.** These pages have no games, no bonuses and no sign-up. Video platforms restrict links to gambling sites, so a link to the sheet is the safe one for your channel.
@@ -9,6 +9,7 @@
 
 | Case | In one sentence | Linked sources |
 |---|---|---|
+| [Freysa AI: 13.19 ETH won with message 482, by telling a bot that “approve” means “receive”](freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive.md) | In November 2024 a chatbot guarded a pot of money under one rule: never give it away. | 5 |
 | [Montreal Casino keno 1994: C$600,000 in three draws from a machine that repeated its list](montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list.md) | One evening in April 1994 the same player took the top keno prize in three draws running. | 5 |
 | [CryptoPunks bug: 85 Punks bought for 1,927 ETH, and every coin went back to the buyer](cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer.md) | In June 2017 the first CryptoPunks market had its bookkeeping backwards. | 9 |
 | [God.Game hack, 2018: 243.89 ETH taken after a 0.01 ETH purchase](god-game-hack-2018-243-89-eth-taken-after-a-0-01-eth-purchase.md) | God.Game was one day old when its pot was emptied. | 7 |
@@ -18,7 +19,7 @@
 | [EOS MAX, 2018: 54,448 EOS won by a player who had already seen the dice](eos-max-hack-2018-54448-eos-won-by-a-player-who-had-already-seen-the-dice.md) | On 18 December 2018 one account bet that the dice would land under 4, and they landed on 3. | 5 |
 | [TronWow, 2019: 2.14 million TRX won by betting on numbers the dice did not have](tronwow-hack-2019-2-14-million-trx-won-by-betting-on-numbers-the-dice-did-not-have.md) | On 10 April 2019 one account won the same long-shot bet 1,117 times on a TRON dice game. | 4 |
 | [EOSCast, 2018: 63,014 EOS paid out in seven minutes for 12 bets that never sent a coin](eoscast-hack-2018-63014-eos-paid-out-in-7-minutes-for-12-bets-that-never-sent-a-coin.md) | On 30 October 2018 a betting game that had been open for less than ten hours lost 88% of its bankroll. | 7 |
-| [Rubixi, 2016: the Ethereum pyramid anyone could own, 156 owners, and the 660 ETH nobody got back](rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back.md) | Rubixi is the textbook case of a smart contract whose owner button was left public: anyone could press it and take the fees. | 6 |
+| [Rubixi, 2016: the Ethereum pyramid anyone could own, 156 changes of owner, and the 660 ETH nobody got back](rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back.md) | Rubixi is the textbook case of a smart contract whose owner button was left public: anyone could press it and take the fees. | 6 |
 | [DEOSGames, 2018: a contract that refused to lose, 30 wins out of 30, and 4,383 EOS](deosgames-hack-2018-4383-eos-won-by-a-contract-that-refused-to-lose.md) | On 9 September 2018 an EOS account hit the jackpot of the DEOSGames dice game 24 times in 23 minutes. | 6 |
 | [Last Winner, 2018: a predictable airdrop, two jackpots won behind full blocks, and 15,166 ETH](last-winner-hack-2018-15166-eth-from-a-predictable-airdrop-and-two-jackpots-won-behind-full-blocks.md) | Last Winner was a FoMo3D copy on Ethereum with two prizes: a random airdrop for buyers and a jackpot for the last buyer. | 8 |
 | [EOSPlay, 2019: the dice game that rolled from a future block, and the attacker who made the blocks empty](eosplay-hack-2019-28786-eos-won-by-renting-the-network-and-emptying-the-blocks.md) | EOSPlay took each dice roll from the ID of a block that did not exist yet when the bet was placed. | 8 |
@@ -56,7 +57,7 @@
 | [Don Johnson: $15 million from Atlantic City, and the 20% rebate that flipped the edge](don-johnson-15-million-from-atlantic-city-and-the-20-percent-rebate-that-flipped-the-edge.md) | In April 2011 a former jockey won $5.8 million in a 12-hour session at the Tropicana, after $5 million from the Borgata and $4 million from Caesars in the months before. | 4 |
 | [Jontay Porter: the under only the player can guarantee, and the bets the NBA just removed](jontay-porter-the-under-only-the-player-can-guarantee-and-the-bets-the-nba-just-removed.md) | In March 2024 a Toronto Raptors bench player told a bettor he would leave the game early, played three minutes, and an $80,000 parlay on his “unders” stood to pay $1.1 million. | 4 |
 | [Ippei Mizuhara: 19,000 bets, a 12% loss rate, and the bankroll that was never his](ippei-mizuhara-19000-bets-and-the-12-percent-that-broke-someone-elses-bankroll.md) | Shohei Ohtani’s interpreter placed about 19,000 bets with an illegal bookmaker between late 2021 and January 2024: $142.3 million won, $182.9 million lost, a net hole of $40.7 million, filled with about $17 million taken from the player’s bank account. | 3 |
-| [The Stake hack: $41 million in nine hours, and the vault that provably fair does not cover](the-stake-hack-41-million-in-nine-hours-and-the-vault-provably-fair-does-not-cover.md) | On 4 September 2023 the largest crypto casino in the world started paying out to someone who had not won. | 4 |
+| [The Stake hack: $41 million gone, nine hours to recover, and the vault that provably fair does not cover](the-stake-hack-41-million-in-nine-hours-and-the-vault-provably-fair-does-not-cover.md) | On 4 September 2023 the largest crypto casino in the world started paying out to someone who had not won. | 4 |
 | [Uston v. Resorts: the 1982 ruling that a casino cannot bar a card counter](uston-v-resorts-the-1982-ruling-that-a-casino-cannot-bar-a-card-counter.md) | On 30 January 1979 Atlantic City’s only casino barred the best-known card counter in America from its blackjack tables. | 11 |
 | [Wheel bias: the two men who beat roulette by writing numbers down, and why a court said it was legal](wheel-bias-jagger-and-garcia-pelayo.md) | Roulette is unbeatable on paper because every pocket is equally likely. | 5 |
 | [Edge sorting: how Phil Ivey read the backs of the cards, and why two courts called it cheating](phil-ivey-edge-sorting.md) | In 2012 the best-known poker player alive won £7.7 million at a London casino and $9.6 million in Atlantic City without touching a card. | 3 |
@@ -65,4 +66,4 @@
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

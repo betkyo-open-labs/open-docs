@@ -1,6 +1,6 @@
-# Rubixi, 2016: the Ethereum pyramid anyone could own, 156 owners, and the 660 ETH nobody got back
+# Rubixi, 2016: the Ethereum pyramid anyone could own, 156 changes of owner, and the 660 ETH nobody got back
 
-_Source sheet. Written 2026-12-21. The full article, with the reasoning, is in the [Betkyo Journal](https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/)._
+_Source sheet. Written 2026-12-21, revised 2027-01-01. The full article, with the reasoning, is in the [Betkyo Journal](https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/)._
 
 ## The short version
 
@@ -46,4 +46,4 @@ CC BY 4.0: reuse and adapt it, also commercially, with credit to "Betkyo Open La
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

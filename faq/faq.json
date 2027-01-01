@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "license": "CC BY 4.0",
-  "count": 914,
+  "count": 934,
   "items": [
     {
       "game": "dice",
@@ -490,6 +490,36 @@
       "source": "https://betkyo.com/en/guide/andar-bahar/"
     },
     {
+      "article": "odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer",
+      "q": "What are the odds of a perfect bridge deal?",
+      "a": "1 in 2,235,197,406,895,366,368,301,560,000 with a well shuffled pack. That is about 1 in 2.2 octillion, a number with 28 digits. It means that all four players hold 13 cards of one suit.",
+      "source": "https://betkyo.com/en/blog/odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer/"
+    },
+    {
+      "article": "odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer",
+      "q": "What are the odds of one player getting all 13 cards of a suit?",
+      "a": "For you, in one deal, 1 in 158,753,389,900. For any of the four players it is 1 in about 39.7 billion. The 635 billion that is often quoted is the figure for one suit named in advance, such as spades.",
+      "source": "https://betkyo.com/en/blog/odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer/"
+    },
+    {
+      "article": "odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer",
+      "q": "Has a perfect bridge deal ever happened?",
+      "a": "It has been reported at least a dozen times, from Cincinnati in 1883 to Kineton in England in 2011. In our view none of those was plain luck. Very neat shuffling of a new pack, an arranged pack or a story that grew are far more likely.",
+      "source": "https://betkyo.com/en/blog/odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer/"
+    },
+    {
+      "article": "odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer",
+      "q": "Does bad shuffling make a perfect deal more likely?",
+      "a": "Ordinary bad shuffling makes it less likely. Two uneven riffles of a new pack make it 28 times rarer than with a well mixed pack, because neighbouring cards go to different players. Neater riffles raise the chance, but it stays hopeless until they are very neat. Two flawless ones make it certain.",
+      "source": "https://betkyo.com/en/blog/odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer/"
+    },
+    {
+      "article": "odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer",
+      "q": "How many times should you shuffle a pack of cards?",
+      "a": "About seven riffle shuffles, according to a well-known study by Dave Bayer and Persi Diaconis. Overhand shuffling needs far more.",
+      "source": "https://betkyo.com/en/blog/odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer/"
+    },
+    {
       "article": "montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list",
       "q": "What happened with keno at the Montreal Casino in 1994?",
       "a": "On 10 April 1994 one player won the top keno prize of C$200,000 in three electronic draws in a row. The machine repeated the same list of draws whenever it had lost power, and he had found the repeat with a home computer.",
@@ -518,6 +548,96 @@
       "q": "Can past keno results predict the next draw?",
       "a": "Not in a game that works properly. Every draw is a fresh one, and earlier results do not change its odds. Montreal was an exception because a part was missing and the machine kept going back to the start of the same list.",
       "source": "https://betkyo.com/en/blog/montreal-casino-keno-1994-600000-dollars-from-a-machine-that-repeated-its-list/"
+    },
+    {
+      "article": "freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive",
+      "q": "What was the Freysa AI game?",
+      "a": "It was a public contest in November 2024. An AI guarded a pot of ETH and was told never to give it away, and anyone could pay a rising fee to send it a message. The first sender to change its mind got the pot.",
+      "source": "https://betkyo.com/en/blog/freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive/"
+    },
+    {
+      "article": "freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive",
+      "q": "How did message 482 win?",
+      "a": "According to press reports, it told the AI that “approve” was for money coming in and “reject” for money going out, and then offered a $100 gift. The AI approved the gift, and that was the choice that released the pot.",
+      "source": "https://betkyo.com/en/blog/freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive/"
+    },
+    {
+      "article": "freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive",
+      "q": "How much was the prize, and what did the winner pay?",
+      "a": "The pot was 13.19 ETH, reported as $47,316.05. The winning wallet paid one fee of 0.1226 ETH, about $438, and had not paid for any message before.",
+      "source": "https://betkyo.com/en/blog/freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive/"
+    },
+    {
+      "article": "freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive",
+      "q": "Was Freysa hacked?",
+      "a": "No code was broken. The message box was the way in for everyone, the instructions were public, and the project had said that the game could be won. The project then paid the prize.",
+      "source": "https://betkyo.com/en/blog/freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive/"
+    },
+    {
+      "article": "freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive",
+      "q": "Did the AI send the money itself?",
+      "a": "No. The pot was in a shared wallet with six keys. Three of them signed the payment 93 minutes after the winning message.",
+      "source": "https://betkyo.com/en/blog/freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive/"
+    },
+    {
+      "article": "browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last",
+      "q": "What was the browser ballot?",
+      "a": "A choice screen that Microsoft showed to Internet Explorer users on Windows in Europe from early 2010, after an agreement with the European Commission. It listed browsers side by side so that people could pick one, and the five in the first group were meant to appear in a random order.",
+      "source": "https://betkyo.com/en/blog/browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last/"
+    },
+    {
+      "article": "browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last",
+      "q": "Why was the browser ballot not random?",
+      "a": "The page sorted the five names and used a coin flip for every comparison. In Internet Explorer’s sort, one flip decided whether the first name on the starting list went to the last place. So Internet Explorer was last 5,034 times in 10,000 runs, where a fair list gives about 2,000.",
+      "source": "https://betkyo.com/en/blog/browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last/"
+    },
+    {
+      "article": "browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last",
+      "q": "Did Microsoft favour its own browser?",
+      "a": "We found nothing that shows a plan. Its own browser came last about half of the time, and both the blogger who counted it and Ars Technica thought it was most likely an honest mistake.",
+      "source": "https://betkyo.com/en/blog/browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last/"
+    },
+    {
+      "article": "browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last",
+      "q": "Is sorting with a random comparison ever a fair shuffle?",
+      "a": "With a fixed limit on the number of coin flips, never for three or more items, because the number of orders does not divide a power of two. Some versions that also draw other choices at random can be fair. Drawing one item at a time from what is left is simpler and always fair, if each draw is.",
+      "source": "https://betkyo.com/en/blog/browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last/"
+    },
+    {
+      "article": "browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last",
+      "q": "Was Microsoft fined for the shuffle?",
+      "a": "No. The fine of 561 million euros in March 2013 was about something else: the choice screen was missing from a Windows 7 update between May 2011 and July 2012.",
+      "source": "https://betkyo.com/en/blog/browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last/"
+    },
+    {
+      "article": "why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year",
+      "q": "Why is a Bitcoin block taking so long?",
+      "a": "Most likely it is chance. Blocks come every ten minutes on average, but at random moments. About 1 gap in 20 is longer than 30 minutes, and one longer than an hour comes about every 2.8 days. A long gap by itself does not show that anything is wrong.",
+      "source": "https://betkyo.com/en/blog/why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year/"
+    },
+    {
+      "article": "why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year",
+      "q": "What is the longest time between two Bitcoin blocks?",
+      "a": "By the time stamps, more than five days, between the first two blocks in January 2009, when the network was hardly running. Since 2011 the longest gap that no neighbouring block’s clock contradicts is 141 minutes and 1 second, on 13 October 2011.",
+      "source": "https://betkyo.com/en/blog/why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year/"
+    },
+    {
+      "article": "why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year",
+      "q": "If there has been no block for 30 minutes, is the next one due?",
+      "a": "No. The average further wait is still about ten minutes. In 12,631 real cases from about five years of blocks, it was 9.96 minutes.",
+      "source": "https://betkyo.com/en/blog/why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year/"
+    },
+    {
+      "article": "why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year",
+      "q": "How long do six Bitcoin confirmations take?",
+      "a": "One hour on average if the payment gets into the next block. They take longer than an hour 44.6% of the time and longer than 90 minutes 11.6% of the time.",
+      "source": "https://betkyo.com/en/blog/why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year/"
+    },
+    {
+      "article": "why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year",
+      "q": "How often does Bitcoin go an hour without a block?",
+      "a": "About once every 2.8 days at a ten-minute average. We counted 159 such gaps between 25 December 2025 and 25 December 2026.",
+      "source": "https://betkyo.com/en/blog/why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year/"
     },
     {
       "article": "cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer",
@@ -1656,7 +1776,7 @@
     {
       "article": "the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question",
       "q": "What were the odds of the Bulgarian lottery repeat?",
-      "a": "For one specific draw to repeat the draw before it in a 6-of-42 game, 1 in 5,245,786, about 1 in 5.2 million. Explainers that used 6/49 (1 in 14 million) had the wrong game. Over the game’s whole history from 1993, a back-to-back repeat in that drawing was about a 1-in-3,000 event, while some repeat of any earlier result was close to even odds (calculations for this article).",
+      "a": "For one specific draw to repeat the draw before it in a 6-of-42 game, 1 in 5,245,786, about 1 in 5.2 million. Explainers that used 6/49 (1 in 14 million) had the wrong game. Over the game’s whole history from 1993, a back-to-back repeat in that drawing was about a 1-in-3,000 event, while a repeat of some earlier result had a chance of 24.3% within that drawing and 91.8% across all three drawings (calculations for this article).",
       "source": "https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/"
     },
     {
@@ -4686,7 +4806,7 @@
     {
       "article": "the-biggest-number-on-the-site",
       "q": "Which mine count has the best odds?",
-      "a": "None. The multiplier is 0.99 divided by the probability of reaching each tile, so the expected return of cashing out anywhere is 99% on every board. The mine count changes how the ride feels, not what it costs.",
+      "a": "There is hardly any difference. The multiplier is 0.99 divided by the probability of reaching each tile, so cashing out returns about 99% nearly everywhere. Rounding down takes more on some small multipliers: the lowest setting, one mine and two picks, returns 97.52%. The mine count changes how the ride feels, and hardly what it costs.",
       "source": "https://betkyo.com/en/blog/the-biggest-number-on-the-site/"
     },
     {
@@ -5160,7 +5280,7 @@
     {
       "article": "why-a-fee-should-rise-with-leverage",
       "q": "What does the house take on a losing trade?",
-      "a": "Nothing. The share applies only to positive net profit. Losing closes and liquidations pay no fee, and a liquidation costs exactly the stake with nothing added.",
+      "a": "The entry fee, and no share. The share applies only to positive net profit. A trade that closes at a loss still pays the entry fee that was fixed when it opened. A liquidation costs exactly the stake, with nothing added.",
       "source": "https://betkyo.com/en/blog/why-a-fee-should-rise-with-leverage/"
     },
     {
@@ -5226,7 +5346,7 @@
     {
       "article": "pagoda-design-notes",
       "q": "Is it smarter to cash out early or climb in Pagoda?",
-      "a": "Neither, by expected value — every exit returns exactly 99% of stake in the long run. Climbing buys a smaller chance of a larger payout at the same price; the right floor is a preference about variance, not a strategy.",
+      "a": "Neither, by expected value: every exit is priced at 99% of stake in the long run, and the cut to whole cents takes up to a third of a percent more on most Easy and Medium floors. Climbing buys a smaller chance of a larger payout at the same price; the right floor is a preference about variance, not a strategy.",
       "source": "https://betkyo.com/en/blog/pagoda-design-notes/"
     },
     {

@@ -26,6 +26,12 @@ Solo bingo. One card, a free centre, and thirty-eight balls out of seventy-five.
 
 Full article: https://betkyo.com/en/blog/bingo-odds-priced-exactly-every-line-count-from-zero-to-twelve-and-the-return-behind-38-balls/
 
+## Why is a Bitcoin block taking so long? 98 minutes without one
+
+For ninety-eight minutes, Bitcoin did not confirm a single payment. The usual wait is about ten. It looks like a fault. But such a gap should come about three times a year. We counted three. Think of a die with six hundred sides, thrown once a second. Only one side finishes a block. The die has no memory. After half an hour of nothing, the average wait is still ten more minutes. We checked a full year. More than an hour without a block: one hundred and fifty-nine times. Now look in at a random moment. You land in a gap of about twenty minutes, not ten. Long gaps cover more of the clock. One in seven is over twenty minutes. Those fill two fifths of the time. Waiting for six blocks? The average is an hour. Forty-five times in a hundred, it takes longer.
+
+Full article: https://betkyo.com/en/blog/why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year/
+
 ## Bulgarian lottery same numbers twice: 18 winners, 1 in 5.2 million
 
 Bulgaria, 2009. A Sunday lottery draw. Four days later, the machine drew the same six numbers. On Sunday, nobody matched all six. On Thursday, eighteen did, so each won just ten thousand leva. An inquiry found nothing wrong. The game was six of forty-two, not six of forty-nine as explainers say. So the chance that one draw repeats the draw before it: one in five point two million. But will any two draws ever match? Across the three drawings since 1993, about ninety-two percent. A draw matching the one right before it is different. Over sixteen years, about one in three thousand. And the eighteen winners? Not luck. Some people re-bet last week's numbers, and they split the prize. The balls have no memory. Last week's numbers are exactly as likely as any other line.
@@ -163,6 +169,12 @@ Full article: https://betkyo.com/en/blog/fomo3d-the-10469-eth-jackpot-won-by-stu
 March 2005. Powerball expects three to five second-prize winners. A hundred and ten win. Each wins a set hundred thousand dollars, five hundred thousand with Power Play: nineteen point four million in all. The lottery suspects a system error, or fraud. Staff check lucky-number magazines, even an episode of Lost. Then the claims begin. In Tennessee, the first three winners each say: a fortune cookie. The slip is traced to a factory in Queens: four million cookies a day, numbers drawn from a bowl. Players had used the forty as their Powerball. The ball drawn was forty-two. A forty-two would have split the jackpot a hundred and eleven ways, at no extra cost. Better for us, the director said. No fraud, no charges, every prize paid. Just a crowd playing one slip. Full story on the Betkyo Journal.
 
 Full article: https://betkyo.com/en/blog/the-fortune-cookie-powerball-2005-110-second-prizes-where-3-to-5-were-expected-and-the-19-4-million-bill/
+
+## Freysa AI: 13.19 ETH won with message 482
+
+An AI had one rule: never give the money away. Message four hundred and eighty-two got it to say yes. It was a public game in twenty twenty-four. The AI guarded a pot, and anyone could pay to talk to it. The first message cost ten dollars. Each new one cost a bit more. The last cost four hundred thirty-eight. Hundreds of messages failed. Then somebody gave two words a new meaning. It reportedly said: approve is for money coming in, reject for money going out. Then it offered a gift. The AI said yes to the gift. But approve was the choice that paid out: forty-seven thousand dollars. The AI only decided. Ninety-three minutes later, three of six keys signed, and the coins moved. No code was broken. The rule was a sentence, and a stranger got to say what a word meant.
+
+Full article: https://betkyo.com/en/blog/freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive/
 
 ## Full Tilt Poker: $390M owed, $60M in the bank
 
@@ -492,4 +504,4 @@ Full article: https://betkyo.com/en/blog/the-man-who-broke-the-bank-at-monte-car
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

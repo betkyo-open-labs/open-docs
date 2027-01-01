@@ -18,7 +18,7 @@ Every Hilo round is derived from a server seed committed by SHA-256 hash before 
 
 - [Hi-Lo, priced: the exact odds behind every card and every button](https://betkyo.com/en/blog/hi-lo-odds-priced-every-rank-every-button/) — Hi-Lo deals one card out of thirteen ranks and asks a single question, which makes every price in it computable to the last digit. We read the odds function, the win sets and the settlement rule out of the engine and priced all twenty-six buttons and the ladder above them — and re-priced them after the engine’s version 3 changed how a run is rounded.
 - [The price of one more flip: how a 2% fee becomes 18%](https://betkyo.com/en/blog/the-price-of-one-more-flip/) — Koban Flip pays a coin toss at ×1.96 instead of ×2. That is two percent — a rounding error, on one flip. Ride the ladder to ten and the same two percent has quietly taken eighteen. This is what a streak game actually charges, computed from our own engine.
-- [Designing Pagoda’s ladder: a game with no bad button](https://betkyo.com/en/blog/pagoda-design-notes/) — Engineering notes from our nine-floor climb: why every cash-out point returns exactly 99%, why the whole tower is decided before your first pick, and why we refused to punish ambition.
+- [Designing Pagoda’s ladder: a game with no bad button](https://betkyo.com/en/blog/pagoda-design-notes/) — Engineering notes from our nine-floor climb: why every cash-out point is priced at the same 99%, why the whole tower is decided before your first pick, and why we refused to punish ambition.
 
 
 ## FAQ
@@ -41,4 +41,4 @@ Guide on the site: [https://betkyo.com/en/guide/hilo/](https://betkyo.com/en/gui
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

@@ -46,7 +46,7 @@ Responsible play is one skill practiced three ways: **decide the price before yo
 
 ## [The gambler’s fallacy: why streaks feel like signals (and why the dice don’t care)](https://betkyo.com/en/blog/gamblers-fallacy/)
 
-_2026-07-24, revised 2026-11-06 · 8 min_
+_2026-07-24, revised 2027-01-01 · 8 min_
 
 The **gambler’s fallacy** is the belief that independent random events balance out in the short run — that after a streak of losses, a win is “due.” It is false: in a fair game every round starts from zero, streaks included. In a provably-fair game this is not just a claim — each round is a **fresh cryptographic computation** with no memory of the last one.
 
@@ -60,4 +60,4 @@ A house edge is not inherently unethical — it is the **price of entertainment*
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

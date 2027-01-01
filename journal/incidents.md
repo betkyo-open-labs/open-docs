@@ -46,9 +46,9 @@ FoMo3D’s first round ended on **22 August 2018 at 06:51:16 UTC**. At 06:48:22 
 
 ## [The Bulgarian lottery repeat: the same six numbers four days apart, 18 winners, and why 1 in 5.2 million was the wrong question](https://betkyo.com/en/blog/the-bulgarian-lottery-repeat-2009-the-same-six-numbers-four-days-apart-18-winners-and-why-1-in-5-2-million-was-the-wrong-question/)
 
-_2026-12-03 · 10 min_
+_2026-12-03, revised 2027-01-01 · 10 min_
 
-On **6 September 2009** the third drawing of Bulgaria’s TOTO 2 **“6 of 42”** game produced **4, 15, 23, 24, 35, 42**, and on **10 September** the machine drew the same six again, live on television. The chance that one specific draw repeats the one before is **1 in 5,245,786** (most English explainers wrongly used 6/49 and 1 in 14 million). An inquiry found no wrongdoing. The useful distinction is between **any two draws ever matching**, which was close to even odds over the game’s history, and **a draw matching the one right before it**, which stays rare even across hundreds of lotteries. The **18 winners** were not luck at all: people who re-bet the last winning line (calculations for this article).
+On **6 September 2009** the third drawing of Bulgaria’s TOTO 2 **“6 of 42”** game produced **4, 15, 23, 24, 35, 42**, and on **10 September** the machine drew the same six again, live on television. The chance that one specific draw repeats the one before is **1 in 5,245,786** (most English explainers wrongly used 6/49 and 1 in 14 million). An inquiry found no wrongdoing. The useful distinction is between **any two draws ever matching**, which over the game’s history had a chance of 24% within one drawing and 92% across all three, and **a draw matching the one right before it**, which stays rare even across hundreds of lotteries. The **18 winners** were not luck at all: people who re-bet the last winning line (calculations for this article).
 
 ## [The Ontario lottery retailer scandal: 200 insider wins where 57 were expected, and the Poisson test that exposed it](https://betkyo.com/en/blog/the-ontario-lottery-retailer-scandal-200-insider-wins-where-57-were-expected-and-the-poisson-test-that-exposed-it/)
 
@@ -206,9 +206,9 @@ _2026-10-18, revised 2026-12-26 · 8 min_
 
 Between late 2021 and January 2024 **Ippei Mizuhara**, Shohei Ohtani’s interpreter, placed **about 19,000 sports bets** with an illegal bookmaker — roughly **25 a day, averaging about $12,800 each**. His winning bets came to **$142.3 million**, his losing bets to **$182.9 million**: a **net loss of about $40.7 million**, or **12.5% of everything he wagered**. To cover the debts he moved **about $17 million** out of Ohtani’s bank account, impersonating the player on calls to the bank. He pleaded guilty in 2024 to bank fraud and filing a false tax return and in **February 2025 was sentenced to 57 months** in federal prison, with **$16,975,010** in restitution to Ohtani and **$1,149,400** to the IRS. The arithmetic is the lesson: a standard sports book keeps about **4.5%** of a break-even bettor’s money; losing 12.5% means he was picking at roughly **46%** against the 52.4% a bettor needs to break even at −110, and a bookmaker extending credit let him keep going long past the point where any prepaid balance would have stopped him.
 
-## [The Stake hack: $41 million in nine hours, and the vault that provably fair does not cover](https://betkyo.com/en/blog/the-stake-hack-41-million-in-nine-hours-and-the-vault-provably-fair-does-not-cover/)
+## [The Stake hack: $41 million gone, nine hours to recover, and the vault that provably fair does not cover](https://betkyo.com/en/blog/the-stake-hack-41-million-in-nine-hours-and-the-vault-provably-fair-does-not-cover/)
 
-_2026-10-17, revised 2026-11-06 · 8 min_
+_2026-10-17, revised 2027-01-01 · 8 min_
 
 At **12:48 UTC on 4 September 2023** an attacker began moving funds out of **Stake.com**’s hot wallets: about **$3.9 million in USDT** first, then roughly **6,000 ETH**, then more over the following minutes. Blockchain analysts put the total at about **$41.35 million** — roughly **$15.7 million on Ethereum, $17.8 million on BNB Chain and $7.8 million on Polygon**. Bitcoin, Litecoin, XRP, EOS and TRON wallets were untouched; Stake said user funds were safe, paused deposits and withdrawals, and reported every service restored at **21:28 UTC**, under nine hours after the first transaction. Co-founder Ed Craven said private keys were not compromised and that the breach targeted a service the casino used to authorise transactions on those three chains. Days later the **FBI attributed the theft to the Lazarus Group**, the North Korean state unit it also blamed for more than $200 million of 2023 crypto thefts. Nothing about the games, their seeds or their odds was involved — which is exactly what the incident teaches: **provably fair proves the dice, not the vault**.
 
@@ -282,4 +282,4 @@ _2026-07-24, revised 2026-11-06 · 9 min_
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

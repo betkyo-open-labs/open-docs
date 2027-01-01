@@ -58,18 +58,18 @@ Tairyō is a **5×3 reel game on 10 fixed paylines** with a hard win cap of **×
 
 ## [Why our fee rises with leverage — and why we show you the curve](https://betkyo.com/en/blog/why-a-fee-should-rise-with-leverage/)
 
-_2026-08-07 · 7 min_
+_2026-08-07, revised 2027-01-01 · 7 min_
 
 The house takes a share of **positive net profit only** — nothing on a loss, a liquidation or a voided position. That share **scales with the boost you chose**: 2% at ×1, rising on a log curve to 10% at ×1000. A flat rate would have made low-leverage players subsidise high-leverage ones, because a ×1000 position puts far more variance on the house than a ×2 one. The exact percentage for your rung is shown in the ticket **before** you open.
 
 ## [Designing Pagoda’s ladder: a game with no bad button](https://betkyo.com/en/blog/pagoda-design-notes/)
 
-_2026-07-24, revised 2026-11-06 · 8 min_
+_2026-07-24, revised 2027-01-01 · 8 min_
 
-Pagoda pays **exactly 99% expected return at every cash-out point** — floor one or floor nine, cautious or greedy, the price is identical. The trick is a single 1% haircut on an otherwise fair ladder: each floor multiplies by t/(t−1) (the fair odds of dodging one trap among t tiles), and 0.99 is applied **once**, not per floor. Climbing changes your variance, never your expected value.
+Pagoda is priced at **a 99% expected return at every cash-out point**, floor one or floor nine, cautious or greedy. Cutting each multiplier to whole cents takes up to a third of a percent more on most Easy and Medium floors. The idea is a single 1% haircut on an otherwise fair ladder: each floor multiplies by t/(t−1) (the fair odds of dodging one trap among t tiles), and 0.99 is applied **once**, not per floor. Climbing changes your variance, never your expected value.
 
 
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

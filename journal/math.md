@@ -2,6 +2,24 @@
 
 Short answers from the Betkyo Journal's Math of Luck category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [The odds of a perfect bridge deal: 1 in 2.2 octillion, and ordinary shuffles make it rarer](https://betkyo.com/en/blog/odds-of-a-perfect-bridge-deal-1-in-2-2-octillion-and-why-ordinary-shuffles-make-it-rarer/)
+
+_2027-01-01 · 7 min_
+
+With a well shuffled pack, the chance that all four players get a complete suit is **1 in 2,235,197,406,895,366,368,301,560,000**, or about 1 in 2.2 octillion. If everyone on Earth dealt a pack every second, it would happen about once in **8.6 billion years**. Newspapers have still reported it at least a dozen times since the 1880s. Bad shuffling is the usual explanation, but two ordinary riffle shuffles of a new pack make the perfect deal **28 times rarer**. **Two flawless riffles** of a new pack produce it every time. Our view is that the reports come from very neat shuffling, an arranged pack or a story that grew, and we cannot say which one fits which table.
+
+## [Microsoft browser ballot: 5,034 of 10,000 “random” lists put the same browser last](https://betkyo.com/en/blog/browser-ballot-not-random-5034-of-10000-lists-put-the-same-browser-last/)
+
+_2027-01-01 · 7 min_
+
+The browser ballot was a Windows screen of 2010 that listed five browsers in what was meant to be a random order. A blogger ran its code **10,000 times** in Internet Explorer, and Internet Explorer came last **5,034 times**. A fair list would give about **2,000**. The page had shuffled the names by **sorting them with a coin flip as every comparison**. In that sort a single flip, the fourth, settled whether the first name on the starting list went to the end and stayed there, so its chance was **one in two instead of one in five**. The fair way is to **draw one name at a time** from those that are left, and early in March 2010 the page was changed to do that.
+
+## [Why is a Bitcoin block taking so long? A 98-minute gap comes about three times a year](https://betkyo.com/en/blog/why-is-a-bitcoin-block-taking-so-long-a-98-minute-gap-comes-three-times-a-year/)
+
+_2027-01-01 · 6 min_
+
+Bitcoin blocks arrive **every ten minutes on average**, but each one comes at a random moment. Every second the network has about the same small chance of finishing the next block, roughly 1 in 600, and the time already waited does not change it. Long gaps therefore happen now and then: more than 30 minutes for **1 block in 20**, and more than an hour about **once every 2.8 days**. The gap of **98 minutes and 19 seconds** on 26 November 2026 is the kind that should come about **three times a year**, and we counted **three** in the year to 25 December 2026. If you need six confirmations, expect them to take longer than an hour **45%** of the time.
+
 ## [Solo Bitcoin miner odds: 1 in 180 million was per block, and per day it was 1 in 1.26 million](https://betkyo.com/en/blog/solo-bitcoin-miner-odds-1-in-180-million-was-per-block-and-per-day-it-was-1-in-1-26-million/)
 
 _2026-12-30 · 6 min_
@@ -274,7 +292,7 @@ A fair coin paid at **×1.96 instead of ×2** costs you 2% on one flip. But a st
 
 ## [Why ten mines pays the same as fifteen: the ×3,236,072 full clear](https://betkyo.com/en/blog/the-biggest-number-on-the-site/)
 
-_2026-09-01 · 8 min_
+_2026-09-01, revised 2027-01-01 · 8 min_
 
 Fugu’s multiplier is the **inverse of your survival probability, times 0.99**. For a full clear, that probability is 1 over the number of ways to place the mines — so the payout is **C(25, m) × 0.99**. Because C(25,10) and C(25,15) are both 3,268,760, ten mines and fifteen mines pay the identical **×3,236,072.40**. The same symmetry pairs 5 with 20 (×52,598.70) and 1 with 24 (×24.75). And because the formula divides 0.99 by the odds at every step, **every pick costs the same 1%** — the mine count changes the ride, never the price.
 
@@ -318,4 +336,4 @@ The boosts are already priced in. Bets lock **before** the boosts are revealed, 
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._

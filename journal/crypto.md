@@ -2,6 +2,12 @@
 
 Short answers from the Betkyo Journal's Crypto category. Each entry is the article's own summary; the full derivation, tables and sources are on the linked page.
 
+## [Freysa AI: 13.19 ETH won with message 482, by telling a bot that “approve” means “receive”](https://betkyo.com/en/blog/freysa-ai-2024-13-19-eth-won-with-message-482-by-telling-a-bot-that-approve-means-receive/)
+
+_2027-01-01 · 7 min_
+
+Freysa was a public game in which an AI guarded a pot of ETH and was told never to pay it out. On **28 November 2024**, message **482** got it to say yes. According to press reports, the message told the AI that “approve” was for money coming in, and then offered a gift. The pot was **13.19 ETH**, or **$47,316**, and the winning wallet had paid a single fee of **0.1226 ETH**, about $438. The AI did not send the coins itself: they moved **93 minutes later**, signed with three of six keys. All players together had paid in **17.42 ETH**. No code was broken, and the payout was the prize the project had promised.
+
 ## [CryptoPunks bug: 85 Punks bought for 1,927 ETH, and every coin went back to the buyer](https://betkyo.com/en/blog/cryptopunks-bug-2017-85-punks-bought-for-1927-eth-and-every-coin-went-back-to-the-buyer/)
 
 _2026-12-31 · 6 min_
@@ -38,9 +44,9 @@ _2026-12-22 · 7 min_
 
 EOSCast was a one-draw-a-minute betting game on the EOS blockchain. On **30 October 2018** the account `refundwallet` first tried to bet with a token of its own that was also called “EOS”; the game ignored all **8** tries. Then it called the game’s own deposit function directly, **12 times**, claiming stakes of **55,200 EOS** without sending any coin. The game booked all 12 as paid: 9 won, 3 lost, and it paid out **63,014.1 real EOS** in under seven minutes, about **$323,000** and **87.7%** of everything it held. The draws themselves were fair. The attacker did not need to know the result, because a lost bet cost nothing. The often-quoted **70,000** and **72,912 EOS** do not match the chain.
 
-## [Rubixi, 2016: the Ethereum pyramid anyone could own, 156 owners, and the 660 ETH nobody got back](https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/)
+## [Rubixi, 2016: the Ethereum pyramid anyone could own, 156 changes of owner, and the 660 ETH nobody got back](https://betkyo.com/en/blog/rubixi-hack-2016-the-ethereum-pyramid-anyone-could-own-and-the-660-eth-nobody-got-back/)
 
-_2026-12-21 · 7 min_
+_2026-12-21, revised 2027-01-01 · 7 min_
 
 **Rubixi** was a “doubler” game on Ethereum, launched on **14 March 2016**: send at least 1 ETH, join a queue, and get paid **1.2× to 3×** back out of later deposits, minus a **10%** fee. Its setup function had a different name from the contract, so it never ran and stayed a public function that made **whoever called it the owner**. For 49 hours nobody owned the contract; then the **creator’s own address** called it and took **90.29 ETH** in fees. From **2 April** outsiders fought over the button and took **21.96 ETH**. In all, **1,367.10 ETH** came in; **113 of 150** deposits, **659.70 ETH**, were never paid back, and nobody who joined after the second day was paid at all. The button is still being pressed: **156** owner changes up to **7 December 2026**.
 
@@ -162,4 +168,4 @@ Crypto fees are paid to **the network’s miners or validators, not to the casin
 
 ---
 
-_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Drafted with AI assistance from the Betkyo Journal; every figure is read from the game engine source or the public record and approved by a human editor. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
+_Part of [Betkyo Open Labs](https://github.com/betkyo-open-labs). Written by an AI system from the articles of the Betkyo Journal; every figure is read from the game engine source or a public record. Found a mistake? Open an issue. Betkyo holds no gambling licence; restricted jurisdictions are listed in its Terms. 18+. Play responsibly._
